@@ -1,0 +1,20 @@
+{
+  "name": "ski-resort-game",
+  "version": "1.0.0",
+  "description": "Ski resort guessing game with backend",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "vercel": "^29.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
