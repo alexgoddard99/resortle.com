@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>How to Play - Ski Resort Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H9N3QT770N"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || []; 
+        function gtag(){dataLayer.push(arguments);} 
+        gtag('js', new Date()); 
+        gtag('config', 'G-H9N3QT770N'); 
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <a href="index.html">Resortle</a>
+        </div>
+        <div class="navbar-links">
+            <a href="index.html">Play</a>
+            <a href="how-to-play.html" class="active">How to Play</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="how-to-play-content">
+            <h1>HOW TO PLAY RESORTLE</h1>
+            
+            <p class="intro-text">
+                Resortle is a daily ski resort guessing game. Try to identify the ski resort from its trail map in six guesses or fewer.
+            </p>
+            
+            <div class="section">
+                <p>
+                    Each day, three different resorts will be available to guess. The trail maps have been edited to remove certain place-names and feature resorts from around the world.
+                </p>
+            </div>
+            
+            <div class="example-container">
+                <img src="images/gameplay-example.png" alt="Example of gameplay" class="example-image">
+                <p class="caption">Example of gameplay</p>
+            </div>
+            
+            <div class="section">
+                <p>Each guess provides feedback:</p>
+                <ul>
+                    <li><strong>Distance:</strong> How far your guess is from the target resort (in kilometers)</li>
+                    <li><strong>Direction:</strong> Which geographic direction to go from your guess to reach the target</li>
+                </ul>
+            </div>
+            
+            <div class="example-container">
+                <div class="indicator-examples">
+                    <div class="indicator-example">
+                        <div class="direction-example">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3498db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="19" x2="12" y2="5"></line>
+                                <polyline points="5 12 12 5 19 12"></polyline>
+                            </svg>
+                            <p>North</p>
+                        </div>
+                    </div>
+                    <div class="indicator-example">
+                        <div class="distance-example">
+                            <span>1420 km</span>
+                            <p>Distance</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="caption">Examples of direction and distance indicators</p>
+            </div>
+            
+            <div class="example-container">
+                <div class="similarity-grid-example">
+                    <div class="similarity-grid">
+                        <div class="grid-square filled"></div>
+                        <div class="grid-square filled"></div>
+                        <div class="grid-square filled"></div>
+                        <div class="grid-square filled"></div>
+                        <div class="grid-square filled"></div>
+                        <div class="grid-square filled"></div>
+                        <div class="grid-square"></div>
+                        <div class="grid-square"></div>
+                        <div class="grid-square"></div>
+                        <div class="grid-square"></div>
+                    </div>
+                    <span class="percentage">60%</span>
+                    <p>Similarity score</p>
+                </div>
+                <p class="caption">Example of similarity indicator</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
