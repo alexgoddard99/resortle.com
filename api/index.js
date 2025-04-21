@@ -75,7 +75,7 @@ app.post('/api/check-guess', (req, res) => {
     targetResort.latitude, targetResort.longitude
   );
   
-  const similarity = calculateSimilarity(distance);
+  const similarity = calculateSimilarity(distance, guessedResort.name === targetResort.name);
   
   // Build response
   const result = {
@@ -173,10 +173,20 @@ function getDirection(guessLat, guessLon, targetLat, targetLon) {
 }
 
 // Calculate similarity percentage
-function calculateSimilarity(distance) {
-  const maxDistance = 20000; // Maximum possible distance in km
-  const similarity = Math.max(0, 100 - (distance / maxDistance) * 100);
-  return Math.round(similarity);
+function calculateSimilarity(distance, isCorrect) {
+  // If the guess is correct, always return 100%
+  if (isCorrect || distance < 1) {
+    return 100;
+  }
+  
+  // Using a logarithmic scale 
+  const scaleFactor = 18;
+  
+  // Calculate logarithmic similarity
+  const similarity = 100 - (Math.log10(distance) * scaleFactor);
+  
+  // Ensure similarity is between 0 and 99
+  return Math.max(0, Math.min(99, Math.round(similarity)));
 }
 
 // Export the Express API
