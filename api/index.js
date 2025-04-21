@@ -172,21 +172,19 @@ function getDirection(guessLat, guessLon, targetLat, targetLon) {
   return 'North'; // Fallback
 }
 
-// Calculate similarity percentage
+// Modified similarity calculation
 function calculateSimilarity(distance, isCorrect) {
   // If the guess is correct, always return 100%
-  if (isCorrect || distance < 1) {
+  if (isCorrect) {
     return 100;
   }
   
-  // Using a logarithmic scale 
-  const scaleFactor = 18;
+  // Original calculation logic (with maximum capped at 99%)
+  const maxDistance = 20000; // Original max distance
+  const similarity = Math.max(0, 100 - (distance / maxDistance) * 100);
   
-  // Calculate logarithmic similarity
-  const similarity = 100 - (Math.log10(distance) * scaleFactor);
-  
-  // Ensure similarity is between 0 and 99
-  return Math.max(0, Math.min(99, Math.round(similarity)));
+  // Cap at 99% for non-correct guesses
+  return Math.min(99, Math.round(similarity));
 }
 
 // Export the Express API
