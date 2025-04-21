@@ -447,3 +447,139 @@ svg {
     font-size: 18px;
     font-weight: bold;
 }
+
+.resort-details-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.resort-loading {
+    text-align: center;
+    padding: 40px 0;
+    font-size: 18px;
+    color: #666;
+}
+
+.resort-error {
+    text-align: center;
+    padding: 40px 0;
+    color: #d9534f;
+}
+
+.resort-content h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.resort-meta {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.resort-images {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.main-resort-image {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.resort-stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.stat-item {
+    flex-basis: 48%;
+    margin-bottom: 15px;
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.stat-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.stat-item p {
+    margin: 0;
+    font-size: 16px;
+    color: #666;
+}
+
+.resort-description {
+    margin: 30px 0;
+}
+
+.resort-description h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.resort-description p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.back-to-game {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.button {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+.button:hover {
+    background-color: #2980b9;
+}
+
+@media (max-width: 600px) {
+    .stat-item {
+        flex-basis: 100%;
+    }
+}
+.resort-details-link {
+    display: block;
+    margin: 15px 0;
+    color: #3498db;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.resort-details-link:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+#game-over {
+    /* Update your existing game-over style to add more space */
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #e3f2fd;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+}

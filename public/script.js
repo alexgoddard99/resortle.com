@@ -325,7 +325,9 @@ function getCountryFlag(countryCode) {
   return `<span class="flag-emoji">${flagEmoji}</span>`;
 }
 
-// End game
+// This is the updated endGame function that adds a link to the resort details page
+// Find this function in your script.js file and update it
+
 async function endGame(correctResortName) {
   gameOver = true;
   
@@ -370,13 +372,21 @@ async function endGame(correctResortName) {
     input.disabled = true;
   }
   
-  // Create game over message
+  // Save this resort as completed in session storage
+  const completedResorts = JSON.parse(sessionStorage.getItem('completedResorts') || '[]');
+  if (!completedResorts.includes(targetResortId)) {
+    completedResorts.push(targetResortId);
+    sessionStorage.setItem('completedResorts', JSON.stringify(completedResorts));
+  }
+  
+  // Create game over message with resort details link
   const gameOverElem = document.createElement('div');
   gameOverElem.id = 'game-over';
   gameOverElem.innerHTML = `
     <h3>Game Over!</h3>
     <p>The resort was: ${getCountryFlag(targetCountryCode)} ${targetResortName}</p>
     <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
+    <a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>
     <button onclick="initGame()">Play Again</button>
   `;
   

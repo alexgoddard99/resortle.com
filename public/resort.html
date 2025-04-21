@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resort Details - Resortle</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H9N3QT770N"></script> 
+    <script> 
+        window.dataLayer = window.dataLayer || []; 
+        function gtag(){dataLayer.push(arguments);} 
+        gtag('js', new Date()); 
+        gtag('config', 'G-H9N3QT770N'); 
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <a href="index.html">Resortle</a>
+        </div>
+        <div class="navbar-links">
+            <a href="index.html">Play</a>
+            <a href="how-to-play.html">How to Play</a>
+        </div>
+    </nav>
+
+    <div class="container resort-details-container">
+        <div id="resort-loading" class="resort-loading">
+            <p>Loading resort details...</p>
+        </div>
+        
+        <div id="resort-content" class="resort-content" style="display: none;">
+            <h1 id="resort-name"></h1>
+            
+            <div class="resort-meta">
+                <span id="resort-region"></span> | 
+                <span id="resort-difficulty"></span> | 
+                <span id="resort-runs"></span> runs
+            </div>
+            
+            <div class="resort-images">
+                <img id="resort-image" src="" alt="Resort trail map" class="main-resort-image">
+            </div>
+            
+            <div class="resort-stats">
+                <div class="stat-item">
+                    <h3>Vertical Drop</h3>
+                    <p id="vertical-drop"></p>
+                </div>
+                <div class="stat-item">
+                    <h3>Location</h3>
+                    <p id="location"></p>
+                </div>
+            </div>
+            
+            <div class="resort-description">
+                <h2>About this Resort</h2>
+                <p id="resort-description"></p>
+            </div>
+            
+            <div class="back-to-game">
+                <a href="index.html" class="button">Play Again</a>
+            </div>
+        </div>
+        
+        <div id="resort-error" class="resort-error" style="display: none;">
+            <h2>Resort Not Found</h2>
+            <p>Sorry, we couldn't find information about this resort. Please play the game to discover resorts.</p>
+            <div class="back-to-game">
+                <a href="index.html" class="button">Back to Game</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="resort-details.js"></script>
+</body>
+</html>
