@@ -1,4 +1,4 @@
-// Resort details script
+// Simplified resort-details.js without access restrictions
 document.addEventListener('DOMContentLoaded', async function() {
     // Extract resort ID from URL parameters
     const urlParams = new URLSearchParams(window.location.search);
@@ -6,15 +6,6 @@ document.addEventListener('DOMContentLoaded', async function() {
     
     // Check if the resort ID is provided
     if (!resortId) {
-        showError();
-        return;
-    }
-    
-    // Check if the user has completed the game (from session storage)
-    const completedResorts = JSON.parse(sessionStorage.getItem('completedResorts') || '[]');
-    
-    // Only allow access if this resort has been completed in the game
-    if (!completedResorts.includes(parseInt(resortId))) {
         showError();
         return;
     }
@@ -40,7 +31,7 @@ document.addEventListener('DOMContentLoaded', async function() {
         // Set the image
         document.getElementById('resort-image').src = `/api/trail-maps/${resortData.code}`;
         
-        // Add description (this would come from your API, using placeholder for now)
+        // Add description
         document.getElementById('resort-description').textContent = resortData.description || 
             `${resortData.name} is a ${resortData.difficulty.toLowerCase()} difficulty ski resort in ${resortData.region}, featuring ${resortData.num_runs} runs and a vertical drop of ${resortData.vertical_drop_m} meters.`;
         

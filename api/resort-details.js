@@ -1,4 +1,4 @@
-// API endpoint for resort details
+// Simplified api/resort-details.js
 const fs = require('fs');
 const path = require('path');
 
