@@ -196,5 +196,30 @@ function calculateSimilarity(distance, isCorrect) {
   return Math.min(99, Math.round(similarity));
 }
 
+// Add this new endpoint for resort details
+app.get('/api/resort-details', (req, res) => {
+  const id = parseInt(req.query.id);
+  
+  if (!id) {
+    return res.status(400).json({ error: 'Resort ID is required' });
+  }
+  
+  try {
+    // Find the requested resort
+    const resort = targetResortsData.resorts.find(r => r.id === id);
+    
+    if (!resort) {
+      return res.status(404).json({ error: 'Resort not found' });
+    }
+    
+    // Return the resort data (including description if it exists)
+    return res.status(200).json(resort);
+    
+  } catch (error) {
+    console.error('Error retrieving resort details:', error);
+    return res.status(500).json({ error: 'Failed to retrieve resort details' });
+  }
+});
+
 // Export the Express API
 module.exports = app;

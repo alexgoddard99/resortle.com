@@ -326,6 +326,8 @@ function getCountryFlag(countryCode) {
 }
 
 async function endGame(correctResortName) {
+  console.log("endGame called with resort name:", correctResortName);
+  
   gameOver = true;
   
   let targetResortName = correctResortName;
@@ -337,6 +339,7 @@ async function endGame(correctResortName) {
       const response = await fetch(`${API_BASE_URL}/reveal/${targetResortId}`);
       if (response.ok) {
         const data = await response.json();
+        console.log("Reveal API response:", data);
         targetResortName = data.name;
         targetCountryCode = data.country_code;
         
@@ -365,19 +368,25 @@ async function endGame(correctResortName) {
     }
   } else {
     // Handle case where game ended with correct guess
-    // You'll need similar logic here to check for description
-    // You might need an additional API call to get the full resort data
     try {
+      // Find the correct attempt to get country code
+      const correctAttempt = attempts.find(a => a.correct);
+      if (correctAttempt) {
+        targetCountryCode = correctAttempt.resort.country_code;
+      }
+      
+      // Get full resort data including description
       const response = await fetch(`${API_BASE_URL}/resort-details?id=${targetResortId}`);
       if (response.ok) {
         const data = await response.json();
+        console.log("Resort details response:", data);
         
         // Create game over message
         const gameOverElem = document.createElement('div');
         gameOverElem.id = 'game-over';
         
         let gameOverHTML = `
-          <h3>Game Over!</h3>
+          <h3>Congratulations!</h3>
           <p>The resort was: ${getCountryFlag(targetCountryCode)} ${targetResortName}</p>
           <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
         `;
@@ -394,6 +403,17 @@ async function endGame(correctResortName) {
       }
     } catch (error) {
       console.error('Error fetching resort details:', error);
+      
+      // Fallback if the API call fails
+      const gameOverElem = document.createElement('div');
+      gameOverElem.id = 'game-over';
+      gameOverElem.innerHTML = `
+        <h3>Congratulations!</h3>
+        <p>You guessed the resort: ${targetResortName}</p>
+        <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
+        <button onclick="initGame()">Play Again</button>
+      `;
+      document.getElementById('game').appendChild(gameOverElem);
     }
   }
 }
