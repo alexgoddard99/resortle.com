@@ -325,9 +325,6 @@ function getCountryFlag(countryCode) {
   return `<span class="flag-emoji">${flagEmoji}</span>`;
 }
 
-// This is the updated endGame function that adds a link to the resort details page
-// Find this function in your script.js file and update it
-
 async function endGame(correctResortName) {
   gameOver = true;
   
@@ -342,56 +339,63 @@ async function endGame(correctResortName) {
         const data = await response.json();
         targetResortName = data.name;
         targetCountryCode = data.country_code;
-      } else {
-        console.error('Error fetching target resort info');
+        
+        // Create game over message
+        const gameOverElem = document.createElement('div');
+        gameOverElem.id = 'game-over';
+        
+        let gameOverHTML = `
+          <h3>Game Over!</h3>
+          <p>The resort was: ${getCountryFlag(targetCountryCode)} ${targetResortName}</p>
+          <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
+        `;
+        
+        // Only add the link if description exists and is not null
+        if (data.description) {
+          gameOverHTML += `<a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>`;
+        }
+        
+        gameOverHTML += `<button onclick="initGame()">Play Again</button>`;
+        gameOverElem.innerHTML = gameOverHTML;
+        
+        document.getElementById('game').appendChild(gameOverElem);
       }
     } catch (error) {
       console.error('Error revealing target resort:', error);
     }
   } else {
-    // If we have the correct name, try to find the country code from the successful attempt
-    const correctAttempt = attempts.find(a => a.correct);
-    if (correctAttempt) {
-      targetCountryCode = correctAttempt.resort.country_code;
+    // Handle case where game ended with correct guess
+    // You'll need similar logic here to check for description
+    // You might need an additional API call to get the full resort data
+    try {
+      const response = await fetch(`${API_BASE_URL}/resort-details?id=${targetResortId}`);
+      if (response.ok) {
+        const data = await response.json();
+        
+        // Create game over message
+        const gameOverElem = document.createElement('div');
+        gameOverElem.id = 'game-over';
+        
+        let gameOverHTML = `
+          <h3>Game Over!</h3>
+          <p>The resort was: ${getCountryFlag(targetCountryCode)} ${targetResortName}</p>
+          <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
+        `;
+        
+        // Only add the link if description exists and is not null
+        if (data.description) {
+          gameOverHTML += `<a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>`;
+        }
+        
+        gameOverHTML += `<button onclick="initGame()">Play Again</button>`;
+        gameOverElem.innerHTML = gameOverHTML;
+        
+        document.getElementById('game').appendChild(gameOverElem);
+      }
+    } catch (error) {
+      console.error('Error fetching resort details:', error);
     }
   }
-  
-  console.log("Game over. Target was:", targetResortName);
-  
-  // Track game end in GA4
-  const isWin = attempts.some(a => a.correct);
-  trackGameEnd(
-    targetResortName,
-    attempts.length,
-    isWin
-  );
-  
-  // Disable input
-  const input = document.getElementById('guess-input');
-  if (input) {
-    input.disabled = true;
-  }
-  
-  // Save this resort as completed in session storage
-  const completedResorts = JSON.parse(sessionStorage.getItem('completedResorts') || '[]');
-  if (!completedResorts.includes(targetResortId)) {
-    completedResorts.push(targetResortId);
-    sessionStorage.setItem('completedResorts', JSON.stringify(completedResorts));
-  }
-  
-  // Create game over message with resort details link
-  const gameOverElem = document.createElement('div');
-  gameOverElem.id = 'game-over';
-  gameOverElem.innerHTML = `
-    <h3>Game Over!</h3>
-    <p>The resort was: ${getCountryFlag(targetCountryCode)} ${targetResortName}</p>
-    <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
-    <a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>
-    <button onclick="initGame()">Play Again</button>
-  `;
-  
-  // Add to document
-  document.getElementById('game').appendChild(gameOverElem);
 }
 
 // Show dropdown options based on input

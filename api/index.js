@@ -95,6 +95,7 @@ app.post('/api/check-guess', (req, res) => {
 });
 
 // API endpoint to reveal the answer when game is over
+// API endpoint to reveal the answer when game is over
 app.get('/api/reveal/:targetId', (req, res) => {
   const targetId = parseInt(req.params.targetId);
   const targetResort = targetResortsData.resorts.find(r => r.id === targetId);
@@ -103,10 +104,18 @@ app.get('/api/reveal/:targetId', (req, res) => {
     return res.status(404).json({ error: 'Target resort not found' });
   }
   
-  res.json({
+  // Create response object with required fields
+  const response = {
     name: targetResort.name,
     country_code: targetResort.country_code
-  });
+  };
+  
+  // Include description field if it exists in the resort data
+  if (targetResort.description) {
+    response.description = targetResort.description;
+  }
+  
+  res.json(response);
 });
 
 // Serve trail map images
