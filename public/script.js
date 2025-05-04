@@ -355,7 +355,10 @@ async function endGame(correctResortName) {
         
         // Only add the link if description exists and is not null
         if (data.description) {
+          console.log("Description found in loss path:", data.description);
           gameOverHTML += `<a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>`;
+        } else {
+          console.log("No description found in loss path");
         }
         
         gameOverHTML += `<button onclick="initGame()">Play Again</button>`;
@@ -368,6 +371,7 @@ async function endGame(correctResortName) {
     }
   } else {
     // Handle case where game ended with correct guess
+    console.log("Win path triggered for resort:", targetResortName);
     try {
       // Find the correct attempt to get country code
       const correctAttempt = attempts.find(a => a.correct);
@@ -376,10 +380,16 @@ async function endGame(correctResortName) {
       }
       
       // Get full resort data including description
+      console.log("Fetching details from:", `${API_BASE_URL}/resort-details?id=${targetResortId}`);
       const response = await fetch(`${API_BASE_URL}/resort-details?id=${targetResortId}`);
+      
+      console.log("Resort details response status:", response.status);
+      
       if (response.ok) {
         const data = await response.json();
-        console.log("Resort details response:", data);
+        console.log("Full API response data:", data);
+        console.log("Description field exists:", Boolean(data.description));
+        console.log("Description value:", data.description);
         
         // Create game over message
         const gameOverElem = document.createElement('div');
@@ -393,13 +403,17 @@ async function endGame(correctResortName) {
         
         // Only add the link if description exists and is not null
         if (data.description) {
+          console.log("Adding resort details link");
           gameOverHTML += `<a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>`;
+        } else {
+          console.log("Not adding resort details link - no description found");
         }
         
         gameOverHTML += `<button onclick="initGame()">Play Again</button>`;
         gameOverElem.innerHTML = gameOverHTML;
         
         document.getElementById('game').appendChild(gameOverElem);
+        console.log("Game over element added to DOM");
       }
     } catch (error) {
       console.error('Error fetching resort details:', error);
@@ -415,6 +429,25 @@ async function endGame(correctResortName) {
       `;
       document.getElementById('game').appendChild(gameOverElem);
     }
+  }
+  
+  // Track game end
+  trackGameEnd(
+    targetResortName,
+    attempts.length,
+    targetResortName === correctResortName // isWin
+  );
+  
+  // Disable input
+  const input = document.getElementById('guess-input');
+  if (input) {
+    input.disabled = true;
+  }
+  
+  // Hide the guess form
+  const guessForm = document.getElementById('guess-form');
+  if (guessForm) {
+    guessForm.style.display = 'none';
   }
 }
 
