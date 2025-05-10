@@ -583,3 +583,32 @@ svg {
     gap: 10px;
     font-size: 14px;
 }
+/* Snowflake loader */
+.loader-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    z-index: 100;
+  }
+  
+  .snowflake-loader {
+    width: 80px;
+    height: 80px;
+    animation: spin 2s linear infinite;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  /* Hide the loader when content is loaded */
+  .loaded .loader-container {
+    display: none;
+  }

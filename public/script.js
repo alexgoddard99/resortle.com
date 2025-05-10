@@ -73,6 +73,9 @@ async function initGame() {
   console.log("Initializing game...");
   
   try {
+    // Show loader by removing loaded class
+    document.getElementById('map-container').classList.remove('loaded');
+    
     // Get random target resort from backend
     const targetResponse = await fetch(`${API_BASE_URL}/random-target`);
     if (!targetResponse.ok) {
@@ -87,8 +90,19 @@ async function initGame() {
     trackGameStart(targetResortCode);
     
     // Update image using the resort code
-    document.getElementById('trail-map').src = `${API_BASE_URL}/trail-maps/${targetResortCode}`;
+    const trailMapImg = document.getElementById('trail-map');
+    trailMapImg.src = `${API_BASE_URL}/trail-maps/${targetResortCode}`;
     console.log("Trail map updated using code:", targetResortCode);
+    
+    // Add image load event handler
+    trailMapImg.onload = function() {
+      document.getElementById('map-container').classList.add('loaded');
+    };
+    
+    // Fallback timeout to hide loader after 5 seconds if the image doesn't load
+    setTimeout(() => {
+      document.getElementById('map-container').classList.add('loaded');
+    }, 5000);
     
     // Reset game state
     attempts = [];
@@ -128,6 +142,8 @@ async function initGame() {
     
     console.log("Game initialized successfully");
   } catch (error) {
+    // Hide loader on error
+    document.getElementById('map-container').classList.add('loaded');
     console.error('Error initializing game:', error);
     alert('Failed to initialize game. Please refresh the page.');
   }
@@ -566,6 +582,19 @@ function createGameUI() {
 // Document ready function
 document.addEventListener('DOMContentLoaded', function() {
   console.log("DOM fully loaded");
+  
+  // Also hide loader when trail map image loads on initial page load
+  const trailMap = document.getElementById('trail-map');
+  if (trailMap) {
+    trailMap.addEventListener('load', function() {
+      document.getElementById('map-container').classList.add('loaded');
+    });
+    
+    // Fallback timeout for initial load
+    setTimeout(() => {
+      document.getElementById('map-container').classList.add('loaded');
+    }, 5000);
+  }
   
   // Create the game UI
   createGameUI();
