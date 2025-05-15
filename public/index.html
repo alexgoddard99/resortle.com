@@ -5,15 +5,15 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/6.6.6/css/flag-icons.min.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Google tag (gtag.js) --> 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H9N3QT770N"></script> 
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H9N3QT770N"></script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2456641690262309"
-     crossorigin="anonymous"></script>
-    <script> 
-        window.dataLayer = window.dataLayer || []; 
-        function gtag(){dataLayer.push(arguments);} 
-        gtag('js', new Date()); 
-        gtag('config', 'G-H9N3QT770N'); 
+    crossorigin="anonymous"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-H9N3QT770N');
     </script>
 </head>
 <body>
@@ -26,15 +26,12 @@
             <a href="how-to-play.html">How to Play</a>
         </div>
     </nav>
-
     <div id="game">
         <h1>Guess the Ski Resort</h1>
         <div id="map-container">
-            <!-- Add the loader container here -->
+            <!-- Replaced the SVG with the image of your custom SVG -->
             <div class="loader-container">
-                <svg class="snowflake-loader" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path fill="#1e88e5" d="M12,0L10.7,4.7L7.9,1.9L9.1,6.3L4.7,4.6L7.4,8.3L3,8.3L7.4,10L4.7,13.7L9.1,12L7.9,16.3L10.7,13.5L12,18.2L13.3,13.5L16.1,16.3L14.9,12L19.3,13.7L16.6,10L21,10L16.6,8.3L19.3,4.6L14.9,6.3L16.1,1.9L13.3,4.7L12,0Z"/>
-                </svg>
+                <img src="images/snowflake.svg" alt="Loading" class="snowflake-loader">
             </div>
             <img id="trail-map" src="" alt="Ski trail map">
         </div>
