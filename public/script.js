@@ -4,6 +4,8 @@ let targetResortCode;
 let attempts = [];
 const MAX_ATTEMPTS = 6;
 let gameOver = false;
+let todaysDate = '';
+let hasPlayedToday = false;
 
 // API URL - using relative path which works with Vercel
 const API_BASE_URL = '/api';
@@ -42,26 +44,38 @@ function trackGameEnd(targetResortName, attemptsCount, isWin) {
 async function loadGameData() {
   console.log("Loading game data from server...");
   try {
-    // Load the list of available resorts for guessing
+    // Get today's date first
+    const todayResponse = await fetch(`${API_BASE_URL}/today`);
+    const todayData = await todayResponse.json();
+    todaysDate = todayData.date;
+    
+    // Check if user has already played today
+    const lastPlayedDate = localStorage.getItem('resortle_last_played');
+    const gameResult = localStorage.getItem(`resortle_result_${todaysDate}`);
+    
+    hasPlayedToday = (lastPlayedDate === todaysDate);
+    
+    // Load available resorts and resort codes as before
     const availableResortsResponse = await fetch(`${API_BASE_URL}/available-resorts`);
     if (!availableResortsResponse.ok) {
       throw new Error(`HTTP error! Status: ${availableResortsResponse.status}`);
     }
     const availableResortsData = await availableResortsResponse.json();
     window.availableResorts = availableResortsData.resorts;
-    console.log(`Loaded ${window.availableResorts.length} available resorts for guessing`);
     
-    // Load resort code mapping
     const codeMapResponse = await fetch(`${API_BASE_URL}/resort-codes`);
     if (!codeMapResponse.ok) {
       throw new Error(`HTTP error! Status: ${codeMapResponse.status}`);
     }
     const codeMapData = await codeMapResponse.json();
     window.resortCodeMapping = codeMapData.mapping;
-    console.log(`Loaded ${Object.keys(window.resortCodeMapping).length} resort code mappings`);
     
-    // Initialize the game with loaded data
-    initGame();
+    // Initialize game or show completed state
+    if (hasPlayedToday && gameResult) {
+      showCompletedGame(JSON.parse(gameResult));
+    } else {
+      initGame();
+    }
   } catch (error) {
     console.error('Error loading game data:', error);
     alert('Failed to load game data. Please refresh the page.');
@@ -70,14 +84,20 @@ async function loadGameData() {
 
 // Initialize game by getting a random target resort from the backend
 async function initGame() {
-  console.log("Initializing game...");
+  console.log("Initializing daily game...");
+  
+  // Check if user has already played today
+  if (hasPlayedToday) {
+    showAlreadyPlayed();
+    return;
+  }
   
   try {
-    // Show loader by removing loaded class
+    // Show loader
     document.getElementById('map-container').classList.remove('loaded');
     
-    // Get random target resort from backend
-    const targetResponse = await fetch(`${API_BASE_URL}/random-target`);
+    // Get today's target resort (changed from random-target to daily-target)
+    const targetResponse = await fetch(`${API_BASE_URL}/daily-target`);
     if (!targetResponse.ok) {
       throw new Error(`HTTP error! Status: ${targetResponse.status}`);
     }
@@ -89,17 +109,15 @@ async function initGame() {
     // Track game start in GA4
     trackGameStart(targetResortCode);
     
-    // Update image using the resort code
+    // Rest of your existing initGame code stays the same...
     const trailMapImg = document.getElementById('trail-map');
     trailMapImg.src = `${API_BASE_URL}/trail-maps/${targetResortCode}`;
     console.log("Trail map updated using code:", targetResortCode);
     
-    // Add image load event handler
     trailMapImg.onload = function() {
       document.getElementById('map-container').classList.add('loaded');
     };
     
-    // Fallback timeout to hide loader after 5 seconds if the image doesn't load
     setTimeout(() => {
       document.getElementById('map-container').classList.add('loaded');
     }, 5000);
@@ -126,6 +144,17 @@ async function initGame() {
       oldGameOver.remove();
     }
     
+    // Clear any already played messages
+    const alreadyPlayedMsg = document.getElementById('already-played-message');
+    if (alreadyPlayedMsg) {
+      alreadyPlayedMsg.remove();
+    }
+    
+    const previousResults = document.getElementById('previous-results');
+    if (previousResults) {
+      previousResults.remove();
+    }
+    
     // Enable input
     const input = document.getElementById('guess-input');
     if (input) {
@@ -140,13 +169,102 @@ async function initGame() {
       guessForm.style.display = 'flex';
     }
     
-    console.log("Game initialized successfully");
+    console.log("Daily game initialized successfully");
   } catch (error) {
-    // Hide loader on error
     document.getElementById('map-container').classList.add('loaded');
     console.error('Error initializing game:', error);
     alert('Failed to initialize game. Please refresh the page.');
   }
+}
+
+// Function to show when user has already played today
+function showAlreadyPlayed() {
+  const gameElement = document.getElementById('game');
+  
+  // Hide the input form and guesses
+  const guessForm = document.getElementById('guess-form');
+  if (guessForm) {
+    guessForm.style.display = 'none';
+  }
+  
+  // Create or update the already played message
+  let alreadyPlayedDiv = document.getElementById('already-played-message');
+  if (!alreadyPlayedDiv) {
+    alreadyPlayedDiv = document.createElement('div');
+    alreadyPlayedDiv.id = 'already-played-message';
+    alreadyPlayedDiv.className = 'already-played-message';
+    gameElement.appendChild(alreadyPlayedDiv);
+  }
+  
+  alreadyPlayedDiv.innerHTML = `
+    <h3>You've already played today's game!</h3>
+    <p>Come back tomorrow for a new resort to guess.</p>
+    <p>Next game in: <span id="countdown">${getTimeUntilNextGame()}</span></p>
+  `;
+  
+  // Update countdown every minute
+  const countdownInterval = setInterval(() => {
+    const countdownElement = document.getElementById('countdown');
+    if (countdownElement) {
+      countdownElement.textContent = getTimeUntilNextGame();
+    } else {
+      clearInterval(countdownInterval);
+    }
+  }, 60000); // Update every minute
+}
+
+// Function to show completed game with previous results
+function showCompletedGame(result) {
+  console.log("Showing completed game:", result);
+  
+  // Get today's target resort data to show the map
+  fetch(`${API_BASE_URL}/daily-target`)
+    .then(response => response.json())
+    .then(targetData => {
+      targetResortCode = targetData.code;
+      const trailMapImg = document.getElementById('trail-map');
+      if (trailMapImg) {
+        trailMapImg.src = `${API_BASE_URL}/trail-maps/${targetResortCode}`;
+      }
+    })
+    .catch(error => console.error('Error loading target for completed game:', error));
+  
+  // First show that they already played
+  showAlreadyPlayed();
+  
+  // Then add their previous game results
+  const gameElement = document.getElementById('game');
+  let resultsDiv = document.getElementById('previous-results');
+  
+  if (!resultsDiv) {
+    resultsDiv = document.createElement('div');
+    resultsDiv.id = 'previous-results';
+    resultsDiv.className = 'previous-results';
+    gameElement.appendChild(resultsDiv);
+  }
+  
+  const winText = result.won ? 
+    `You won in ${result.attempts} ${result.attempts === 1 ? 'try' : 'tries'}!` : 
+    `You didn't guess it in ${result.attempts} tries.`;
+  
+  resultsDiv.innerHTML = `
+    <h4>Today's Result:</h4>
+    <p>${winText}</p>
+  `;
+}
+
+// Function to calculate time until next game (midnight UTC)
+function getTimeUntilNextGame() {
+  const now = new Date();
+  const tomorrow = new Date(now);
+  tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
+  tomorrow.setUTCHours(0, 0, 0, 0);
+  
+  const msUntilTomorrow = tomorrow.getTime() - now.getTime();
+  const hoursUntil = Math.floor(msUntilTomorrow / (1000 * 60 * 60));
+  const minutesUntil = Math.floor((msUntilTomorrow % (1000 * 60 * 60)) / (1000 * 60));
+  
+  return `${hoursUntil}h ${minutesUntil}m`;
 }
 
 // Create placeholder slots for guesses
@@ -341,10 +459,23 @@ function getCountryFlag(countryCode) {
   return `<span class="flag-emoji">${flagEmoji}</span>`;
 }
 
+// Updated endGame function with daily game logic
 async function endGame(correctResortName) {
   console.log("endGame called with resort name:", correctResortName);
   
   gameOver = true;
+  
+  // Save that user played today
+  localStorage.setItem('resortle_last_played', todaysDate);
+  
+  // Save game result
+  const gameResult = {
+    date: todaysDate,
+    attempts: attempts.length,
+    won: Boolean(correctResortName),
+    targetResortId: targetResortId
+  };
+  localStorage.setItem(`resortle_result_${todaysDate}`, JSON.stringify(gameResult));
   
   let targetResortName = correctResortName;
   let targetCountryCode = '';
@@ -377,7 +508,8 @@ async function endGame(correctResortName) {
           console.log("No description found in loss path");
         }
         
-        gameOverHTML += `<button onclick="initGame()">Play Again</button>`;
+        // Changed button text and functionality for daily game
+        gameOverHTML += `<button id="next-game-btn" disabled style="opacity: 0.5;">Next game in ${getTimeUntilNextGame()}</button>`;
         gameOverElem.innerHTML = gameOverHTML;
         
         document.getElementById('game').appendChild(gameOverElem);
@@ -425,7 +557,8 @@ async function endGame(correctResortName) {
           console.log("Not adding resort details link - no description found");
         }
         
-        gameOverHTML += `<button onclick="initGame()">Play Again</button>`;
+        // Changed button text and functionality for daily game
+        gameOverHTML += `<button id="next-game-btn" disabled style="opacity: 0.5;">Next game in ${getTimeUntilNextGame()}</button>`;
         gameOverElem.innerHTML = gameOverHTML;
         
         document.getElementById('game').appendChild(gameOverElem);
@@ -441,7 +574,7 @@ async function endGame(correctResortName) {
         <h3>Congratulations!</h3>
         <p>You guessed the resort: ${targetResortName}</p>
         <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
-        <button onclick="initGame()">Play Again</button>
+        <button id="next-game-btn" disabled style="opacity: 0.5;">Next game in ${getTimeUntilNextGame()}</button>
       `;
       document.getElementById('game').appendChild(gameOverElem);
     }
@@ -465,6 +598,18 @@ async function endGame(correctResortName) {
   if (guessForm) {
     guessForm.style.display = 'none';
   }
+  
+  // Update the countdown on the button every minute
+  const updateButtonCountdown = () => {
+    const nextGameBtn = document.getElementById('next-game-btn');
+    if (nextGameBtn) {
+      nextGameBtn.textContent = `Next game in ${getTimeUntilNextGame()}`;
+    }
+  };
+  
+  // Update immediately and then every minute
+  setTimeout(updateButtonCountdown, 1000);
+  setInterval(updateButtonCountdown, 60000);
 }
 
 // Show dropdown options based on input
