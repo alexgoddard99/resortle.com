@@ -19,24 +19,63 @@ const targetResortsData = JSON.parse(fs.readFileSync(getDataPath('target-resorts
 const availableResortsData = JSON.parse(fs.readFileSync(getDataPath('available-resorts.json'), 'utf8'));
 const resortCodesData = JSON.parse(fs.readFileSync(getDataPath('resort-codes.json'), 'utf8'));
 
+// Function to get the daily resort based on schedule
+function getDailyResort() {
+  const today = new Date().toISOString().split('T')[0]; // YYYY-MM-DD format
+  
+  try {
+    // Load the daily schedule
+    const scheduleData = JSON.parse(fs.readFileSync(getDataPath('daily-schedule.json'), 'utf8'));
+    
+    // Check if there's a specific resort scheduled for today
+    if (scheduleData.schedule[today]) {
+      const scheduledId = scheduleData.schedule[today];
+      const resort = targetResortsData.resorts.find(r => r.id === scheduledId);
+      if (resort) {
+        console.log(`Using scheduled resort for ${today}: ${resort.name} (ID: ${scheduledId})`);
+        return resort;
+      }
+    }
+    
+    // Fallback: use the fallback sequence if no specific date is set
+    const daysSinceEpoch = Math.floor(new Date(today).getTime() / (1000 * 60 * 60 * 24));
+    const fallbackIndex = daysSinceEpoch % scheduleData.fallback_sequence.length;
+    const fallbackId = scheduleData.fallback_sequence[fallbackIndex];
+    
+    const fallbackResort = targetResortsData.resorts.find(r => r.id === fallbackId);
+    console.log(`Using fallback resort for ${today}: ${fallbackResort.name} (ID: ${fallbackId})`);
+    return fallbackResort || targetResortsData.resorts[0];
+    
+  } catch (error) {
+    console.error('Error loading daily schedule:', error);
+    // Ultimate fallback: just use the first resort
+    return targetResortsData.resorts[0];
+  }
+}
+
 // API endpoint to get available resorts for guessing
 app.get('/api/available-resorts', (req, res) => {
   res.json(availableResortsData);
 });
 
-// API endpoint to get a random target resort
-app.get('/api/random-target', (req, res) => {
-  const targetResorts = targetResortsData.resorts;
-  const randomResort = targetResorts[Math.floor(Math.random() * targetResorts.length)];
+// UPDATED: Replace random-target with daily-target
+app.get('/api/daily-target', (req, res) => {
+  const dailyResort = getDailyResort();
   
-  // Don't send the name to the client to prevent cheating
-  const { name, ...resortWithoutName } = randomResort;
+  // Don't send the name to prevent cheating
+  const { name, ...resortWithoutName } = dailyResort;
   
-  // Only send necessary data to the client
   res.json({
-    id: randomResort.id,
-    code: randomResort.code
+    id: dailyResort.id,
+    code: dailyResort.code,
+    date: new Date().toISOString().split('T')[0] // Include today's date
   });
+});
+
+// NEW: API endpoint to get today's date
+app.get('/api/today', (req, res) => {
+  const today = new Date().toISOString().split('T')[0];
+  res.json({ date: today });
 });
 
 // API endpoint to get resort codes mapping
@@ -95,7 +134,6 @@ app.post('/api/check-guess', (req, res) => {
 });
 
 // API endpoint to reveal the answer when game is over
-// API endpoint to reveal the answer when game is over
 app.get('/api/reveal/:targetId', (req, res) => {
   const targetId = parseInt(req.params.targetId);
   const targetResort = targetResortsData.resorts.find(r => r.id === targetId);
@@ -116,6 +154,31 @@ app.get('/api/reveal/:targetId', (req, res) => {
   }
   
   res.json(response);
+});
+
+// API endpoint for resort details
+app.get('/api/resort-details', (req, res) => {
+  const id = parseInt(req.query.id);
+  
+  if (!id) {
+    return res.status(400).json({ error: 'Resort ID is required' });
+  }
+  
+  try {
+    // Find the requested resort
+    const resort = targetResortsData.resorts.find(r => r.id === id);
+    
+    if (!resort) {
+      return res.status(404).json({ error: 'Resort not found' });
+    }
+    
+    // Return the resort data (including description if it exists)
+    return res.status(200).json(resort);
+    
+  } catch (error) {
+    console.error('Error retrieving resort details:', error);
+    return res.status(500).json({ error: 'Failed to retrieve resort details' });
+  }
 });
 
 // Serve trail map images
@@ -195,31 +258,6 @@ function calculateSimilarity(distance, isCorrect) {
   // Cap at 99% for non-correct guesses
   return Math.min(99, Math.round(similarity));
 }
-
-// Add this new endpoint for resort details
-app.get('/api/resort-details', (req, res) => {
-  const id = parseInt(req.query.id);
-  
-  if (!id) {
-    return res.status(400).json({ error: 'Resort ID is required' });
-  }
-  
-  try {
-    // Find the requested resort
-    const resort = targetResortsData.resorts.find(r => r.id === id);
-    
-    if (!resort) {
-      return res.status(404).json({ error: 'Resort not found' });
-    }
-    
-    // Return the resort data (including description if it exists)
-    return res.status(200).json(resort);
-    
-  } catch (error) {
-    console.error('Error retrieving resort details:', error);
-    return res.status(500).json({ error: 'Failed to retrieve resort details' });
-  }
-});
 
 // Export the Express API
 module.exports = app;
