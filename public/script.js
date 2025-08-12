@@ -737,13 +737,23 @@ document.addEventListener('DOMContentLoaded', function() {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
       color: #4A90E2;
       font-size: 18px;
-      font-weight: 400;
+      font-weight: 600;
       text-align: center;
       margin-top: 20px;
       opacity: 1;
       transition: opacity 0.3s ease;
+      width: 100%;
+      display: block;
     `;
     loaderContainer.appendChild(loadingText);
+    
+    // Make sure the loader container is set up for proper centering
+    loaderContainer.style.cssText = `
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    `;
   }
   
   // Also hide loader when trail map image loads on initial page load
