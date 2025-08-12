@@ -730,6 +730,9 @@ document.addEventListener('DOMContentLoaded', function() {
   // Add loading text to loader container (where the snowflake is)
   const loaderContainer = document.querySelector('.loader-container');
   if (loaderContainer && !document.querySelector('.loading-text')) {
+    // Modify the loader container to stack items vertically
+    loaderContainer.style.flexDirection = 'column';
+    
     const loadingText = document.createElement('div');
     loadingText.className = 'loading-text';
     loadingText.textContent = 'Loading...';
