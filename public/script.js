@@ -374,7 +374,6 @@ function addGuessToUI(attempt, index) {
     <div class="resort-name">
       ${getCountryFlag(attempt.resort.country_code)}
       <span>${attempt.resort.name}</span>
-      <span class="external-link">↗</span>
     </div>
     <div class="guess-info">
       <span class="distance">${attempt.correct ? '0' : attempt.distance} km</span>
@@ -728,16 +727,46 @@ function createGameUI() {
 document.addEventListener('DOMContentLoaded', function() {
   console.log("DOM fully loaded");
   
+  // Add loading text to map container
+  const mapContainer = document.getElementById('map-container');
+  if (mapContainer && !document.querySelector('.loading-text')) {
+    const loadingText = document.createElement('div');
+    loadingText.className = 'loading-text';
+    loadingText.textContent = 'Loading...';
+    loadingText.style.cssText = `
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+      color: #4A90E2;
+      font-size: 18px;
+      font-weight: 400;
+      text-align: center;
+      margin-top: 20px;
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    `;
+    mapContainer.appendChild(loadingText);
+  }
+  
   // Also hide loader when trail map image loads on initial page load
   const trailMap = document.getElementById('trail-map');
   if (trailMap) {
     trailMap.addEventListener('load', function() {
-      document.getElementById('map-container').classList.add('loaded');
+      const container = document.getElementById('map-container');
+      container.classList.add('loaded');
+      // Hide loading text
+      const loadingText = container.querySelector('.loading-text');
+      if (loadingText) {
+        loadingText.style.opacity = '0';
+      }
     });
     
     // Fallback timeout for initial load
     setTimeout(() => {
-      document.getElementById('map-container').classList.add('loaded');
+      const container = document.getElementById('map-container');
+      container.classList.add('loaded');
+      const loadingText = container.querySelector('.loading-text');
+      if (loadingText) {
+        loadingText.style.opacity = '0';
+      }
     }, 5000);
   }
   
