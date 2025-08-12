@@ -747,13 +747,14 @@ document.addEventListener('DOMContentLoaded', function() {
     `;
     loaderContainer.appendChild(loadingText);
     
-    // Make sure the loader container is set up for proper centering
-    loaderContainer.style.cssText = `
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    `;
+    // Only add flex styling if it doesn't already exist, and preserve existing styles
+    const currentDisplay = getComputedStyle(loaderContainer).display;
+    if (currentDisplay === 'block' || currentDisplay === 'static') {
+      loaderContainer.style.display = 'flex';
+      loaderContainer.style.flexDirection = 'column';
+      loaderContainer.style.alignItems = 'center';
+      loaderContainer.style.justifyContent = 'center';
+    }
   }
   
   // Also hide loader when trail map image loads on initial page load
