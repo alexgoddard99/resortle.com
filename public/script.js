@@ -727,9 +727,9 @@ function createGameUI() {
 document.addEventListener('DOMContentLoaded', function() {
   console.log("DOM fully loaded");
   
-  // Add loading text to map container
-  const mapContainer = document.getElementById('map-container');
-  if (mapContainer && !document.querySelector('.loading-text')) {
+  // Add loading text to loader container (where the snowflake is)
+  const loaderContainer = document.querySelector('.loader-container');
+  if (loaderContainer && !document.querySelector('.loading-text')) {
     const loadingText = document.createElement('div');
     loadingText.className = 'loading-text';
     loadingText.textContent = 'Loading...';
@@ -743,7 +743,7 @@ document.addEventListener('DOMContentLoaded', function() {
       opacity: 1;
       transition: opacity 0.3s ease;
     `;
-    mapContainer.appendChild(loadingText);
+    loaderContainer.appendChild(loadingText);
   }
   
   // Also hide loader when trail map image loads on initial page load
@@ -753,7 +753,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const container = document.getElementById('map-container');
       container.classList.add('loaded');
       // Hide loading text
-      const loadingText = container.querySelector('.loading-text');
+      const loadingText = document.querySelector('.loading-text');
       if (loadingText) {
         loadingText.style.opacity = '0';
       }
@@ -763,7 +763,7 @@ document.addEventListener('DOMContentLoaded', function() {
     setTimeout(() => {
       const container = document.getElementById('map-container');
       container.classList.add('loaded');
-      const loadingText = container.querySelector('.loading-text');
+      const loadingText = document.querySelector('.loading-text');
       if (loadingText) {
         loadingText.style.opacity = '0';
       }
