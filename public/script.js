@@ -742,19 +742,8 @@ document.addEventListener('DOMContentLoaded', function() {
       margin-top: 20px;
       opacity: 1;
       transition: opacity 0.3s ease;
-      width: 100%;
-      display: block;
     `;
     loaderContainer.appendChild(loadingText);
-    
-    // Only add flex styling if it doesn't already exist, and preserve existing styles
-    const currentDisplay = getComputedStyle(loaderContainer).display;
-    if (currentDisplay === 'block' || currentDisplay === 'static') {
-      loaderContainer.style.display = 'flex';
-      loaderContainer.style.flexDirection = 'column';
-      loaderContainer.style.alignItems = 'center';
-      loaderContainer.style.justifyContent = 'center';
-    }
   }
   
   // Also hide loader when trail map image loads on initial page load
