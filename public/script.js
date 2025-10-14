@@ -8,7 +8,7 @@ let todaysDate = '';
 let hasPlayedToday = false;
 
 // API URL - using relative path which works with Vercel
-const API_BASE_URL = 'https://resortle-api.afg53.workers.dev';
+const API_BASE_URL = 'https://resortle-api.afg53.workers.dev/api';
 
 
 // GA4 Tracking Functions
