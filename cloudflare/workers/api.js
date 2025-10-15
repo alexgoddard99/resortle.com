@@ -253,7 +253,7 @@ router.get('/api/trail-maps/:code', async (request, env) => {
     try {
       const { code } = request.params;
       
-      // Fetch image from R2 root (no trail-maps/ prefix)
+      // Fetch  image from R2 root (no trail-maps/ prefix)
       const object = await env.TRAIL_MAPS.get(`${code}.jpeg`);
       
       if (!object) {
