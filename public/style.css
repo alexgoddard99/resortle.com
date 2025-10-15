@@ -149,6 +149,25 @@ button:hover {
     background-color: #2980b9;
 }
 
+/* Resort details link - styled as button */
+.resort-details-link {
+    display: inline-block;
+    background-color: #3498db;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.2s;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.resort-details-link:hover {
+    background-color: #2980b9;
+    text-decoration: none;
+}
+
 #guesses {
     margin-top: 15px;
 }
@@ -538,7 +557,7 @@ svg {
     text-align: center;
 }
 
-.button .resort-details-link {
+.button  {
     display: inline-block;
     background-color: #3498db;
     color: white;
@@ -558,19 +577,7 @@ svg {
         flex-basis: 100%;
     }
 }
-.resort-details-link {
-    display: block;
-    margin: 15px 0;
-    color: #3498db;
-    text-decoration: none;
-    font-size: 16px;
-    transition: color 0.2s;
-}
 
-.resort-details-link:hover {
-    color: #2980b9;
-    text-decoration: underline;
-}
 
 #game-over {
     /* Update your existing game-over style to add more space */
@@ -715,24 +722,7 @@ svg {
     color: #555;
     font-size: 14px;
   }
-  
-  /* Resort details link */
-  .resort-details-link {
-    display: inline-block;
-    margin: 10px 0;
-    padding: 8px 16px;
-    background-color: #f0f2f5;
-    color: #3498db;
-    text-decoration: none;
-    border-radius: 4px;
-    font-size: 14px;
-    transition: background-color 0.2s;
-  }
-  
-  .resort-details-link:hover {
-    background-color: #e3e6ea;
-    text-decoration: underline;
-  }
+
   
   /* Responsive adjustments for share widget */
   @media (max-width: 600px) {
