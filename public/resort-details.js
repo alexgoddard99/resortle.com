@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', async function() {
     
     try {
         // Fetch resort data
-        const response = await fetch('/api/resort-details?id=' + resortId);
+        const response = await fetch('https://resortle-api.afg53.workers.dev/api/resort-details?id=' + resortId);
         
         if (!response.ok) {
             throw new Error('Resort not found');
