@@ -538,7 +538,7 @@ svg {
     text-align: center;
 }
 
-.button {
+.button .resort-details-link {
     display: inline-block;
     background-color: #3498db;
     color: white;
