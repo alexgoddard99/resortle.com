@@ -250,33 +250,33 @@ router.get('/api/resort-details', async (request, env) => {
 
 // GET /api/trail-maps/:code
 router.get('/api/trail-maps/:code', async (request, env) => {
-  try {
-    const { code } = request.params;
-    
-    // Try to fetch image from R2
-    const object = await env.TRAIL_MAPS.get(`${code}.jpeg`);
-    
-    if (!object) {
-      return new Response('Image not found', { 
-        status: 404,
+    try {
+      const { code } = request.params;
+      
+      // Fetch image from R2 root (no trail-maps/ prefix)
+      const object = await env.TRAIL_MAPS.get(`${code}.jpeg`);
+      
+      if (!object) {
+        return new Response('Image not found', { 
+          status: 404,
+          headers: corsHeaders
+        });
+      }
+      
+      return new Response(object.body, {
+        headers: {
+          'Content-Type': 'image/jpeg',
+          'Cache-Control': 'public, max-age=31536000, immutable',
+          ...corsHeaders
+        }
+      });
+    } catch (error) {
+      return new Response('Error loading image', { 
+        status: 500,
         headers: corsHeaders
       });
     }
-    
-    return new Response(object.body, {
-      headers: {
-        'Content-Type': 'image/jpeg',
-        'Cache-Control': 'public, max-age=31536000, immutable',
-        ...corsHeaders
-      }
-    });
-  } catch (error) {
-    return new Response('Error loading image', { 
-      status: 500,
-      headers: corsHeaders
-    });
-  }
-});
+  });
 
 // 404 handler
 router.all('*', () => jsonResponse({ error: 'Not Found' }, 404));
