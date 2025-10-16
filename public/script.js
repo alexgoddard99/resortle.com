@@ -585,6 +585,7 @@ async function endGame(correctResortName) {
           <h3>Game Over!</h3>
           <p>The resort was: ${getCountryFlag(targetCountryCode)} ${targetResortName}</p>
           <p>You used all ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
+          <p style="color: #666; font-size: 14px; margin: 10px 0;">Next game in ${getTimeUntilNextGame()}</p>
         `;
         
         // Add share widget
@@ -594,7 +595,6 @@ async function endGame(correctResortName) {
           gameOverHTML += `<a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>`;
         }
         
-        gameOverHTML += `<button id="next-game-btn" disabled style="opacity: 0.5;">Next game in ${getTimeUntilNextGame()}</button>`;
         gameOverElem.innerHTML = gameOverHTML;
         
         document.getElementById('game').appendChild(gameOverElem);
@@ -626,6 +626,7 @@ async function endGame(correctResortName) {
           <h3>Congratulations!</h3>
           <p>The resort was: ${getCountryFlag(targetCountryCode)} ${targetResortName}</p>
           <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
+          <p style="color: #666; font-size: 14px; margin: 10px 0;">Next game in ${getTimeUntilNextGame()}</p>
         `;
         
         // Add share widget
@@ -635,7 +636,6 @@ async function endGame(correctResortName) {
           gameOverHTML += `<a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>`;
         }
         
-        gameOverHTML += `<button id="next-game-btn" disabled style="opacity: 0.5;">Next game in ${getTimeUntilNextGame()}</button>`;
         gameOverElem.innerHTML = gameOverHTML;
         
         document.getElementById('game').appendChild(gameOverElem);
@@ -652,8 +652,9 @@ async function endGame(correctResortName) {
         <h3>Congratulations!</h3>
         <p>You guessed the resort: ${targetResortName}</p>
         <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
+        <p style="color: #666; font-size: 14px; margin: 10px 0;">Next game in ${getTimeUntilNextGame()}</p>
         ${createShareWidget()}
-        <button id="next-game-btn" disabled style="opacity: 0.5;">Next game in ${getTimeUntilNextGame()}</button>
+        <a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>
       `;
       document.getElementById('game').appendChild(gameOverElem);
       attachShareListeners();
@@ -678,17 +679,6 @@ async function endGame(correctResortName) {
   if (guessForm) {
     guessForm.style.display = 'none';
   }
-  
-  // Update the countdown on the button every minute
-  const updateButtonCountdown = () => {
-    const nextGameBtn = document.getElementById('next-game-btn');
-    if (nextGameBtn) {
-      nextGameBtn.textContent = `Next game in ${getTimeUntilNextGame()}`;
-    }
-  };
-  
-  setTimeout(updateButtonCountdown, 1000);
-  setInterval(updateButtonCountdown, 60000);
 }
 
 // Create share widget HTML
