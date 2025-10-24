@@ -1,0 +1,18 @@
+{
+  "name": "resortle-cloudflare-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker API for Resortle",
+  "main": "workers/api.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {
+    "itty-router": "^4.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

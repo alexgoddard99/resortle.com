@@ -149,6 +149,25 @@ button:hover {
     background-color: #2980b9;
 }
 
+/* Resort details link - styled as button */
+.resort-details-link {
+    display: inline-block;
+    background-color: #3498db;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.2s;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.resort-details-link:hover {
+    background-color: #2980b9;
+    text-decoration: none;
+}
+
 #guesses {
     margin-top: 15px;
 }
@@ -538,7 +557,7 @@ svg {
     text-align: center;
 }
 
-.button {
+.button  {
     display: inline-block;
     background-color: #3498db;
     color: white;
@@ -558,19 +577,7 @@ svg {
         flex-basis: 100%;
     }
 }
-.resort-details-link {
-    display: block;
-    margin: 15px 0;
-    color: #3498db;
-    text-decoration: none;
-    font-size: 16px;
-    transition: color 0.2s;
-}
 
-.resort-details-link:hover {
-    color: #2980b9;
-    text-decoration: underline;
-}
 
 #game-over {
     /* Update your existing game-over style to add more space */
@@ -629,4 +636,103 @@ svg {
   .already-played-message p {
     margin: 10px 0;
     color: #666;
+  }
+
+  /* Share Widget Styles */
+.share-widget {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .share-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .share-button:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  .share-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .share-button svg {
+    flex-shrink: 0;
+  }
+  
+  /* Already played and previous results styles */
+  .already-played-message {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin: 15px 0;
+  }
+  
+  .already-played-message h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+  
+  .already-played-message p {
+    color: #666;
+    margin: 8px 0;
+    font-size: 14px;
+  }
+  
+  .already-played-message #countdown {
+    font-weight: 600;
+    color: #3498db;
+  }
+  
+  .previous-results {
+    text-align: center;
+    padding: 15px;
+    background-color: #e3f2fd;
+    border-radius: 8px;
+    margin: 15px 0;
+  }
+  
+  .previous-results h4 {
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 16px;
+  }
+  
+  .previous-results p {
+    color: #555;
+    font-size: 14px;
+  }
+
+  
+  /* Responsive adjustments for share widget */
+  @media (max-width: 600px) {
+    .share-widget {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    
+    .share-button {
+      justify-content: center;
+      width: 100%;
+    }
   }
