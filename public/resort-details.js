@@ -1,4 +1,9 @@
 // Simplified resort-details.js without access restrictions
+const API_BASE_URL = ['localhost', '127.0.0.1'].includes(window.location.hostname)
+    ? 'http://localhost:8787/api'
+    : 'https://resortle-api.afg53.workers.dev/api';
+const MAP_VERSION = 2; // keep in sync with script.js
+
 document.addEventListener('DOMContentLoaded', async function() {
     // Extract resort ID from URL parameters
     const urlParams = new URLSearchParams(window.location.search);
@@ -12,7 +17,7 @@ document.addEventListener('DOMContentLoaded', async function() {
     
     try {
         // Fetch resort data
-        const response = await fetch('https://resortle-api.afg53.workers.dev/api/resort-details?id=' + resortId);
+        const response = await fetch(`${API_BASE_URL}/resort-details?id=${resortId}`);
         
         if (!response.ok) {
             throw new Error('Resort not found');
@@ -29,7 +34,7 @@ document.addEventListener('DOMContentLoaded', async function() {
         document.getElementById('location').textContent = `${resortData.latitude.toFixed(4)}, ${resortData.longitude.toFixed(4)}`;
         
         // Set the image
-        document.getElementById('resort-image').src = `https://resortle-api.afg53.workers.dev/api/trail-maps/${resortData.code}`;
+        document.getElementById('resort-image').src = `${API_BASE_URL}/trail-maps/${resortData.code}?v=${MAP_VERSION}`;
         
         // Add description
         document.getElementById('resort-description').textContent = resortData.description || 

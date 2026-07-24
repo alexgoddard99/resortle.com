@@ -52,21 +52,42 @@ function calculateSimilarity(distance, isCorrect) {
   return Math.min(99, Math.round(similarity));
 }
 
-function getDailyResort(targetResorts, schedule) {
+// Returns the ordered list of today's target resorts (one per game).
+// Schedule entries may be a scalar id (v1) or an array of ids (v2).
+// Missing/short/invalid entries are filled from fallback_sequence using
+// index (daysSinceEpoch + g*stride) % len, which for game 1 (g=0) is the
+// original single-game formula — so deploying this never changes the
+// puzzle existing players see mid-day.
+function getDailyResorts(targetResorts, schedule) {
   const today = new Date().toISOString().split('T')[0];
-  
-  if (schedule.schedule[today]) {
-    const scheduledId = schedule.schedule[today];
-    const resort = targetResorts.resorts.find(r => r.id === scheduledId);
-    if (resort) return resort;
-  }
-  
+  const gamesPerDay = Math.max(1, schedule.games_per_day || 1);
+  const resorts = targetResorts.resorts;
+  const seq = schedule.fallback_sequence || [];
   const daysSinceEpoch = Math.floor(new Date(today).getTime() / (1000 * 60 * 60 * 24));
-  const fallbackIndex = daysSinceEpoch % schedule.fallback_sequence.length;
-  const fallbackId = schedule.fallback_sequence[fallbackIndex];
-  
-  const fallbackResort = targetResorts.resorts.find(r => r.id === fallbackId);
-  return fallbackResort || targetResorts.resorts[0];
+  const stride = Math.max(1, Math.floor(seq.length / gamesPerDay));
+
+  const ids = [];
+  const rawScheduled = schedule.schedule[today];
+  const scheduledIds = rawScheduled === undefined ? [] :
+    (Array.isArray(rawScheduled) ? rawScheduled : [rawScheduled]);
+
+  for (const id of scheduledIds) {
+    if (ids.length >= gamesPerDay) break;
+    if (!ids.includes(id) && resorts.some(r => r.id === id)) ids.push(id);
+  }
+
+  for (let g = 0; g < seq.length && ids.length < gamesPerDay; g++) {
+    const id = seq[(daysSinceEpoch + g * stride) % seq.length];
+    if (!ids.includes(id) && resorts.some(r => r.id === id)) ids.push(id);
+  }
+
+  // Last resort if the sequence is too small to fill every slot
+  for (const r of resorts) {
+    if (ids.length >= gamesPerDay) break;
+    if (!ids.includes(r.id)) ids.push(r.id);
+  }
+
+  return ids.map(id => resorts.find(r => r.id === id));
 }
 
 // Helper to fetch JSON from R2
@@ -111,19 +132,40 @@ router.get('/api/available-resorts', async (request, env) => {
   }
 });
 
-// GET /api/daily-target
+// GET /api/daily-target — legacy single-game endpoint; always game 1.
+// Optional ?game=n returns another of today's games.
 router.get('/api/daily-target', async (request, env) => {
   try {
     const targetResorts = await getJsonFromR2(env, 'data/target-resorts.json');
     const schedule = await getJsonFromR2(env, 'data/daily-schedule.json');
-    
-    const dailyResort = getDailyResort(targetResorts, schedule);
-    const { name, ...resortWithoutName } = dailyResort;
-    
+
+    const dailyResorts = getDailyResorts(targetResorts, schedule);
+    const url = new URL(request.url);
+    const gameNum = parseInt(url.searchParams.get('game')) || 1;
+    const dailyResort = dailyResorts[gameNum - 1] || dailyResorts[0];
+
     return jsonResponse({
       id: dailyResort.id,
       code: dailyResort.code,
       date: new Date().toISOString().split('T')[0]
+    });
+  } catch (error) {
+    return jsonResponse({ error: error.message }, 500);
+  }
+});
+
+// GET /api/daily-targets — all of today's games
+router.get('/api/daily-targets', async (request, env) => {
+  try {
+    const targetResorts = await getJsonFromR2(env, 'data/target-resorts.json');
+    const schedule = await getJsonFromR2(env, 'data/daily-schedule.json');
+
+    const dailyResorts = getDailyResorts(targetResorts, schedule);
+
+    return jsonResponse({
+      date: new Date().toISOString().split('T')[0],
+      gamesPerDay: dailyResorts.length,
+      games: dailyResorts.map((r, i) => ({ game: i + 1, id: r.id, code: r.code }))
     });
   } catch (error) {
     return jsonResponse({ error: error.message }, 500);

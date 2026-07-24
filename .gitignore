@@ -35,3 +35,8 @@ Thumbs.db
 .eslintcache
 .vercel
 .claude/
+
+# Map tooling artifacts
+scripts/scrub-maps/.venv/
+scripts/scrub-maps/previews/
+scripts/ingest/*.report.json

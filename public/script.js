@@ -1,408 +1,392 @@
-// Game state
-let targetResortId;
-let targetResortCode;
-let attempts = [];
+// Game state — one entry per daily game: {game, id, code, attempts: [], over, won, targetName, targetCountryCode}
+let games = {};
+let gamesPerDay = 1;
+let currentGame = 1;
 const MAX_ATTEMPTS = 6;
-let gameOver = false;
 let todaysDate = '';
-let hasPlayedToday = false;
 
-// API URL - using relative path which works with Vercel
-const API_BASE_URL = 'https://resortle-api.afg53.workers.dev/api';
+// Bump when served map images change (e.g. after name-scrubbing) — maps are
+// cached immutable for a year, so this is the only way returning players get
+// the new files.
+const MAP_VERSION = 2;
 
+const API_BASE_URL = ['localhost', '127.0.0.1'].includes(window.location.hostname)
+  ? 'http://localhost:8787/api'
+  : 'https://resortle-api.afg53.workers.dev/api';
 
-// GA4 Tracking Functions
-function trackGameStart(targetCode) {
+// ==================== localStorage keys ====================
+
+function resultKey(gameNum) {
+  return `resortle_result_${todaysDate}_g${gameNum}`;
+}
+
+function progressKey(gameNum) {
+  return `resortle_progress_${todaysDate}_g${gameNum}`;
+}
+
+// Pre-multi-game clients stored a single result under resortle_result_<date>.
+// Game 1's target is computed with the same formula as the old daily target,
+// so that result maps directly onto game 1.
+function migrateLegacyResult() {
+  const legacy = localStorage.getItem(`resortle_result_${todaysDate}`);
+  if (legacy && !localStorage.getItem(resultKey(1))) {
+    try {
+      const parsed = JSON.parse(legacy);
+      parsed.game = 1;
+      localStorage.setItem(resultKey(1), JSON.stringify(parsed));
+    } catch (e) {
+      console.error('Failed to migrate legacy result:', e);
+    }
+  }
+}
+
+// ==================== GA4 Tracking ====================
+
+function trackGameStart(targetCode, gameNum) {
   if (typeof gtag === 'function') {
     gtag('event', 'game_start', {
-      'target_code': targetCode
+      'target_code': targetCode,
+      'game_number': gameNum
     });
   }
 }
 
-function trackGuess(guessedResortName, attemptNumber, distance, isCorrect) {
+function trackGuess(guessedResortName, attemptNumber, distance, isCorrect, gameNum) {
   if (typeof gtag === 'function') {
     gtag('event', 'make_guess', {
       'guessed_resort': guessedResortName,
       'attempt_number': attemptNumber,
       'distance': distance,
-      'is_correct': isCorrect
+      'is_correct': isCorrect,
+      'game_number': gameNum
     });
   }
 }
 
-function trackGameEnd(targetResortName, attemptsCount, isWin) {
+function trackGameEnd(targetResortName, attemptsCount, isWin, gameNum) {
   if (typeof gtag === 'function') {
     gtag('event', 'game_end', {
       'target_resort': targetResortName,
       'attempts_count': attemptsCount,
-      'is_win': isWin
+      'is_win': isWin,
+      'game_number': gameNum
     });
   }
 }
 
-function trackShare(shareMethod) {
-  if (typeof gtag === 'function') {
+function trackShare(shareMethod, gameNum) {
+  const game = games[gameNum];
+  if (typeof gtag === 'function' && game) {
     gtag('event', 'share_results', {
       'method': shareMethod,
-      'attempts_count': attempts.length,
-      'is_win': attempts.some(a => a.correct)
+      'attempts_count': game.attempts.length,
+      'is_win': game.won,
+      'game_number': gameNum
     });
   }
 }
 
-// Generate shareable text result
-function generateShareText(targetResortName) {
-  const isWin = attempts.some(a => a.correct);
-  const attemptsCount = attempts.length;
-  
-  // Header
-  let shareText = `Resortle ${todaysDate}\n`;
-  shareText += isWin ? `${attemptsCount}/${MAX_ATTEMPTS}\n\n` : `X/${MAX_ATTEMPTS}\n\n`;
-  
-  // Generate emoji grid for each attempt
-  attempts.forEach(attempt => {
-    if (attempt.correct) {
-      // Correct guess - all green
-      shareText += '🟩🟩🟩🟩🟩\n';
-    } else {
-      // Generate based on similarity percentage
-      const similarity = attempt.similarity;
-      
-      if (similarity >= 90) {
-        shareText += '🟩🟩🟩🟩🟨\n';
-      } else if (similarity >= 70) {
-        shareText += '🟩🟩🟩🟨🟨\n';
-      } else if (similarity >= 50) {
-        shareText += '🟩🟩🟨🟨⬜\n';
-      } else if (similarity >= 30) {
-        shareText += '🟩🟨🟨⬜⬜\n';
-      } else if (similarity >= 10) {
-        shareText += '🟨🟨⬜⬜⬜\n';
-      } else {
-        shareText += '⬜⬜⬜⬜⬜\n';
-      }
-    }
+// ==================== Share text ====================
+
+function emojiRowFor(attempt) {
+  if (attempt.correct) return '🟩🟩🟩🟩🟩\n';
+  const similarity = attempt.similarity;
+  if (similarity >= 90) return '🟩🟩🟩🟩🟨\n';
+  if (similarity >= 70) return '🟩🟩🟩🟨🟨\n';
+  if (similarity >= 50) return '🟩🟩🟨🟨⬜\n';
+  if (similarity >= 30) return '🟩🟨🟨⬜⬜\n';
+  if (similarity >= 10) return '🟨🟨⬜⬜⬜\n';
+  return '⬜⬜⬜⬜⬜\n';
+}
+
+function emojiGridFor(game) {
+  let grid = '';
+  game.attempts.forEach(attempt => {
+    grid += emojiRowFor(attempt);
   });
-  
-  // Add empty rows if didn't use all attempts
-  const remainingAttempts = MAX_ATTEMPTS - attemptsCount;
-  for (let i = 0; i < remainingAttempts; i++) {
-    shareText += '⬜⬜⬜⬜⬜\n';
+  for (let i = game.attempts.length; i < MAX_ATTEMPTS; i++) {
+    grid += '⬜⬜⬜⬜⬜\n';
   }
-  
+  return grid;
+}
+
+function scoreFor(game) {
+  return game.won ? `${game.attempts.length}/${MAX_ATTEMPTS}` : `X/${MAX_ATTEMPTS}`;
+}
+
+function generateShareText(gameNum) {
+  const game = games[gameNum];
+  let shareText = `Resortle ${todaysDate}`;
+  if (gamesPerDay > 1) {
+    shareText += ` · Game ${gameNum}`;
+  }
+  shareText += `\n${scoreFor(game)}\n\n`;
+  shareText += emojiGridFor(game);
   shareText += `\n${window.location.origin}`;
-  
   return shareText;
 }
 
-// Copy share text to clipboard
-async function copyShareText() {
-  const targetResortName = attempts.find(a => a.correct)?.resort.name || 'Unknown';
-  const shareText = generateShareText(targetResortName);
-  
+function generateShareAllText() {
+  const nums = Object.keys(games).map(Number).sort((a, b) => a - b);
+  let shareText = `Resortle ${todaysDate}\n`;
+  shareText += nums.map(n => scoreFor(games[n])).join(' · ') + '\n';
+  nums.forEach(n => {
+    shareText += `\nGame ${n}\n${emojiGridFor(games[n])}`;
+  });
+  shareText += `\n${window.location.origin}`;
+  return shareText;
+}
+
+async function copyTextToClipboard(text, btn) {
   try {
-    await navigator.clipboard.writeText(shareText);
-    
-    // Update button to show success
-    const shareBtn = document.getElementById('share-btn');
-    const originalText = shareBtn.innerHTML;
-    shareBtn.innerHTML = '✓ Copied!';
-    shareBtn.style.backgroundColor = '#4caf50';
-    
-    setTimeout(() => {
-      shareBtn.innerHTML = originalText;
-      shareBtn.style.backgroundColor = '';
-    }, 2000);
-    
-    // Track share in GA4
-    trackShare('clipboard');
+    await navigator.clipboard.writeText(text);
+    if (btn) {
+      const originalText = btn.innerHTML;
+      btn.innerHTML = '✓ Copied!';
+      btn.style.backgroundColor = '#4caf50';
+      setTimeout(() => {
+        btn.innerHTML = originalText;
+        btn.style.backgroundColor = '';
+      }, 2000);
+    }
+    return true;
   } catch (err) {
     console.error('Failed to copy:', err);
     alert('Failed to copy to clipboard. Please try again.');
+    return false;
   }
 }
 
-// Native share (for mobile)
+async function copyShareText() {
+  const ok = await copyTextToClipboard(generateShareText(currentGame), document.getElementById('share-btn'));
+  if (ok) trackShare('clipboard', currentGame);
+}
+
+async function copyShareAllText() {
+  const ok = await copyTextToClipboard(generateShareAllText(), document.getElementById('share-all-btn'));
+  if (ok) trackShare('clipboard_all', currentGame);
+}
+
 async function nativeShare() {
-  const targetResortName = attempts.find(a => a.correct)?.resort.name || 'Unknown';
-  const shareText = generateShareText(targetResortName);
-  
   try {
     await navigator.share({
       title: 'Resortle Results',
-      text: shareText
+      text: generateShareText(currentGame)
     });
-    
-    // Track share in GA4
-    trackShare('native');
+    trackShare('native', currentGame);
   } catch (err) {
-    // User cancelled or share not supported
     console.log('Share cancelled or not supported:', err);
   }
 }
 
-// Function to load game data from backend
+// ==================== Loading game data ====================
+
 async function loadGameData() {
   console.log("Loading game data from server...");
   try {
-    // Get today's date first
-    const todayResponse = await fetch(`${API_BASE_URL}/today`);
-    const todayData = await todayResponse.json();
-    todaysDate = todayData.date;
-    
-    // Check if user has already played today
-    const lastPlayedDate = localStorage.getItem('resortle_last_played');
-    const gameResult = localStorage.getItem(`resortle_result_${todaysDate}`);
-    
-    hasPlayedToday = (lastPlayedDate === todaysDate);
-    
-    // Load available resorts and resort codes as before
+    // Fetch today's games (falls back to the single-game endpoint if the
+    // worker hasn't been updated yet)
+    let dailyGames;
+    const targetsResponse = await fetch(`${API_BASE_URL}/daily-targets`);
+    if (targetsResponse.ok) {
+      const data = await targetsResponse.json();
+      todaysDate = data.date;
+      gamesPerDay = data.gamesPerDay;
+      dailyGames = data.games;
+    } else {
+      const singleResponse = await fetch(`${API_BASE_URL}/daily-target`);
+      if (!singleResponse.ok) {
+        throw new Error(`HTTP error! Status: ${singleResponse.status}`);
+      }
+      const single = await singleResponse.json();
+      todaysDate = single.date;
+      gamesPerDay = 1;
+      dailyGames = [{ game: 1, id: single.id, code: single.code }];
+    }
+
     const availableResortsResponse = await fetch(`${API_BASE_URL}/available-resorts`);
     if (!availableResortsResponse.ok) {
       throw new Error(`HTTP error! Status: ${availableResortsResponse.status}`);
     }
     const availableResortsData = await availableResortsResponse.json();
     window.availableResorts = availableResortsData.resorts;
-    
+
     const codeMapResponse = await fetch(`${API_BASE_URL}/resort-codes`);
     if (!codeMapResponse.ok) {
       throw new Error(`HTTP error! Status: ${codeMapResponse.status}`);
     }
     const codeMapData = await codeMapResponse.json();
     window.resortCodeMapping = codeMapData.mapping;
-    
-    // Initialize game or show completed state
-    if (hasPlayedToday && gameResult) {
-      showCompletedGame(JSON.parse(gameResult));
-    } else {
-      initGame();
-    }
+
+    migrateLegacyResult();
+    hydrateGames(dailyGames);
+    renderGameTabs();
+
+    // Open the first unfinished game, or game 1 if everything is done
+    const firstUnfinished = Object.values(games).find(g => !g.over);
+    selectGame(firstUnfinished ? firstUnfinished.game : 1);
   } catch (error) {
     console.error('Error loading game data:', error);
     alert('Failed to load game data. Please refresh the page.');
   }
 }
 
-// Initialize game by getting a random target resort from the backend
-async function initGame() {
-  console.log("Initializing daily game...");
-  
-  // Check if user has already played today
-  if (hasPlayedToday) {
-    showAlreadyPlayed();
+function hydrateGames(dailyGames) {
+  games = {};
+  dailyGames.forEach(g => {
+    const state = {
+      game: g.game,
+      id: g.id,
+      code: g.code,
+      attempts: [],
+      over: false,
+      won: false,
+      targetName: null,
+      targetCountryCode: ''
+    };
+
+    const savedResult = localStorage.getItem(resultKey(g.game));
+    if (savedResult) {
+      try {
+        const result = JSON.parse(savedResult);
+        state.over = true;
+        state.won = Boolean(result.won);
+        state.attempts = result.guesses || [];
+        state.targetName = result.targetResortName || null;
+        state.targetCountryCode = result.targetCountryCode || '';
+      } catch (e) {
+        console.error('Bad saved result for game', g.game, e);
+      }
+    } else {
+      const savedProgress = localStorage.getItem(progressKey(g.game));
+      if (savedProgress) {
+        try {
+          const progress = JSON.parse(savedProgress);
+          if (progress.targetResortId === g.id && Array.isArray(progress.attempts)) {
+            state.attempts = progress.attempts;
+          }
+        } catch (e) {
+          console.error('Bad saved progress for game', g.game, e);
+        }
+      }
+    }
+
+    games[g.game] = state;
+  });
+}
+
+function allGamesComplete() {
+  return Object.values(games).every(g => g.over);
+}
+
+// ==================== Game tabs ====================
+
+function renderGameTabs() {
+  const tabsContainer = document.getElementById('game-tabs');
+  if (!tabsContainer) return;
+
+  if (gamesPerDay <= 1) {
+    tabsContainer.style.display = 'none';
     return;
   }
-  
-  try {
-    // Show loader
-    document.getElementById('map-container').classList.remove('loaded');
-    
-    // Get today's target resort
-    const targetResponse = await fetch(`${API_BASE_URL}/daily-target`);
-    if (!targetResponse.ok) {
-      throw new Error(`HTTP error! Status: ${targetResponse.status}`);
+
+  tabsContainer.style.display = 'flex';
+  tabsContainer.innerHTML = '';
+
+  Object.values(games).forEach(g => {
+    const tab = document.createElement('button');
+    tab.className = 'game-tab';
+    if (g.game === currentGame) tab.classList.add('active');
+    if (g.over) tab.classList.add(g.won ? 'won' : 'lost');
+
+    let status = '·';
+    if (g.over) {
+      status = g.won ? '✓' : '✗';
+    } else if (g.attempts.length > 0) {
+      status = `${g.attempts.length}/${MAX_ATTEMPTS}`;
     }
-    
-    const targetData = await targetResponse.json();
-    targetResortId = targetData.id;
-    targetResortCode = targetData.code;
-    
-    // Track game start in GA4
-    trackGameStart(targetResortCode);
-    
-    const trailMapImg = document.getElementById('trail-map');
-    trailMapImg.src = `${API_BASE_URL}/trail-maps/${targetResortCode}`;
-    console.log("Trail map updated using code:", targetResortCode);
-    
-    trailMapImg.onload = function() {
-      document.getElementById('map-container').classList.add('loaded');
-    };
-    
-    setTimeout(() => {
-      document.getElementById('map-container').classList.add('loaded');
-    }, 5000);
-    
-    // Reset game state
-    attempts = [];
-    gameOver = false;
-    
-    // Update UI
-    document.getElementById('guesses').innerHTML = '';
-    
-    // Create placeholder guess slots
-    createPlaceholders();
-    
-    // Update attempts counter
-    const attemptsCounter = document.getElementById('attempts-left');
-    if (attemptsCounter) {
-      attemptsCounter.textContent = `${MAX_ATTEMPTS} guesses remaining`;
-    }
-    
-    // Clear any old game over message
-    const oldGameOver = document.getElementById('game-over');
-    if (oldGameOver) {
-      oldGameOver.remove();
-    }
-    
-    // Clear any already played messages
-    const alreadyPlayedMsg = document.getElementById('already-played-message');
-    if (alreadyPlayedMsg) {
-      alreadyPlayedMsg.remove();
-    }
-    
-    const previousResults = document.getElementById('previous-results');
-    if (previousResults) {
-      previousResults.remove();
-    }
-    
-    // Enable input
-    const input = document.getElementById('guess-input');
+
+    tab.innerHTML = `<span class="game-tab-label">Game ${g.game}</span><span class="game-tab-status">${status}</span>`;
+    tab.addEventListener('click', () => selectGame(g.game));
+    tabsContainer.appendChild(tab);
+  });
+}
+
+function selectGame(gameNum) {
+  const game = games[gameNum];
+  if (!game) return;
+  currentGame = gameNum;
+
+  // Swap the map
+  const trailMapImg = document.getElementById('trail-map');
+  const mapContainer = document.getElementById('map-container');
+  const newSrc = `${API_BASE_URL}/trail-maps/${game.code}?v=${MAP_VERSION}`;
+  if (trailMapImg.getAttribute('src') !== newSrc) {
+    mapContainer.classList.remove('loaded');
+    trailMapImg.src = newSrc;
+    trailMapImg.onload = () => mapContainer.classList.add('loaded');
+    setTimeout(() => mapContainer.classList.add('loaded'), 5000);
+  }
+
+  if (!game.over && game.attempts.length === 0 && !game.startTracked) {
+    game.startTracked = true;
+    trackGameStart(game.code, gameNum);
+  }
+
+  // Rebuild guess list for this game
+  createPlaceholders();
+  game.attempts.forEach((attempt, index) => addGuessToUI(attempt, index, false));
+
+  const attemptsLeft = document.getElementById('attempts-left');
+  if (attemptsLeft) {
+    attemptsLeft.textContent = `${MAX_ATTEMPTS - game.attempts.length} guesses remaining`;
+    attemptsLeft.style.display = game.over ? 'none' : 'block';
+  }
+
+  clearEndPanels();
+
+  const guessForm = document.getElementById('guess-form');
+  const input = document.getElementById('guess-input');
+  if (game.over) {
+    if (guessForm) guessForm.style.display = 'none';
+    showGameOverPanel(game);
+  } else {
+    if (guessForm) guessForm.style.display = 'flex';
     if (input) {
       input.disabled = false;
       input.value = '';
-      input.focus();
     }
-    
-    // Show the input field
-    const guessForm = document.getElementById('guess-form');
-    if (guessForm) {
-      guessForm.style.display = 'flex';
-    }
-    
-    console.log("Daily game initialized successfully");
-  } catch (error) {
-    document.getElementById('map-container').classList.add('loaded');
-    console.error('Error initializing game:', error);
-    alert('Failed to initialize game. Please refresh the page.');
   }
+
+  renderGameTabs();
 }
 
-// Function to show when user has already played today
-function showAlreadyPlayed() {
-  const gameElement = document.getElementById('game');
-  
-  // Hide the input form and guesses
-  const guessForm = document.getElementById('guess-form');
-  if (guessForm) {
-    guessForm.style.display = 'none';
-  }
-  
-  // Create or update the already played message
-  let alreadyPlayedDiv = document.getElementById('already-played-message');
-  if (!alreadyPlayedDiv) {
-    alreadyPlayedDiv = document.createElement('div');
-    alreadyPlayedDiv.id = 'already-played-message';
-    alreadyPlayedDiv.className = 'already-played-message';
-    gameElement.appendChild(alreadyPlayedDiv);
-  }
-  
-  alreadyPlayedDiv.innerHTML = `
-    <h3>You've already played today's game!</h3>
-    <p>Come back tomorrow for a new resort to guess.</p>
-    <p>Next game in: <span id="countdown">${getTimeUntilNextGame()}</span></p>
-  `;
-  
-  // Update countdown every minute
-  const countdownInterval = setInterval(() => {
-    const countdownElement = document.getElementById('countdown');
-    if (countdownElement) {
-      countdownElement.textContent = getTimeUntilNextGame();
-    } else {
-      clearInterval(countdownInterval);
-    }
-  }, 60000);
+function clearEndPanels() {
+  ['game-over', 'already-played-message', 'previous-results'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.remove();
+  });
 }
 
-// Function to show completed game with previous results
-function showCompletedGame(result) {
-  console.log("Showing completed game:", result);
-  
-  // Get today's target resort data to show the map
-  fetch(`${API_BASE_URL}/daily-target`)
-    .then(response => response.json())
-    .then(targetData => {
-      targetResortCode = targetData.code;
-      const trailMapImg = document.getElementById('trail-map');
-      if (trailMapImg) {
-        trailMapImg.src = `${API_BASE_URL}/trail-maps/${targetResortCode}`;
-      }
-    })
-    .catch(error => console.error('Error loading target for completed game:', error));
-  
-  // First show that they already played
-  showAlreadyPlayed();
-  
-  // Then add their previous game results
-  const gameElement = document.getElementById('game');
-  let resultsDiv = document.getElementById('previous-results');
-  
-  if (!resultsDiv) {
-    resultsDiv = document.createElement('div');
-    resultsDiv.id = 'previous-results';
-    resultsDiv.className = 'previous-results';
-    gameElement.appendChild(resultsDiv);
-  }
-  
-  const winText = result.won ? 
-    `You won in ${result.attempts} ${result.attempts === 1 ? 'try' : 'tries'}!` : 
-    `You didn't guess it in ${result.attempts} tries.`;
-  
-  resultsDiv.innerHTML = `
-    <h4>Today's Result:</h4>
-    <p>${winText}</p>
-  `;
-}
+// ==================== Guessing ====================
 
-// Function to calculate time until next game (midnight UTC)
-function getTimeUntilNextGame() {
-  const now = new Date();
-  const tomorrow = new Date(now);
-  tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
-  tomorrow.setUTCHours(0, 0, 0, 0);
-  
-  const msUntilTomorrow = tomorrow.getTime() - now.getTime();
-  const hoursUntil = Math.floor(msUntilTomorrow / (1000 * 60 * 60));
-  const minutesUntil = Math.floor((msUntilTomorrow % (1000 * 60 * 60)) / (1000 * 60));
-  
-  return `${hoursUntil}h ${minutesUntil}m`;
-}
-
-// Create placeholder slots for guesses
-function createPlaceholders() {
-  const guessesContainer = document.getElementById('guesses');
-  guessesContainer.innerHTML = '';
-  
-  for (let i = 0; i < MAX_ATTEMPTS; i++) {
-    const placeholder = document.createElement('div');
-    placeholder.className = 'guess-placeholder';
-    placeholder.dataset.index = i;
-    guessesContainer.appendChild(placeholder);
-  }
-  
-  console.log("Created", MAX_ATTEMPTS, "placeholders");
-}
-
-// Check guess against target by sending to backend
 async function makeGuess() {
-  if (gameOver) {
+  const game = games[currentGame];
+  if (!game || game.over) {
     return;
   }
-  
-  // Get input value
+
   const guessInput = document.getElementById('guess-input');
   const guessText = guessInput.value.trim();
   console.log("Guess attempt:", guessText);
-  
+
   if (guessText === '') {
     return;
   }
-  
-  // Clear input
+
   guessInput.value = '';
-  
+
   try {
-    // Send guess to backend for checking
     const response = await fetch(`${API_BASE_URL}/check-guess`, {
       method: 'POST',
       headers: {
@@ -410,43 +394,47 @@ async function makeGuess() {
       },
       body: JSON.stringify({
         guessedResortName: guessText,
-        targetResortId: targetResortId
+        targetResortId: game.id
       })
     });
-    
+
     if (!response.ok) {
       const errorData = await response.json();
       throw new Error(errorData.error || 'Failed to check guess');
     }
-    
+
     const result = await response.json();
     console.log("Guess result:", result);
-    
-    // Record attempt
-    attempts.push(result);
-    
-    // Track this guess in GA4
+
+    game.attempts.push(result);
+
+    // Persist in-progress attempts so a refresh or tab switch doesn't lose them
+    localStorage.setItem(progressKey(game.game), JSON.stringify({
+      targetResortId: game.id,
+      attempts: game.attempts
+    }));
+
     trackGuess(
       result.resort.name,
-      attempts.length,
+      game.attempts.length,
       result.distance,
-      result.correct
+      result.correct,
+      game.game
     );
-    
-    // Add to UI
-    addGuessToUI(result, attempts.length - 1);
-    
-    // Update attempts left
+
+    addGuessToUI(result, game.attempts.length - 1, true);
+
     const attemptsLeft = document.getElementById('attempts-left');
     if (attemptsLeft) {
-      attemptsLeft.textContent = `${MAX_ATTEMPTS - attempts.length} guesses remaining`;
+      attemptsLeft.textContent = `${MAX_ATTEMPTS - game.attempts.length} guesses remaining`;
     }
-    
-    // Check for game end
-    if (result.correct || attempts.length >= MAX_ATTEMPTS) {
-      endGame(result.correct ? result.targetResortName : null);
+
+    renderGameTabs();
+
+    if (result.correct || game.attempts.length >= MAX_ATTEMPTS) {
+      endGame(game, result.correct ? result.targetResortName : null);
     }
-    
+
   } catch (error) {
     console.error('Error making guess:', error);
     if (error.message === 'Resort not found') {
@@ -458,17 +446,17 @@ async function makeGuess() {
 }
 
 // Add guess to UI
-function addGuessToUI(attempt, index) {
+function addGuessToUI(attempt, index, animate = true) {
   const placeholder = document.querySelector(`.guess-placeholder[data-index="${index}"]`);
-  
+
   if (!placeholder) {
     console.log("No placeholder found for index:", index);
     return;
   }
-  
+
   const guessItem = document.createElement('div');
   guessItem.className = `guess-item ${attempt.correct ? 'correct' : ''}`;
-  
+
   guessItem.innerHTML = `
     <div class="resort-name">
       ${getCountryFlag(attempt.resort.country_code)}
@@ -485,13 +473,29 @@ function addGuessToUI(attempt, index) {
       </div>
     </div>
   `;
-  
+
   placeholder.parentNode.replaceChild(guessItem, placeholder);
-  console.log("Added guess to UI for:", attempt.resort.name);
-  
-  setTimeout(() => {
-    animateSimilarityGrid(guessItem, attempt.similarity);
-  }, 100);
+
+  if (animate) {
+    setTimeout(() => {
+      animateSimilarityGrid(guessItem, attempt.similarity);
+    }, 100);
+  } else {
+    fillSimilarityGrid(guessItem, attempt.similarity);
+  }
+}
+
+// Create placeholder slots for guesses
+function createPlaceholders() {
+  const guessesContainer = document.getElementById('guesses');
+  guessesContainer.innerHTML = '';
+
+  for (let i = 0; i < MAX_ATTEMPTS; i++) {
+    const placeholder = document.createElement('div');
+    placeholder.className = 'guess-placeholder';
+    placeholder.dataset.index = i;
+    guessesContainer.appendChild(placeholder);
+  }
 }
 
 // Create similarity grid
@@ -507,11 +511,20 @@ function createSimilarityGrid(similarity) {
 function animateSimilarityGrid(guessItem, similarity) {
   const filledSquares = Math.round((similarity / 100) * 10);
   const squares = guessItem.querySelectorAll('.grid-square');
-  
+
   for (let i = 0; i < filledSquares; i++) {
     setTimeout(() => {
       squares[i].classList.add('filled');
     }, i * 200);
+  }
+}
+
+// Fill similarity grid instantly (restoring saved guesses)
+function fillSimilarityGrid(guessItem, similarity) {
+  const filledSquares = Math.round((similarity / 100) * 10);
+  const squares = guessItem.querySelectorAll('.grid-square');
+  for (let i = 0; i < filledSquares; i++) {
+    squares[i].classList.add('filled');
   }
 }
 
@@ -527,7 +540,7 @@ function getDirectionArrow(direction) {
     'Southeast': '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="7" x2="17" y2="17"></line><polyline points="17 7 17 17 7 17"></polyline></svg>',
     'Southwest': '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="17" y1="7" x2="7" y2="17"></line><polyline points="7 7 7 17 17 17"></polyline></svg>'
   };
-  
+
   return arrows[direction] || '•';
 }
 
@@ -536,155 +549,179 @@ function getCountryFlag(countryCode) {
   if (!countryCode || countryCode.length !== 2) {
     return `<span class="flag-placeholder">${countryCode}</span>`;
   }
-  
+
   const flagEmoji = countryCode
     .toUpperCase()
     .split('')
     .map(char => String.fromCodePoint(char.charCodeAt(0) + 127397))
     .join('');
-  
+
   return `<span class="flag-emoji">${flagEmoji}</span>`;
 }
 
-// Updated endGame function with share widget
-async function endGame(correctResortName) {
-  console.log("endGame called with resort name:", correctResortName);
-  
-  gameOver = true;
-  
-  // Save that user played today
-  localStorage.setItem('resortle_last_played', todaysDate);
-  
-  // Save game result
-  const gameResult = {
-    date: todaysDate,
-    attempts: attempts.length,
-    won: Boolean(correctResortName),
-    targetResortId: targetResortId
-  };
-  localStorage.setItem(`resortle_result_${todaysDate}`, JSON.stringify(gameResult));
-  
-  let targetResortName = correctResortName;
-  let targetCountryCode = '';
-  
-  // If the game ended without a correct guess, fetch the target resort info
-  if (!targetResortName) {
+// ==================== Game end ====================
+
+async function endGame(game, correctResortName) {
+  console.log(`endGame for game ${game.game}, resort:`, correctResortName);
+
+  game.over = true;
+  game.won = Boolean(correctResortName);
+
+  if (game.won) {
+    game.targetName = correctResortName;
+    const correctAttempt = game.attempts.find(a => a.correct);
+    if (correctAttempt) {
+      game.targetCountryCode = correctAttempt.resort.country_code;
+    }
+  } else {
     try {
-      const response = await fetch(`${API_BASE_URL}/reveal/${targetResortId}`);
+      const response = await fetch(`${API_BASE_URL}/reveal/${game.id}`);
       if (response.ok) {
         const data = await response.json();
-        console.log("Reveal API response:", data);
-        targetResortName = data.name;
-        targetCountryCode = data.country_code;
-        
-        // Create game over message
-        const gameOverElem = document.createElement('div');
-        gameOverElem.id = 'game-over';
-        
-        let gameOverHTML = `
-          <h3>Game Over!</h3>
-          <p>The resort was: ${getCountryFlag(targetCountryCode)} ${targetResortName}</p>
-          <p>You used all ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
-          <p style="color: #666; font-size: 14px; margin: 10px 0;">Next game in ${getTimeUntilNextGame()}</p>
-        `;
-        
-        // Add share widget
-        gameOverHTML += createShareWidget();
-        
-        if (data.description) {
-          gameOverHTML += `<a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>`;
-        }
-        
-        gameOverElem.innerHTML = gameOverHTML;
-        
-        document.getElementById('game').appendChild(gameOverElem);
-        
-        // Attach event listeners to share buttons
-        attachShareListeners();
+        game.targetName = data.name;
+        game.targetCountryCode = data.country_code;
       }
     } catch (error) {
       console.error('Error revealing target resort:', error);
     }
-  } else {
-    // Handle case where game ended with correct guess
-    console.log("Win path triggered for resort:", targetResortName);
-    try {
-      const correctAttempt = attempts.find(a => a.correct);
-      if (correctAttempt) {
-        targetCountryCode = correctAttempt.resort.country_code;
-      }
-      
-      const response = await fetch(`${API_BASE_URL}/resort-details?id=${targetResortId}`);
-      
-      if (response.ok) {
-        const data = await response.json();
-        
-        const gameOverElem = document.createElement('div');
-        gameOverElem.id = 'game-over';
-        
-        let gameOverHTML = `
-          <h3>Congratulations!</h3>
-          <p>The resort was: ${getCountryFlag(targetCountryCode)} ${targetResortName}</p>
-          <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
-          <p style="color: #666; font-size: 14px; margin: 10px 0;">Next game in ${getTimeUntilNextGame()}</p>
-        `;
-        
-        // Add share widget
-        gameOverHTML += createShareWidget();
-        
-        if (data.description) {
-          gameOverHTML += `<a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>`;
-        }
-        
-        gameOverElem.innerHTML = gameOverHTML;
-        
-        document.getElementById('game').appendChild(gameOverElem);
-        
-        // Attach event listeners to share buttons
-        attachShareListeners();
-      }
-    } catch (error) {
-      console.error('Error fetching resort details:', error);
-      
-      const gameOverElem = document.createElement('div');
-      gameOverElem.id = 'game-over';
-      gameOverElem.innerHTML = `
-        <h3>Congratulations!</h3>
-        <p>You guessed the resort: ${targetResortName}</p>
-        <p>You got it in ${attempts.length} ${attempts.length === 1 ? 'try' : 'tries'}!</p>
-        <p style="color: #666; font-size: 14px; margin: 10px 0;">Next game in ${getTimeUntilNextGame()}</p>
-        ${createShareWidget()}
-        <a href="resort.html?id=${targetResortId}" class="resort-details-link">View Resort Details</a>
-      `;
-      document.getElementById('game').appendChild(gameOverElem);
-      attachShareListeners();
-    }
   }
-  
-  // Track game end
-  trackGameEnd(
-    targetResortName,
-    attempts.length,
-    targetResortName === correctResortName
-  );
-  
-  // Disable input
+
+  // Persist the result (legacy-compatible shape plus full guesses for re-rendering)
+  localStorage.setItem(resultKey(game.game), JSON.stringify({
+    date: todaysDate,
+    game: game.game,
+    attempts: game.attempts.length,
+    won: game.won,
+    targetResortId: game.id,
+    targetResortName: game.targetName,
+    targetCountryCode: game.targetCountryCode,
+    guesses: game.attempts
+  }));
+  localStorage.removeItem(progressKey(game.game));
+
+  if (allGamesComplete()) {
+    // Kept for any stale-cached old frontend that still reads this key
+    localStorage.setItem('resortle_last_played', todaysDate);
+  }
+
+  trackGameEnd(game.targetName, game.attempts.length, game.won, game.game);
+
   const input = document.getElementById('guess-input');
   if (input) {
     input.disabled = true;
   }
-  
-  // Hide the guess form
   const guessForm = document.getElementById('guess-form');
   if (guessForm) {
     guessForm.style.display = 'none';
   }
+  const attemptsLeft = document.getElementById('attempts-left');
+  if (attemptsLeft) {
+    attemptsLeft.style.display = 'none';
+  }
+
+  renderGameTabs();
+  showGameOverPanel(game);
+}
+
+async function showGameOverPanel(game) {
+  // Migrated legacy results may lack the resort name — fetch it on demand
+  if (!game.targetName) {
+    try {
+      const response = await fetch(`${API_BASE_URL}/reveal/${game.id}`);
+      if (response.ok) {
+        const data = await response.json();
+        game.targetName = data.name;
+        game.targetCountryCode = data.country_code;
+      }
+    } catch (error) {
+      console.error('Error revealing target resort:', error);
+    }
+  }
+
+  clearEndPanels();
+
+  const gameOverElem = document.createElement('div');
+  gameOverElem.id = 'game-over';
+
+  const triesWord = game.attempts.length === 1 ? 'try' : 'tries';
+  const resortLine = game.targetName
+    ? `<p>The resort was: ${getCountryFlag(game.targetCountryCode)} ${game.targetName}</p>`
+    : '';
+
+  let gameOverHTML;
+  if (game.won) {
+    gameOverHTML = `
+      <h3>Congratulations!</h3>
+      ${resortLine}
+      <p>You got it in ${game.attempts.length} ${triesWord}!</p>
+    `;
+  } else {
+    gameOverHTML = `
+      <h3>Game Over!</h3>
+      ${resortLine}
+      <p>You used all ${game.attempts.length} ${triesWord}!</p>
+    `;
+  }
+
+  const nextGame = Object.values(games).find(g => !g.over);
+  if (nextGame) {
+    gameOverHTML += `<button id="next-game-btn" class="next-game-button">Next Puzzle →</button>`;
+  } else if (gamesPerDay > 1) {
+    gameOverHTML += `
+      <p class="all-done-line">That's all ${gamesPerDay} games for today!</p>
+      <p style="color: #666; font-size: 14px; margin: 10px 0;">Next games in <span id="countdown">${getTimeUntilNextGame()}</span></p>
+    `;
+  } else {
+    gameOverHTML += `<p style="color: #666; font-size: 14px; margin: 10px 0;">Next game in <span id="countdown">${getTimeUntilNextGame()}</span></p>`;
+  }
+
+  gameOverHTML += createShareWidget(!nextGame && gamesPerDay > 1);
+  gameOverHTML += `<a href="resort.html?id=${game.id}" class="resort-details-link">View Resort Details</a>`;
+
+  gameOverElem.innerHTML = gameOverHTML;
+  document.getElementById('game').appendChild(gameOverElem);
+
+  attachShareListeners();
+
+  const nextBtn = document.getElementById('next-game-btn');
+  if (nextBtn && nextGame) {
+    nextBtn.addEventListener('click', () => selectGame(nextGame.game));
+  }
+
+  if (!nextGame) {
+    startCountdownTimer();
+  }
+}
+
+function startCountdownTimer() {
+  const countdownInterval = setInterval(() => {
+    const countdownElement = document.getElementById('countdown');
+    if (countdownElement) {
+      countdownElement.textContent = getTimeUntilNextGame();
+    } else {
+      clearInterval(countdownInterval);
+    }
+  }, 60000);
+}
+
+// Function to calculate time until next game (midnight UTC)
+function getTimeUntilNextGame() {
+  const now = new Date();
+  const tomorrow = new Date(now);
+  tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
+  tomorrow.setUTCHours(0, 0, 0, 0);
+
+  const msUntilTomorrow = tomorrow.getTime() - now.getTime();
+  const hoursUntil = Math.floor(msUntilTomorrow / (1000 * 60 * 60));
+  const minutesUntil = Math.floor((msUntilTomorrow % (1000 * 60 * 60)) / (1000 * 60));
+
+  return `${hoursUntil}h ${minutesUntil}m`;
 }
 
 // Create share widget HTML
-function createShareWidget() {
+function createShareWidget(includeShareAll) {
   const hasNativeShare = navigator.share !== undefined;
-  
+
   return `
     <div class="share-widget">
       <button id="share-btn" class="share-button">
@@ -695,6 +732,16 @@ function createShareWidget() {
         </svg>
         Copy Results
       </button>
+      ${includeShareAll ? `
+      <button id="share-all-btn" class="share-button">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+          <polyline points="16 6 12 2 8 6"></polyline>
+          <line x1="12" y1="2" x2="12" y2="15"></line>
+        </svg>
+        Copy All ${gamesPerDay} Games
+      </button>
+      ` : ''}
       ${hasNativeShare ? `
       <button id="native-share-btn" class="share-button">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -717,32 +764,39 @@ function attachShareListeners() {
   if (shareBtn) {
     shareBtn.addEventListener('click', copyShareText);
   }
-  
+
+  const shareAllBtn = document.getElementById('share-all-btn');
+  if (shareAllBtn) {
+    shareAllBtn.addEventListener('click', copyShareAllText);
+  }
+
   const nativeShareBtn = document.getElementById('native-share-btn');
   if (nativeShareBtn) {
     nativeShareBtn.addEventListener('click', nativeShare);
   }
 }
 
+// ==================== Input / dropdown / page setup ====================
+
 // Show dropdown options based on input
 function updateDropdown() {
   const input = document.getElementById('guess-input');
   const dropdown = document.getElementById('resort-dropdown');
-  
+
   const searchText = input.value.trim().toLowerCase();
-  
+
   if (searchText.length === 0) {
     dropdown.innerHTML = '';
     dropdown.style.display = 'none';
     return;
   }
-  
-  const filteredResorts = window.availableResorts.filter(resort => 
+
+  const filteredResorts = window.availableResorts.filter(resort =>
     resort.name.toLowerCase().includes(searchText)
   );
-  
+
   dropdown.innerHTML = '';
-  
+
   if (filteredResorts.length > 0) {
     filteredResorts.forEach(resort => {
       const option = document.createElement('div');
@@ -751,13 +805,13 @@ function updateDropdown() {
         ${getCountryFlag(resort.country_code)}
         <span>${resort.name}</span>
       `;
-      
+
       option.addEventListener('click', () => {
         input.value = resort.name;
         dropdown.innerHTML = '';
         dropdown.style.display = 'none';
       });
-      
+
       dropdown.appendChild(option);
     });
     dropdown.style.display = 'block';
@@ -769,69 +823,69 @@ function updateDropdown() {
 // Function to create initial game UI
 function createGameUI() {
   console.log("Creating game UI...");
-  
+
   const searchContainer = document.createElement('div');
   searchContainer.className = 'search-container';
   searchContainer.innerHTML = `
     <input type="text" id="guess-input" placeholder="Pick a ski resort">
     <div id="resort-dropdown" class="dropdown"></div>
   `;
-  
+
   const guessForm = document.createElement('div');
   guessForm.id = 'guess-form';
   guessForm.appendChild(searchContainer);
-  
+
   const guessButton = document.createElement('button');
   guessButton.textContent = 'Guess';
   guessButton.onclick = makeGuess;
   guessForm.appendChild(guessButton);
-  
+
   const gameElement = document.getElementById('game');
   const guessesElement = document.getElementById('guesses');
-  
+
   if (gameElement && guessesElement) {
     gameElement.insertBefore(guessForm, guessesElement);
   } else {
     console.error("Required elements not found");
   }
-  
+
   if (!document.getElementById('attempts-left')) {
     const attemptsLeft = document.createElement('div');
     attemptsLeft.id = 'attempts-left';
     attemptsLeft.textContent = `${MAX_ATTEMPTS} guesses remaining`;
     gameElement.appendChild(attemptsLeft);
   }
-  
+
   const input = document.getElementById('guess-input');
-  
+
   if (input) {
     input.addEventListener('input', updateDropdown);
-    
+
     input.addEventListener('keypress', (e) => {
       if (e.key === 'Enter') {
         makeGuess();
       }
     });
   }
-  
+
   document.addEventListener('click', (e) => {
     const dropdown = document.getElementById('resort-dropdown');
     if (dropdown && e.target.id !== 'guess-input' && !e.target.classList.contains('dropdown-item')) {
       dropdown.style.display = 'none';
     }
   });
-  
+
   console.log("Game UI created");
 }
 
 // Document ready function
 document.addEventListener('DOMContentLoaded', function() {
   console.log("DOM fully loaded");
-  
+
   const loaderContainer = document.querySelector('.loader-container');
   if (loaderContainer && !document.querySelector('.loading-text')) {
     loaderContainer.style.flexDirection = 'column';
-    
+
     const loadingText = document.createElement('div');
     loadingText.className = 'loading-text';
     loadingText.textContent = 'Loading...';
@@ -847,7 +901,7 @@ document.addEventListener('DOMContentLoaded', function() {
     `;
     loaderContainer.appendChild(loadingText);
   }
-  
+
   const trailMap = document.getElementById('trail-map');
   if (trailMap) {
     trailMap.addEventListener('load', function() {
@@ -858,7 +912,7 @@ document.addEventListener('DOMContentLoaded', function() {
         loadingText.style.opacity = '0';
       }
     });
-    
+
     setTimeout(() => {
       const container = document.getElementById('map-container');
       container.classList.add('loaded');
@@ -868,7 +922,7 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     }, 5000);
   }
-  
+
   createGameUI();
   loadGameData();
 });

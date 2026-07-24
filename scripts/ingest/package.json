@@ -1,0 +1,10 @@
+{
+  "name": "resortle-ingest",
+  "private": true,
+  "type": "module",
+  "description": "Tooling for adding new resorts + trail maps to Resortle",
+  "dependencies": {
+    "csv-parse": "^5.5.0",
+    "sharp": "^0.33.0"
+  }
+}
