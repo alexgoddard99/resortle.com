@@ -126,17 +126,6 @@ function generateShareText(gameNum) {
   return shareText;
 }
 
-function generateShareAllText() {
-  const nums = Object.keys(games).map(Number).sort((a, b) => a - b);
-  let shareText = `Resortle ${todaysDate}\n`;
-  shareText += nums.map(n => scoreFor(games[n])).join(' · ') + '\n';
-  nums.forEach(n => {
-    shareText += `\nGame ${n}\n${emojiGridFor(games[n])}`;
-  });
-  shareText += `\n${window.location.origin}`;
-  return shareText;
-}
-
 async function copyTextToClipboard(text, btn) {
   try {
     await navigator.clipboard.writeText(text);
@@ -160,11 +149,6 @@ async function copyTextToClipboard(text, btn) {
 async function copyShareText() {
   const ok = await copyTextToClipboard(generateShareText(currentGame), document.getElementById('share-btn'));
   if (ok) trackShare('clipboard', currentGame);
-}
-
-async function copyShareAllText() {
-  const ok = await copyTextToClipboard(generateShareAllText(), document.getElementById('share-all-btn'));
-  if (ok) trackShare('clipboard_all', currentGame);
 }
 
 async function nativeShare() {
@@ -220,11 +204,10 @@ async function loadGameData() {
 
     migrateLegacyResult();
     hydrateGames(dailyGames);
-    renderGameTabs();
 
-    // Open the first unfinished game, or game 1 if everything is done
+    // Open the first unfinished game, or the last game if everything is done
     const firstUnfinished = Object.values(games).find(g => !g.over);
-    selectGame(firstUnfinished ? firstUnfinished.game : 1);
+    selectGame(firstUnfinished ? firstUnfinished.game : gamesPerDay);
   } catch (error) {
     console.error('Error loading game data:', error);
     alert('Failed to load game data. Please refresh the page.');
@@ -279,37 +262,19 @@ function allGamesComplete() {
   return Object.values(games).every(g => g.over);
 }
 
-// ==================== Game tabs ====================
+// ==================== Puzzle indicator ====================
 
 function renderGameTabs() {
-  const tabsContainer = document.getElementById('game-tabs');
-  if (!tabsContainer) return;
+  const indicator = document.getElementById('game-tabs');
+  if (!indicator) return;
 
   if (gamesPerDay <= 1) {
-    tabsContainer.style.display = 'none';
+    indicator.style.display = 'none';
     return;
   }
 
-  tabsContainer.style.display = 'flex';
-  tabsContainer.innerHTML = '';
-
-  Object.values(games).forEach(g => {
-    const tab = document.createElement('button');
-    tab.className = 'game-tab';
-    if (g.game === currentGame) tab.classList.add('active');
-    if (g.over) tab.classList.add(g.won ? 'won' : 'lost');
-
-    let status = '·';
-    if (g.over) {
-      status = g.won ? '✓' : '✗';
-    } else if (g.attempts.length > 0) {
-      status = `${g.attempts.length}/${MAX_ATTEMPTS}`;
-    }
-
-    tab.innerHTML = `<span class="game-tab-label">Game ${g.game}</span><span class="game-tab-status">${status}</span>`;
-    tab.addEventListener('click', () => selectGame(g.game));
-    tabsContainer.appendChild(tab);
-  });
+  indicator.style.display = 'block';
+  indicator.innerHTML = `<span class="game-indicator">Puzzle ${currentGame} of ${gamesPerDay}</span>`;
 }
 
 function selectGame(gameNum) {
@@ -675,7 +640,7 @@ async function showGameOverPanel(game) {
     gameOverHTML += `<p style="color: #666; font-size: 14px; margin: 10px 0;">Next game in <span id="countdown">${getTimeUntilNextGame()}</span></p>`;
   }
 
-  gameOverHTML += createShareWidget(!nextGame && gamesPerDay > 1);
+  gameOverHTML += createShareWidget();
   gameOverHTML += `<a href="resort.html?id=${game.id}" class="resort-details-link">View Resort Details</a>`;
 
   gameOverElem.innerHTML = gameOverHTML;
@@ -719,7 +684,7 @@ function getTimeUntilNextGame() {
 }
 
 // Create share widget HTML
-function createShareWidget(includeShareAll) {
+function createShareWidget() {
   const hasNativeShare = navigator.share !== undefined;
 
   return `
@@ -732,16 +697,6 @@ function createShareWidget(includeShareAll) {
         </svg>
         Copy Results
       </button>
-      ${includeShareAll ? `
-      <button id="share-all-btn" class="share-button">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-          <polyline points="16 6 12 2 8 6"></polyline>
-          <line x1="12" y1="2" x2="12" y2="15"></line>
-        </svg>
-        Copy All ${gamesPerDay} Games
-      </button>
-      ` : ''}
       ${hasNativeShare ? `
       <button id="native-share-btn" class="share-button">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -763,11 +718,6 @@ function attachShareListeners() {
   const shareBtn = document.getElementById('share-btn');
   if (shareBtn) {
     shareBtn.addEventListener('click', copyShareText);
-  }
-
-  const shareAllBtn = document.getElementById('share-all-btn');
-  if (shareAllBtn) {
-    shareAllBtn.addEventListener('click', copyShareAllText);
   }
 
   const nativeShareBtn = document.getElementById('native-share-btn');

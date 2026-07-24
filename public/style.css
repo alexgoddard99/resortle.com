@@ -736,53 +736,16 @@ svg {
       width: 100%;
     }
   }
-/* Game tabs (multiple games per day) */
+/* Daily puzzle indicator (multiple games per day) */
 #game-tabs {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 12px;
-    justify-content: center;
+    text-align: center;
+    margin-bottom: 10px;
 }
 
-.game-tab {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 8px 14px;
-    border: 2px solid #ddd;
-    border-radius: 20px;
-    background-color: white;
-    color: #333;
-    font-size: 14px;
-    cursor: pointer;
-    transition: all 0.15s ease;
-}
-
-.game-tab:hover {
-    border-color: #3498db;
-}
-
-.game-tab.active {
-    border-color: #3498db;
-    background-color: #3498db;
-    color: white;
-}
-
-.game-tab.won .game-tab-status {
-    color: #2e7d32;
-}
-
-.game-tab.lost .game-tab-status {
-    color: #c62828;
-}
-
-.game-tab.active .game-tab-status {
-    color: white;
-}
-
-.game-tab-status {
-    font-weight: bold;
+.game-indicator {
     font-size: 13px;
+    color: #888;
+    letter-spacing: 0.03em;
 }
 
 .next-game-button {
