@@ -63,13 +63,26 @@ function trackGuess(guessedResortName, attemptNumber, distance, isCorrect, gameN
   }
 }
 
-function trackGameEnd(targetResortName, attemptsCount, isWin, gameNum) {
+function trackGameEnd(targetResortName, attemptsCount, isWin, gameNum, gamesCompletedToday) {
   if (typeof gtag === 'function') {
     gtag('event', 'game_end', {
       'target_resort': targetResortName,
       'attempts_count': attemptsCount,
       'is_win': isWin,
-      'game_number': gameNum
+      'game_number': gameNum,
+      'games_completed_today': gamesCompletedToday
+    });
+  }
+}
+
+// Fired once when the user's final game of the day ends
+function trackAllGamesComplete() {
+  if (typeof gtag === 'function') {
+    const finished = Object.values(games);
+    gtag('event', 'all_games_complete', {
+      'games_per_day': gamesPerDay,
+      'wins': finished.filter(g => g.won).length,
+      'total_attempts': finished.reduce((sum, g) => sum + g.attempts.length, 0)
     });
   }
 }
@@ -569,7 +582,11 @@ async function endGame(game, correctResortName) {
     localStorage.setItem('resortle_last_played', todaysDate);
   }
 
-  trackGameEnd(game.targetName, game.attempts.length, game.won, game.game);
+  const gamesCompletedToday = Object.values(games).filter(g => g.over).length;
+  trackGameEnd(game.targetName, game.attempts.length, game.won, game.game, gamesCompletedToday);
+  if (allGamesComplete()) {
+    trackAllGamesComplete();
+  }
 
   const input = document.getElementById('guess-input');
   if (input) {
