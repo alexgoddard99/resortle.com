@@ -40,13 +40,3 @@ Thumbs.db
 scripts/scrub-maps/.venv/
 scripts/scrub-maps/previews/
 scripts/ingest/*.report.json
-
-# Raw harvested map sources and pristine originals (large; R2 + local only)
-data/skimap/*.jpg
-data/skimap/*.png
-data/skimap/*.webp
-data/skimap/*.tif
-data/trail-maps/originals/
-scripts/scrub-maps/*.log
-scripts/scrub-maps/scrub-leaks.json
-scripts/scrub-maps/__pycache__/

@@ -2,7 +2,7 @@
 const API_BASE_URL = ['localhost', '127.0.0.1'].includes(window.location.hostname)
     ? 'http://localhost:8787/api'
     : 'https://resortle-api.afg53.workers.dev/api';
-const MAP_VERSION = 3; // keep in sync with script.js
+const MAP_VERSION = 2; // keep in sync with script.js
 
 document.addEventListener('DOMContentLoaded', async function() {
     // Extract resort ID from URL parameters

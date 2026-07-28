@@ -1,1192 +1,958 @@
 {
-  "resorts": [
-    {
-      "name": "49 Degrees North",
-      "latitude": 48.3012,
-      "longitude": -117.5627,
-      "difficulty": "Medium",
-      "region": "Washington",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Adelboden",
-      "latitude": 46.49,
-      "longitude": 7.56,
-      "difficulty": "Intermediate",
-      "region": "Bernese Oberland",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Alagna",
-      "latitude": 45.85,
-      "longitude": 7.94,
-      "difficulty": "Expert",
-      "region": "Piedmont",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Alpbach",
-      "latitude": 47.4,
-      "longitude": 11.94,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Alpe d'Huez",
-      "latitude": 45.0909,
-      "longitude": 6.0678,
-      "difficulty": "Medium",
-      "region": "Auvergne-Rhône-Alpes",
-      "country_code": "FR",
-      "country": "FR"
-    },
-    {
-      "name": "Alpe di Siusi",
-      "latitude": 46.54,
-      "longitude": 11.62,
-      "difficulty": "Beginner",
-      "region": "South Tyrol",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Alta",
-      "latitude": 40.5884,
-      "longitude": -111.6386,
-      "difficulty": "Hard",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Alta Badia",
-      "latitude": 46.55,
-      "longitude": 11.87,
-      "difficulty": "Intermediate",
-      "region": "South Tyrol",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Alyeska",
-      "latitude": 60.97,
-      "longitude": -149.1,
-      "difficulty": "Advanced",
-      "region": "Alaska",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Andermatt",
-      "latitude": 46.63,
-      "longitude": 8.59,
-      "difficulty": "Advanced",
-      "region": "Uri",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Angel Fire",
-      "latitude": 36.3873,
-      "longitude": -105.2723,
-      "difficulty": "Medium",
-      "region": "New Mexico",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Apex",
-      "latitude": 49.39,
-      "longitude": -119.9,
-      "difficulty": "Intermediate",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Appi Kogen",
-      "latitude": 39.95,
-      "longitude": 140.94,
-      "difficulty": "Intermediate",
-      "region": "Iwate",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Arabba",
-      "latitude": 46.5,
-      "longitude": 11.87,
-      "difficulty": "Advanced",
-      "region": "Veneto",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Arapahoe Basin",
-      "latitude": 39.6425,
-      "longitude": -105.8719,
-      "difficulty": "Hard",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Åre",
-      "latitude": 63.4,
-      "longitude": 13.0833,
-      "difficulty": "Medium",
-      "region": "Jämtland",
-      "country_code": "SE",
-      "country": "SE"
-    },
-    {
-      "name": "Arizona Snowbowl",
-      "latitude": 35.33,
-      "longitude": -111.71,
-      "difficulty": "Intermediate",
-      "region": "Arizona",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Arosa",
-      "latitude": 46.78,
-      "longitude": 9.68,
-      "difficulty": "Intermediate",
-      "region": "Graubünden",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Aspen Highlands",
-      "latitude": 39.18,
-      "longitude": -106.86,
-      "difficulty": "Expert",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Aspen Mountain",
-      "latitude": 39.19,
-      "longitude": -106.82,
-      "difficulty": "Advanced",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Aspen Snowmass",
-      "latitude": 39.2084,
-      "longitude": -106.949,
-      "difficulty": "Hard",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Attitash",
-      "latitude": 44.0829,
-      "longitude": -71.2295,
-      "difficulty": "Medium",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Auli",
-      "latitude": 30.53,
-      "longitude": 79.57,
-      "difficulty": "Intermediate",
-      "region": "Uttarakhand",
-      "country_code": "IN",
-      "country": "India"
-    },
-    {
-      "name": "Axamer Lizum",
-      "latitude": 47.19,
-      "longitude": 11.3,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Bad Gastein",
-      "latitude": 47.11,
-      "longitude": 13.13,
-      "difficulty": "Advanced",
-      "region": "Salzburg",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Banff Sunshine",
-      "latitude": 51.1152,
-      "longitude": -115.7631,
-      "difficulty": "Medium",
-      "region": "Alberta",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Bansko",
-      "latitude": 41.8376,
-      "longitude": 23.4858,
-      "difficulty": "Medium",
-      "region": "Blagoevgrad",
-      "country_code": "BG",
-      "country": "BG"
-    },
-    {
-      "name": "Bardonecchia",
-      "latitude": 45.08,
-      "longitude": 6.7,
-      "difficulty": "Intermediate",
-      "region": "Piedmont",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Bear Mountain",
-      "latitude": 34.23,
-      "longitude": -116.86,
-      "difficulty": "Intermediate",
-      "region": "California",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Bear Valley",
-      "latitude": 38.4926,
-      "longitude": -120.0444,
-      "difficulty": "Medium",
-      "region": "California",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Beaver Creek",
-      "latitude": 39.6042,
-      "longitude": -106.5165,
-      "difficulty": "Medium",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Beaver Mountain",
-      "latitude": 41.97,
-      "longitude": -111.54,
-      "difficulty": "Intermediate",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Beech Mountain",
-      "latitude": 36.19,
-      "longitude": -81.87,
-      "difficulty": "Intermediate",
-      "region": "North Carolina",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Belleayre",
-      "latitude": 42.13,
-      "longitude": -74.51,
-      "difficulty": "Intermediate",
-      "region": "New York",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Berkshire East",
-      "latitude": 42.61,
-      "longitude": -72.89,
-      "difficulty": "Intermediate",
-      "region": "Massachusetts",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Big Bear",
-      "latitude": 34.2367,
-      "longitude": -116.8867,
-      "difficulty": "Easy",
-      "region": "California",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Big Sky",
-      "latitude": 45.2774,
-      "longitude": -111.4579,
-      "difficulty": "Hard",
-      "region": "Montana",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Big White",
-      "latitude": 49.7352,
-      "longitude": -118.9433,
-      "difficulty": "Medium",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Blue Mountain (Ontario)",
-      "latitude": 44.5,
-      "longitude": -80.31,
-      "difficulty": "Intermediate",
-      "region": "Ontario",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Blue Mountain Resort",
-      "latitude": 40.82,
-      "longitude": -75.51,
-      "difficulty": "Intermediate",
-      "region": "Pennsylvania",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Bogus Basin",
-      "latitude": 43.7649,
-      "longitude": -116.102,
-      "difficulty": "Medium",
-      "region": "Idaho",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Bolton Valley",
-      "latitude": 44.4223,
-      "longitude": -72.8513,
-      "difficulty": "Medium",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Boreal",
-      "latitude": 39.33,
-      "longitude": -120.35,
-      "difficulty": "Beginner",
-      "region": "California",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Bormio",
-      "latitude": 46.47,
-      "longitude": 10.37,
-      "difficulty": "Intermediate",
-      "region": "Lombardy",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Borovets",
-      "latitude": 42.27,
-      "longitude": 23.61,
-      "difficulty": "Intermediate",
-      "region": "Sofia Province",
-      "country_code": "BG",
-      "country": "Bulgaria"
-    },
-    {
-      "name": "Breckenridge",
-      "latitude": 39.4817,
-      "longitude": -106.0384,
-      "difficulty": "Hard",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Bretton Woods",
-      "latitude": 44.2717,
-      "longitude": -71.4619,
-      "difficulty": "Medium",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Brian Head",
-      "latitude": 37.7,
-      "longitude": -112.85,
-      "difficulty": "Intermediate",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Bridger Bowl",
-      "latitude": 45.8171,
-      "longitude": -110.8962,
-      "difficulty": "Medium",
-      "region": "Montana",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Brighton",
-      "latitude": 40.598,
-      "longitude": -111.581,
-      "difficulty": "Medium",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Bristol Mountain",
-      "latitude": 42.74,
-      "longitude": -77.4,
-      "difficulty": "Intermediate",
-      "region": "New York",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Bromley",
-      "latitude": 43.21,
-      "longitude": -72.94,
-      "difficulty": "Intermediate",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Bromont",
-      "latitude": 45.29,
-      "longitude": -72.66,
-      "difficulty": "Intermediate",
-      "region": "Quebec",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Brundage",
-      "latitude": 45.01,
-      "longitude": -116.15,
-      "difficulty": "Intermediate",
-      "region": "Idaho",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Burke Mountain",
-      "latitude": 44.588,
-      "longitude": -71.9164,
-      "difficulty": "Medium",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Buttermilk",
-      "latitude": 39.21,
-      "longitude": -106.86,
-      "difficulty": "Beginner",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Cairngorm Mountain",
-      "latitude": 57.13,
-      "longitude": -3.67,
-      "difficulty": "Intermediate",
-      "region": "Scotland",
-      "country_code": "GB",
-      "country": "United Kingdom"
-    },
-    {
-      "name": "Camelback",
-      "latitude": 41.05,
-      "longitude": -75.36,
-      "difficulty": "Intermediate",
-      "region": "Pennsylvania",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Canazei",
-      "latitude": 46.48,
-      "longitude": 11.77,
-      "difficulty": "Intermediate",
-      "region": "Trentino",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Cannon Mountain",
-      "latitude": 44.1777,
-      "longitude": -71.7492,
-      "difficulty": "Hard",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Castle Mountain",
-      "latitude": 49.32,
-      "longitude": -114.41,
-      "difficulty": "Advanced",
-      "region": "Alberta",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Cataloochee",
-      "latitude": 35.56,
-      "longitude": -83.09,
-      "difficulty": "Intermediate",
-      "region": "North Carolina",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Catamount",
-      "latitude": 42.17,
-      "longitude": -73.47,
-      "difficulty": "Intermediate",
-      "region": "New York",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Cerro Castor",
-      "latitude": -54.73,
-      "longitude": -68.02,
-      "difficulty": "Intermediate",
-      "region": "Tierra del Fuego",
-      "country_code": "AR",
-      "country": "Argentina"
-    },
-    {
-      "name": "Cerro Catedral",
-      "latitude": -41.1736,
-      "longitude": -71.5522,
-      "difficulty": "Medium",
-      "region": "Río Negro",
-      "country_code": "AR",
-      "country": "AR"
-    },
-    {
-      "name": "Chamonix",
-      "latitude": 45.9237,
-      "longitude": 6.8694,
-      "difficulty": "Hard",
-      "region": "Auvergne-Rhône-Alpes",
-      "country_code": "FR",
-      "country": "FR"
-    },
-    {
-      "name": "Champéry",
-      "latitude": 46.18,
-      "longitude": 6.87,
-      "difficulty": "Intermediate",
-      "region": "Valais",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Champoluc",
-      "latitude": 45.83,
-      "longitude": 7.73,
-      "difficulty": "Intermediate",
-      "region": "Aosta Valley",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Chamrousse",
-      "latitude": 45.12,
-      "longitude": 5.88,
-      "difficulty": "Intermediate",
-      "region": "Isère",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Chapelco",
-      "latitude": -40.18,
-      "longitude": -71.29,
-      "difficulty": "Intermediate",
-      "region": "Neuquén",
-      "country_code": "AR",
-      "country": "Argentina"
-    },
-    {
-      "name": "Charlotte Pass",
-      "latitude": -36.43,
-      "longitude": 148.33,
-      "difficulty": "Intermediate",
-      "region": "New South Wales",
-      "country_code": "AU",
-      "country": "Australia"
-    },
-    {
-      "name": "Châtel",
-      "latitude": 46.26,
-      "longitude": 6.84,
-      "difficulty": "Intermediate",
-      "region": "Haute-Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "China Peak",
-      "latitude": 37.2367,
-      "longitude": -119.1573,
-      "difficulty": "Medium",
-      "region": "California",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Copper Mountain",
-      "latitude": 39.5021,
-      "longitude": -106.151,
-      "difficulty": "Medium",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Coronet Peak",
-      "latitude": -44.9297,
-      "longitude": 168.735,
-      "difficulty": "Medium",
-      "region": "Otago",
-      "country_code": "NZ",
-      "country": "NZ"
-    },
-    {
-      "name": "Corralco",
-      "latitude": -38.43,
-      "longitude": -71.55,
-      "difficulty": "Intermediate",
-      "region": "Araucanía",
-      "country_code": "CL",
-      "country": "Chile"
-    },
-    {
-      "name": "Cortina d'Ampezzo",
-      "latitude": 46.5403,
-      "longitude": 12.1389,
-      "difficulty": "Medium",
-      "region": "Veneto",
-      "country_code": "IT",
-      "country": "IT"
-    },
-    {
-      "name": "Courchevel",
-      "latitude": 45.4153,
-      "longitude": 6.634,
-      "difficulty": "Medium",
-      "region": "Auvergne-Rhône-Alpes",
-      "country_code": "FR",
-      "country": "FR"
-    },
-    {
-      "name": "Courmayeur",
-      "latitude": 45.79,
-      "longitude": 6.97,
-      "difficulty": "Intermediate",
-      "region": "Aosta Valley",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Cranmore",
-      "latitude": 44.06,
-      "longitude": -71.11,
-      "difficulty": "Intermediate",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Crans-Montana",
-      "latitude": 46.31,
-      "longitude": 7.48,
-      "difficulty": "Intermediate",
-      "region": "Valais",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Crested Butte",
-      "latitude": 38.8697,
-      "longitude": -106.9659,
-      "difficulty": "Hard",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Crystal Mountain",
-      "latitude": 46.9355,
-      "longitude": -121.4749,
-      "difficulty": "Hard",
-      "region": "Washington",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Cypress Mountain",
-      "latitude": 49.3967,
-      "longitude": -123.204,
-      "difficulty": "Medium",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Deer Valley",
-      "latitude": 40.6374,
-      "longitude": -111.4783,
-      "difficulty": "Medium",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Diamond Peak",
-      "latitude": 39.25,
-      "longitude": -119.92,
-      "difficulty": "Intermediate",
-      "region": "Nevada",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Discovery",
-      "latitude": 46.25,
-      "longitude": -113.24,
-      "difficulty": "Advanced",
-      "region": "Montana",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Dodge Ridge",
-      "latitude": 38.19,
-      "longitude": -119.95,
-      "difficulty": "Intermediate",
-      "region": "California",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "El Colorado",
-      "latitude": -33.35,
-      "longitude": -70.29,
-      "difficulty": "Intermediate",
-      "region": "Santiago",
-      "country_code": "CL",
-      "country": "Chile"
-    },
-    {
-      "name": "Eldora",
-      "latitude": 39.94,
-      "longitude": -105.58,
-      "difficulty": "Intermediate",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Elk Mountain",
-      "latitude": 41.72,
-      "longitude": -75.56,
-      "difficulty": "Intermediate",
-      "region": "Pennsylvania",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Falls Creek",
-      "latitude": -36.87,
-      "longitude": 147.28,
-      "difficulty": "Intermediate",
-      "region": "Victoria",
-      "country_code": "AU",
-      "country": "Australia"
-    },
-    {
-      "name": "Fernie",
-      "latitude": 49.464,
-      "longitude": -115.0874,
-      "difficulty": "Hard",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Flachau",
-      "latitude": 47.34,
-      "longitude": 13.39,
-      "difficulty": "Intermediate",
-      "region": "Salzburg",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Flaine",
-      "latitude": 46,
-      "longitude": 6.69,
-      "difficulty": "Intermediate",
-      "region": "Haute-Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Geilo",
-      "latitude": 60.53,
-      "longitude": 8.21,
-      "difficulty": "Intermediate",
-      "region": "Buskerud",
-      "country_code": "NO",
-      "country": "Norway"
-    },
-    {
-      "name": "Glencoe Mountain",
-      "latitude": 56.63,
-      "longitude": -4.84,
-      "difficulty": "Advanced",
-      "region": "Scotland",
-      "country_code": "GB",
-      "country": "United Kingdom"
-    },
-    {
-      "name": "Gore Mountain",
-      "latitude": 43.6737,
-      "longitude": -74.0068,
-      "difficulty": "Medium",
-      "region": "New York",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Grand Targhee",
-      "latitude": 43.7885,
-      "longitude": -110.9589,
-      "difficulty": "Medium",
-      "region": "Wyoming",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Grandvalira",
-      "latitude": 42.55,
-      "longitude": 1.65,
-      "difficulty": "Medium",
-      "region": "Encamp",
-      "country_code": "AD",
-      "country": "AD"
-    },
-    {
-      "name": "Greek Peak",
-      "latitude": 42.5,
-      "longitude": -76.14,
-      "difficulty": "Intermediate",
-      "region": "New York",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Gressoney",
-      "latitude": 45.78,
-      "longitude": 7.83,
-      "difficulty": "Intermediate",
-      "region": "Aosta Valley",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Grouse Mountain",
-      "latitude": 49.3789,
-      "longitude": -123.0828,
-      "difficulty": "Medium",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Gstaad",
-      "latitude": 46.47,
-      "longitude": 7.28,
-      "difficulty": "Intermediate",
-      "region": "Bernese Oberland",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Gulmarg",
-      "latitude": 34.0494,
-      "longitude": 74.3814,
-      "difficulty": "Hard",
-      "region": "Jammu and Kashmir",
-      "country_code": "IN",
-      "country": "IN"
-    },
-    {
-      "name": "Gunstock",
-      "latitude": 43.52,
-      "longitude": -71.36,
-      "difficulty": "Intermediate",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Hafjell",
-      "latitude": 61.23,
-      "longitude": 10.44,
-      "difficulty": "Intermediate",
-      "region": "Innlandet",
-      "country_code": "NO",
-      "country": "Norway"
-    },
-    {
-      "name": "Hakuba",
-      "latitude": 36.698,
-      "longitude": 137.832,
-      "difficulty": "Medium",
-      "region": "Nagano",
-      "country_code": "JP",
-      "country": "JP"
-    },
-    {
-      "name": "Heavenly",
-      "latitude": 38.9353,
-      "longitude": -119.94,
-      "difficulty": "Medium",
-      "region": "California",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Hemsedal",
-      "latitude": 60.86,
-      "longitude": 8.55,
-      "difficulty": "Intermediate",
-      "region": "Buskerud",
-      "country_code": "NO",
-      "country": "Norway"
-    },
-    {
-      "name": "High1",
-      "latitude": 37.2,
-      "longitude": 128.83,
-      "difficulty": "Intermediate",
-      "region": "Gangwon",
-      "country_code": "KR",
-      "country": "South Korea"
-    },
-    {
-      "name": "Hintertux",
-      "latitude": 47.06,
-      "longitude": 11.66,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Holiday Valley",
-      "latitude": 42.26,
-      "longitude": -78.66,
-      "difficulty": "Intermediate",
-      "region": "New York",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Homewood",
-      "latitude": 39.08,
-      "longitude": -120.16,
-      "difficulty": "Intermediate",
-      "region": "California",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Hoodoo",
-      "latitude": 44.41,
-      "longitude": -121.87,
-      "difficulty": "Intermediate",
-      "region": "Oregon",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Isola 2000",
-      "latitude": 44.19,
-      "longitude": 7.16,
-      "difficulty": "Intermediate",
-      "region": "Alpes-Maritimes",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Jackson Hole",
-      "latitude": 43.5875,
-      "longitude": -110.8272,
-      "difficulty": "Hard",
-      "region": "Wyoming",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Jasná",
-      "latitude": 48.96,
-      "longitude": 19.58,
-      "difficulty": "Intermediate",
-      "region": "Liptov",
-      "country_code": "SK",
-      "country": "Slovakia"
-    },
-    {
-      "name": "Jay Peak",
-      "latitude": 44.9244,
-      "longitude": -72.5042,
-      "difficulty": "Hard",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Jiminy Peak",
-      "latitude": 42.56,
-      "longitude": -73.29,
-      "difficulty": "Intermediate",
-      "region": "Massachusetts",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "June Mountain",
-      "latitude": 37.77,
-      "longitude": -119.09,
-      "difficulty": "Intermediate",
-      "region": "California",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Kaprun",
-      "latitude": 47.27,
-      "longitude": 12.76,
-      "difficulty": "Intermediate",
-      "region": "Salzburg",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Keystone",
-      "latitude": 39.6045,
-      "longitude": -105.9545,
-      "difficulty": "Medium",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Kicking Horse",
-      "latitude": 51.2977,
-      "longitude": -117.0495,
-      "difficulty": "Hard",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Killington",
-      "latitude": 43.6045,
-      "longitude": -72.8201,
-      "difficulty": "Medium",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Kimberley",
-      "latitude": 49.69,
-      "longitude": -116,
-      "difficulty": "Intermediate",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Kiroro",
-      "latitude": 43.07,
-      "longitude": 140.98,
-      "difficulty": "Intermediate",
-      "region": "Hokkaido",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Kitzbühel",
-      "latitude": 47.4444,
-      "longitude": 12.3917,
-      "difficulty": "Medium",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "AT"
-    },
-    {
-      "name": "Kranjska Gora",
-      "latitude": 46.48,
-      "longitude": 13.78,
-      "difficulty": "Intermediate",
-      "region": "Upper Carniola",
-      "country_code": "SI",
-      "country": "Slovenia"
-    },
-    {
-      "name": "Kronplatz",
-      "latitude": 46.74,
-      "longitude": 11.95,
-      "difficulty": "Intermediate",
-      "region": "South Tyrol",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Kvitfjell",
-      "latitude": 61.46,
-      "longitude": 10.14,
-      "difficulty": "Advanced",
-      "region": "Innlandet",
-      "country_code": "NO",
-      "country": "Norway"
-    },
-    {
-      "name": "La Clusaz",
-      "latitude": 45.9,
-      "longitude": 6.42,
-      "difficulty": "Intermediate",
-      "region": "Haute-Savoie",
-      "country_code": "FR",
-      "country": "France"
+    "resorts": [
+      {
+        "name": "Whistler Blackcomb",
+        "latitude": 50.1163,
+        "longitude": -122.9574,
+        "difficulty": "Hard",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Vail",
+        "latitude": 39.6061,
+        "longitude": -106.3550,
+        "difficulty": "Hard",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Park City",
+        "latitude": 40.6461,
+        "longitude": -111.4980,
+        "difficulty": "Medium",
+        "region": "Utah",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Killington",
+        "latitude": 43.6045,
+        "longitude": -72.8201,
+        "difficulty": "Medium",
+        "region": "Vermont",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mammoth Mountain",
+        "latitude": 37.6308,
+        "longitude": -119.0326,
+        "difficulty": "Hard",
+        "region": "California",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Banff Sunshine",
+        "latitude": 51.1152,
+        "longitude": -115.7631,
+        "difficulty": "Medium",
+        "region": "Alberta",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Breckenridge",
+        "latitude": 39.4817,
+        "longitude": -106.0384,
+        "difficulty": "Hard",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mont Tremblant",
+        "latitude": 46.2095,
+        "longitude": -74.5855,
+        "difficulty": "Medium",
+        "region": "Quebec",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Steamboat",
+        "latitude": 40.4572,
+        "longitude": -106.8045,
+        "difficulty": "Medium",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Big Sky",
+        "latitude": 45.2774,
+        "longitude": -111.4579,
+        "difficulty": "Hard",
+        "region": "Montana",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Aspen Snowmass",
+        "latitude": 39.2084,
+        "longitude": -106.9490,
+        "difficulty": "Hard",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Lake Louise",
+        "latitude": 51.4254,
+        "longitude": -116.1773,
+        "difficulty": "Medium",
+        "region": "Alberta",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Jackson Hole",
+        "latitude": 43.5875,
+        "longitude": -110.8272,
+        "difficulty": "Hard",
+        "region": "Wyoming",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Heavenly",
+        "latitude": 38.9353,
+        "longitude": -119.9400,
+        "difficulty": "Medium",
+        "region": "California",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Stowe",
+        "latitude": 44.5303,
+        "longitude": -72.7814,
+        "difficulty": "Medium",
+        "region": "Vermont",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Sun Valley",
+        "latitude": 43.6961,
+        "longitude": -114.3510,
+        "difficulty": "Medium",
+        "region": "Idaho",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Squaw Valley",
+        "latitude": 39.1969,
+        "longitude": -120.2359,
+        "difficulty": "Hard",
+        "region": "California",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Big White",
+        "latitude": 49.7352,
+        "longitude": -118.9433,
+        "difficulty": "Medium",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Copper Mountain",
+        "latitude": 39.5021,
+        "longitude": -106.1510,
+        "difficulty": "Medium",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Revelstoke",
+        "latitude": 50.9630,
+        "longitude": -118.1640,
+        "difficulty": "Hard",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Alta",
+        "latitude": 40.5884,
+        "longitude": -111.6386,
+        "difficulty": "Hard",
+        "region": "Utah",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Snowbird",
+        "latitude": 40.5830,
+        "longitude": -111.6556,
+        "difficulty": "Hard",
+        "region": "Utah",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mount Baker",
+        "latitude": 48.8573,
+        "longitude": -121.6674,
+        "difficulty": "Hard",
+        "region": "Washington",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Fernie",
+        "latitude": 49.4640,
+        "longitude": -115.0874,
+        "difficulty": "Hard",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Telluride",
+        "latitude": 37.9375,
+        "longitude": -107.8123,
+        "difficulty": "Hard",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Smugglers Notch",
+        "latitude": 44.5885,
+        "longitude": -72.7900,
+        "difficulty": "Medium",
+        "region": "Vermont",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Winter Park",
+        "latitude": 39.8868,
+        "longitude": -105.7625,
+        "difficulty": "Medium",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mont Saint Anne",
+        "latitude": 47.0755,
+        "longitude": -70.9070,
+        "difficulty": "Medium",
+        "region": "Quebec",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Keystone",
+        "latitude": 39.6045,
+        "longitude": -105.9545,
+        "difficulty": "Medium",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Sugarloaf",
+        "latitude": 45.0314,
+        "longitude": -70.3131,
+        "difficulty": "Hard",
+        "region": "Maine",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Panorama",
+        "latitude": 50.4583,
+        "longitude": -116.2366,
+        "difficulty": "Medium",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Stratton",
+        "latitude": 43.1134,
+        "longitude": -72.9081,
+        "difficulty": "Medium",
+        "region": "Vermont",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Brighton",
+        "latitude": 40.5980,
+        "longitude": -111.5810,
+        "difficulty": "Medium",
+        "region": "Utah",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Solitude",
+        "latitude": 40.6199,
+        "longitude": -111.5919,
+        "difficulty": "Medium",
+        "region": "Utah",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Beaver Creek",
+        "latitude": 39.6042,
+        "longitude": -106.5165,
+        "difficulty": "Medium",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Schweitzer",
+        "latitude": 48.3677,
+        "longitude": -116.6227,
+        "difficulty": "Medium",
+        "region": "Idaho",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Whitefish",
+        "latitude": 48.4801,
+        "longitude": -114.3366,
+        "difficulty": "Medium",
+        "region": "Montana",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Crystal Mountain",
+        "latitude": 46.9355,
+        "longitude": -121.4749,
+        "difficulty": "Hard",
+        "region": "Washington",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Jay Peak",
+        "latitude": 44.9244,
+        "longitude": -72.5042,
+        "difficulty": "Hard",
+        "region": "Vermont",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mount Hood Meadows",
+        "latitude": 45.3318,
+        "longitude": -121.6652,
+        "difficulty": "Medium",
+        "region": "Oregon",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Taos",
+        "latitude": 36.5972,
+        "longitude": -105.4545,
+        "difficulty": "Hard",
+        "region": "New Mexico",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Le Massif",
+        "latitude": 47.2789,
+        "longitude": -70.5735,
+        "difficulty": "Medium",
+        "region": "Quebec",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Arapahoe Basin",
+        "latitude": 39.6425,
+        "longitude": -105.8719,
+        "difficulty": "Hard",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Red Mountain",
+        "latitude": 49.1000,
+        "longitude": -117.8167,
+        "difficulty": "Hard",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Snowbasin",
+        "latitude": 41.2160,
+        "longitude": -111.8571,
+        "difficulty": "Medium",
+        "region": "Utah",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Big Bear",
+        "latitude": 34.2367,
+        "longitude": -116.8867,
+        "difficulty": "Easy",
+        "region": "California",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Sunday River",
+        "latitude": 44.4734,
+        "longitude": -70.8571,
+        "difficulty": "Medium",
+        "region": "Maine",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Lutsen Mountains",
+        "latitude": 47.6631,
+        "longitude": -90.7190,
+        "difficulty": "Medium",
+        "region": "Minnesota",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Kicking Horse",
+        "latitude": 51.2977,
+        "longitude": -117.0495,
+        "difficulty": "Hard",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Sierra at Tahoe",
+        "latitude": 38.8023,
+        "longitude": -120.0805,
+        "difficulty": "Medium",
+        "region": "California",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mount Washington",
+        "latitude": 49.7358,
+        "longitude": -125.2974,
+        "difficulty": "Medium",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Silver Star",
+        "latitude": 50.3642,
+        "longitude": -119.0496,
+        "difficulty": "Medium",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Monarch Mountain",
+        "latitude": 38.5121,
+        "longitude": -106.3320,
+        "difficulty": "Medium",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Angel Fire",
+        "latitude": 36.3873,
+        "longitude": -105.2723,
+        "difficulty": "Medium",
+        "region": "New Mexico",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Gore Mountain",
+        "latitude": 43.6737,
+        "longitude": -74.0068,
+        "difficulty": "Medium",
+        "region": "New York",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Waterville Valley",
+        "latitude": 43.9669,
+        "longitude": -71.5281,
+        "difficulty": "Medium",
+        "region": "New Hampshire",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Powder Mountain",
+        "latitude": 41.3800,
+        "longitude": -111.7800,
+        "difficulty": "Medium",
+        "region": "Utah",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Bear Valley",
+        "latitude": 38.4926,
+        "longitude": -120.0444,
+        "difficulty": "Medium",
+        "region": "California",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Snowshoe",
+        "latitude": 38.4101,
+        "longitude": -79.9937,
+        "difficulty": "Medium",
+        "region": "West Virginia",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Crested Butte",
+        "latitude": 38.8697,
+        "longitude": -106.9659,
+        "difficulty": "Hard",
+        "region": "Colorado",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Cypress Mountain",
+        "latitude": 49.3967,
+        "longitude": -123.2040,
+        "difficulty": "Medium",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Grouse Mountain",
+        "latitude": 49.3789,
+        "longitude": -123.0828,
+        "difficulty": "Medium",
+        "region": "British Columbia",
+        "country_code": "CA",
+        "country": "CA"
+      },
+      {
+        "name": "Bridger Bowl",
+        "latitude": 45.8171,
+        "longitude": -110.8962,
+        "difficulty": "Medium",
+        "region": "Montana",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Sugar Bowl",
+        "latitude": 39.3037,
+        "longitude": -120.3337,
+        "difficulty": "Medium",
+        "region": "California",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mount Sunapee",
+        "latitude": 43.3260,
+        "longitude": -72.0873,
+        "difficulty": "Medium",
+        "region": "New Hampshire",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mountain High",
+        "latitude": 34.3774,
+        "longitude": -117.6913,
+        "difficulty": "Medium",
+        "region": "California",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Burke Mountain",
+        "latitude": 44.5880,
+        "longitude": -71.9164,
+        "difficulty": "Medium",
+        "region": "Vermont",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "China Peak",
+        "latitude": 37.2367,
+        "longitude": -119.1573,
+        "difficulty": "Medium",
+        "region": "California",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Cannon Mountain",
+        "latitude": 44.1777,
+        "longitude": -71.7492,
+        "difficulty": "Hard",
+        "region": "New Hampshire",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mount Snow",
+        "latitude": 42.9602,
+        "longitude": -72.9204,
+        "difficulty": "Medium",
+        "region": "Vermont",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Bolton Valley",
+        "latitude": 44.4223,
+        "longitude": -72.8513,
+        "difficulty": "Medium",
+        "region": "Vermont",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mad River Glen",
+        "latitude": 44.2024,
+        "longitude": -72.9175,
+        "difficulty": "Hard",
+        "region": "Vermont",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Loon Mountain",
+        "latitude": 44.0361,
+        "longitude": -71.6214,
+        "difficulty": "Medium",
+        "region": "New Hampshire",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Grand Targhee",
+        "latitude": 43.7885,
+        "longitude": -110.9589,
+        "difficulty": "Medium",
+        "region": "Wyoming",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Niseko",
+        "latitude": 42.8048,
+        "longitude": 140.6874,
+        "difficulty": "Medium",
+        "region": "Hokkaido",
+        "country_code": "JP",
+        "country": "JP"
+      },
+      {
+        "name": "Hakuba",
+        "latitude": 36.6980,
+        "longitude": 137.8320,
+        "difficulty": "Medium",
+        "region": "Nagano",
+        "country_code": "JP",
+        "country": "JP"
+      },
+      {
+        "name": "Chamonix",
+        "latitude": 45.9237,
+        "longitude": 6.8694,
+        "difficulty": "Hard",
+        "region": "Auvergne-Rhône-Alpes",
+        "country_code": "FR",
+        "country": "FR"
+      },
+      {
+        "name": "Zermatt",
+        "latitude": 46.0207,
+        "longitude": 7.7491,
+        "difficulty": "Hard",
+        "region": "Valais",
+        "country_code": "CH",
+        "country": "CH"
+      },
+      {
+        "name": "St. Anton",
+        "latitude": 47.1300,
+        "longitude": 10.2700,
+        "difficulty": "Hard",
+        "region": "Tyrol",
+        "country_code": "AT",
+        "country": "AT"
+      },
+      {
+        "name": "Cortina d'Ampezzo",
+        "latitude": 46.5403,
+        "longitude": 12.1389,
+        "difficulty": "Medium",
+        "region": "Veneto",
+        "country_code": "IT",
+        "country": "IT"
+      },
+      {
+        "name": "Val d'Isère",
+        "latitude": 45.4501,
+        "longitude": 6.9806,
+        "difficulty": "Hard",
+        "region": "Auvergne-Rhône-Alpes",
+        "country_code": "FR",
+        "country": "FR"
+      },
+      {
+        "name": "Verbier",
+        "latitude": 46.1000,
+        "longitude": 7.2833,
+        "difficulty": "Hard",
+        "region": "Valais",
+        "country_code": "CH",
+        "country": "CH"
+      },
+      {
+        "name": "Kitzbühel",
+        "latitude": 47.4444,
+        "longitude": 12.3917,
+        "difficulty": "Medium",
+        "region": "Tyrol",
+        "country_code": "AT",
+        "country": "AT"
+      },
+      {
+        "name": "Courchevel",
+        "latitude": 45.4153,
+        "longitude": 6.6340,
+        "difficulty": "Medium",
+        "region": "Auvergne-Rhône-Alpes",
+        "country_code": "FR",
+        "country": "FR"
+      },
+      {
+        "name": "Perisher",
+        "latitude": -36.4046,
+        "longitude": 148.4093,
+        "difficulty": "Medium",
+        "region": "New South Wales",
+        "country_code": "AU",
+        "country": "AU"
+      },
+      {
+        "name": "Coronet Peak",
+        "latitude": -44.9297,
+        "longitude": 168.7350,
+        "difficulty": "Medium",
+        "region": "Otago",
+        "country_code": "NZ",
+        "country": "NZ"
+      },
+      {
+        "name": "Valle Nevado",
+        "latitude": -33.3564,
+        "longitude": -70.2489,
+        "difficulty": "Medium",
+        "region": "Santiago Metropolitan",
+        "country_code": "CL",
+        "country": "CL"
+      },
+      {
+        "name": "Cerro Catedral",
+        "latitude": -41.1736,
+        "longitude": -71.5522,
+        "difficulty": "Medium",
+        "region": "Río Negro",
+        "country_code": "AR",
+        "country": "AR"
+      },
+      {
+        "name": "Rusutsu",
+        "latitude": 42.7377,
+        "longitude": 140.7730,
+        "difficulty": "Medium",
+        "region": "Hokkaido",
+        "country_code": "JP",
+        "country": "JP"
+      },
+      {
+        "name": "Bansko",
+        "latitude": 41.8376,
+        "longitude": 23.4858,
+        "difficulty": "Medium",
+        "region": "Blagoevgrad",
+        "country_code": "BG",
+        "country": "BG"
+      },
+      {
+        "name": "Åre",
+        "latitude": 63.4000,
+        "longitude": 13.0833,
+        "difficulty": "Medium",
+        "region": "Jämtland",
+        "country_code": "SE",
+        "country": "SE"
+      },
+      {
+        "name": "Grandvalira",
+        "latitude": 42.5500,
+        "longitude": 1.6500,
+        "difficulty": "Medium",
+        "region": "Encamp",
+        "country_code": "AD",
+        "country": "AD"
+      },
+      {
+        "name": "Gulmarg",
+        "latitude": 34.0494,
+        "longitude": 74.3814,
+        "difficulty": "Hard",
+        "region": "Jammu and Kashmir",
+        "country_code": "IN",
+        "country": "IN"
+      },
+      {
+        "name": "Alpe d'Huez",
+        "latitude": 45.0909,
+        "longitude": 6.0678,
+        "difficulty": "Medium",
+        "region": "Auvergne-Rhône-Alpes",
+        "country_code": "FR",
+        "country": "FR"
+      },
+      {
+        "name": "Bogus Basin",
+        "latitude": 43.7649,
+        "longitude": -116.1020,
+        "difficulty": "Medium",
+        "region": "Idaho",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Bretton Woods",
+        "latitude": 44.2717,
+        "longitude": -71.4619,
+        "difficulty": "Medium",
+        "region": "New Hampshire",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Attitash",
+        "latitude": 44.0829,
+        "longitude": -71.2295,
+        "difficulty": "Medium",
+        "region": "New Hampshire",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Wachusett",
+        "latitude": 42.4993,
+        "longitude": -71.8868,
+        "difficulty": "Easy",
+        "region": "Massachusetts",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Wildcat Mountain",
+        "latitude": 44.2640,
+        "longitude": -71.2380,
+        "difficulty": "Medium",
+        "region": "New Hampshire",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "49 Degrees North",
+        "latitude": 48.3012,
+        "longitude": -117.5627,
+        "difficulty": "Medium",
+        "region": "Washington",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mount Bachelor",
+        "latitude": 43.9882,
+        "longitude": -121.6885,
+        "difficulty": "Medium",
+        "region": "Oregon",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "White Pass",
+        "latitude": 46.6375,
+        "longitude": -121.3914,
+        "difficulty": "Medium",
+        "region": "Washington",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Stevens Pass",
+        "latitude": 47.7448,
+        "longitude": -121.0890,
+        "difficulty": "Medium",
+        "region": "Washington",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Snoqualmie Pass",
+        "latitude": 47.4374,
+        "longitude": -121.4143,
+        "difficulty": "Easy",
+        "region": "Washington",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Mission Ridge",
+        "latitude": 47.2929,
+        "longitude": -120.4199,
+        "difficulty": "Medium",
+        "region": "Washington",
+        "country_code": "US",
+        "country": "US"
+      },
+      {
+        "name": "Silver Mountain",
+        "latitude": 47.5403,
+        "longitude": -116.1326,
+        "difficulty": "Medium",
+        "region": "Idaho",
+        "country_code": "US",
+        "country": "US"
     },
     {
       "name": "La Grave",
@@ -1198,13 +964,13 @@
       "country": "FR"
     },
     {
-      "name": "La Parva",
-      "latitude": -33.33,
-      "longitude": -70.29,
-      "difficulty": "Intermediate",
-      "region": "Santiago",
-      "country_code": "CL",
-      "country": "Chile"
+      "name": "Les Arcs",
+      "latitude": 45.5722,
+      "longitude": 6.7825,
+      "difficulty": "Medium",
+      "region": "Auvergne-Rhône-Alpes",
+      "country_code": "FR",
+      "country": "FR"
     },
     {
       "name": "La Plagne",
@@ -1216,1131 +982,6 @@
       "country": "FR"
     },
     {
-      "name": "La Rosière",
-      "latitude": 45.63,
-      "longitude": 6.85,
-      "difficulty": "Intermediate",
-      "region": "Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "La Thuile",
-      "latitude": 45.71,
-      "longitude": 6.95,
-      "difficulty": "Intermediate",
-      "region": "Aosta Valley",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Lake Louise",
-      "latitude": 51.4254,
-      "longitude": -116.1773,
-      "difficulty": "Medium",
-      "region": "Alberta",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Las Leñas",
-      "latitude": -35.15,
-      "longitude": -70.0833,
-      "difficulty": "Hard",
-      "region": "Mendoza",
-      "country_code": "AR",
-      "country": "AR"
-    },
-    {
-      "name": "Le Grand-Bornand",
-      "latitude": 45.94,
-      "longitude": 6.43,
-      "difficulty": "Intermediate",
-      "region": "Haute-Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Le Massif",
-      "latitude": 47.2789,
-      "longitude": -70.5735,
-      "difficulty": "Medium",
-      "region": "Quebec",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Lech",
-      "latitude": 47.21,
-      "longitude": 10.14,
-      "difficulty": "Intermediate",
-      "region": "Vorarlberg",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Lenzerheide",
-      "latitude": 46.73,
-      "longitude": 9.56,
-      "difficulty": "Intermediate",
-      "region": "Graubünden",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Les Arcs",
-      "latitude": 45.5722,
-      "longitude": 6.7825,
-      "difficulty": "Medium",
-      "region": "Auvergne-Rhône-Alpes",
-      "country_code": "FR",
-      "country": "FR"
-    },
-    {
-      "name": "Les Deux Alpes",
-      "latitude": 45.01,
-      "longitude": 6.12,
-      "difficulty": "Intermediate",
-      "region": "Isère",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Les Gets",
-      "latitude": 46.16,
-      "longitude": 6.67,
-      "difficulty": "Intermediate",
-      "region": "Haute-Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Les Menuires",
-      "latitude": 45.32,
-      "longitude": 6.53,
-      "difficulty": "Intermediate",
-      "region": "Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Leukerbad",
-      "latitude": 46.38,
-      "longitude": 7.63,
-      "difficulty": "Intermediate",
-      "region": "Valais",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Levi",
-      "latitude": 67.8,
-      "longitude": 24.81,
-      "difficulty": "Intermediate",
-      "region": "Lapland",
-      "country_code": "FI",
-      "country": "Finland"
-    },
-    {
-      "name": "Loon Mountain",
-      "latitude": 44.0361,
-      "longitude": -71.6214,
-      "difficulty": "Medium",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Lost Trail",
-      "latitude": 45.69,
-      "longitude": -113.95,
-      "difficulty": "Intermediate",
-      "region": "Montana",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Lutsen Mountains",
-      "latitude": 47.6631,
-      "longitude": -90.719,
-      "difficulty": "Medium",
-      "region": "Minnesota",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Mad River Glen",
-      "latitude": 44.2024,
-      "longitude": -72.9175,
-      "difficulty": "Hard",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Madarao",
-      "latitude": 36.85,
-      "longitude": 138.27,
-      "difficulty": "Intermediate",
-      "region": "Nagano",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Madonna di Campiglio",
-      "latitude": 46.23,
-      "longitude": 10.83,
-      "difficulty": "Intermediate",
-      "region": "Trentino",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Magic Mountain",
-      "latitude": 43.2,
-      "longitude": -72.77,
-      "difficulty": "Advanced",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Mammoth Mountain",
-      "latitude": 37.6308,
-      "longitude": -119.0326,
-      "difficulty": "Hard",
-      "region": "California",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Manning Park",
-      "latitude": 49.06,
-      "longitude": -120.78,
-      "difficulty": "Intermediate",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Massanutten",
-      "latitude": 38.41,
-      "longitude": -78.73,
-      "difficulty": "Intermediate",
-      "region": "Virginia",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Mayrhofen",
-      "latitude": 47.16,
-      "longitude": 11.86,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Méribel",
-      "latitude": 45.4,
-      "longitude": 6.57,
-      "difficulty": "Intermediate",
-      "region": "Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Mission Ridge",
-      "latitude": 47.2929,
-      "longitude": -120.4199,
-      "difficulty": "Medium",
-      "region": "Washington",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Monarch Mountain",
-      "latitude": 38.5121,
-      "longitude": -106.332,
-      "difficulty": "Medium",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Mont Orford",
-      "latitude": 45.31,
-      "longitude": -72.24,
-      "difficulty": "Intermediate",
-      "region": "Quebec",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Mont Saint Anne",
-      "latitude": 47.0755,
-      "longitude": -70.907,
-      "difficulty": "Medium",
-      "region": "Quebec",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Mont Saint-Sauveur",
-      "latitude": 45.89,
-      "longitude": -74.17,
-      "difficulty": "Intermediate",
-      "region": "Quebec",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Mont Tremblant",
-      "latitude": 46.2095,
-      "longitude": -74.5855,
-      "difficulty": "Medium",
-      "region": "Quebec",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Montage Mountain",
-      "latitude": 41.36,
-      "longitude": -75.68,
-      "difficulty": "Intermediate",
-      "region": "Pennsylvania",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Montana Snowbowl",
-      "latitude": 47.01,
-      "longitude": -113.99,
-      "difficulty": "Advanced",
-      "region": "Montana",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Montgenèvre",
-      "latitude": 44.93,
-      "longitude": 6.72,
-      "difficulty": "Intermediate",
-      "region": "Hautes-Alpes",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Morzine",
-      "latitude": 46.18,
-      "longitude": 6.7,
-      "difficulty": "Intermediate",
-      "region": "Haute-Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Mount Bachelor",
-      "latitude": 43.9882,
-      "longitude": -121.6885,
-      "difficulty": "Medium",
-      "region": "Oregon",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Mount Baker",
-      "latitude": 48.8573,
-      "longitude": -121.6674,
-      "difficulty": "Hard",
-      "region": "Washington",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Mount Hood Meadows",
-      "latitude": 45.3318,
-      "longitude": -121.6652,
-      "difficulty": "Medium",
-      "region": "Oregon",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Mount Seymour",
-      "latitude": 49.37,
-      "longitude": -122.95,
-      "difficulty": "Intermediate",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Mount Snow",
-      "latitude": 42.9602,
-      "longitude": -72.9204,
-      "difficulty": "Medium",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Mount Sunapee",
-      "latitude": 43.326,
-      "longitude": -72.0873,
-      "difficulty": "Medium",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Mount Washington",
-      "latitude": 49.7358,
-      "longitude": -125.2974,
-      "difficulty": "Medium",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Mount Washington Alpine",
-      "latitude": 49.75,
-      "longitude": -125.3,
-      "difficulty": "Intermediate",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Mountain High",
-      "latitude": 34.3774,
-      "longitude": -117.6913,
-      "difficulty": "Medium",
-      "region": "California",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Mt Hotham",
-      "latitude": -36.98,
-      "longitude": 147.13,
-      "difficulty": "Advanced",
-      "region": "Victoria",
-      "country_code": "AU",
-      "country": "Australia"
-    },
-    {
-      "name": "Mt. Ashland",
-      "latitude": 42.08,
-      "longitude": -122.72,
-      "difficulty": "Intermediate",
-      "region": "Oregon",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Mt. Hood Skibowl",
-      "latitude": 45.3,
-      "longitude": -121.77,
-      "difficulty": "Intermediate",
-      "region": "Oregon",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Mt. Rose",
-      "latitude": 39.33,
-      "longitude": -119.89,
-      "difficulty": "Intermediate",
-      "region": "Nevada",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Mt. Shasta Ski Park",
-      "latitude": 41.33,
-      "longitude": -122.2,
-      "difficulty": "Intermediate",
-      "region": "California",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Mt. Spokane",
-      "latitude": 47.92,
-      "longitude": -117.09,
-      "difficulty": "Intermediate",
-      "region": "Washington",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Mürren",
-      "latitude": 46.56,
-      "longitude": 7.89,
-      "difficulty": "Advanced",
-      "region": "Bernese Oberland",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Myoko Kogen",
-      "latitude": 36.88,
-      "longitude": 138.19,
-      "difficulty": "Intermediate",
-      "region": "Niigata",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Naeba",
-      "latitude": 36.79,
-      "longitude": 138.79,
-      "difficulty": "Intermediate",
-      "region": "Niigata",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Nakiska",
-      "latitude": 50.94,
-      "longitude": -115.15,
-      "difficulty": "Intermediate",
-      "region": "Alberta",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Nauders",
-      "latitude": 46.89,
-      "longitude": 10.5,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Nendaz",
-      "latitude": 46.18,
-      "longitude": 7.3,
-      "difficulty": "Intermediate",
-      "region": "Valais",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Nevados de Chillán",
-      "latitude": -36.9,
-      "longitude": -71.4,
-      "difficulty": "Intermediate",
-      "region": "Ñuble",
-      "country_code": "CL",
-      "country": "Chile"
-    },
-    {
-      "name": "Nevis Range",
-      "latitude": 56.85,
-      "longitude": -4.99,
-      "difficulty": "Intermediate",
-      "region": "Scotland",
-      "country_code": "GB",
-      "country": "United Kingdom"
-    },
-    {
-      "name": "Niseko",
-      "latitude": 42.8048,
-      "longitude": 140.6874,
-      "difficulty": "Medium",
-      "region": "Hokkaido",
-      "country_code": "JP",
-      "country": "JP"
-    },
-    {
-      "name": "Nordic Valley",
-      "latitude": 41.31,
-      "longitude": -111.86,
-      "difficulty": "Beginner",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Ober Mountain",
-      "latitude": 35.7,
-      "longitude": -83.53,
-      "difficulty": "Beginner",
-      "region": "Tennessee",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Obergurgl",
-      "latitude": 46.87,
-      "longitude": 11.03,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Obertauern",
-      "latitude": 47.25,
-      "longitude": 13.56,
-      "difficulty": "Intermediate",
-      "region": "Salzburg",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Ohau",
-      "latitude": -44.23,
-      "longitude": 169.78,
-      "difficulty": "Intermediate",
-      "region": "Canterbury",
-      "country_code": "NZ",
-      "country": "New Zealand"
-    },
-    {
-      "name": "Pamporovo",
-      "latitude": 41.65,
-      "longitude": 24.69,
-      "difficulty": "Intermediate",
-      "region": "Smolyan",
-      "country_code": "BG",
-      "country": "Bulgaria"
-    },
-    {
-      "name": "Panorama",
-      "latitude": 50.4583,
-      "longitude": -116.2366,
-      "difficulty": "Medium",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Park City",
-      "latitude": 40.6461,
-      "longitude": -111.498,
-      "difficulty": "Medium",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Passo Tonale",
-      "latitude": 46.26,
-      "longitude": 10.58,
-      "difficulty": "Intermediate",
-      "region": "Trentino",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Pats Peak",
-      "latitude": 43.17,
-      "longitude": -71.79,
-      "difficulty": "Intermediate",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Perisher",
-      "latitude": -36.4046,
-      "longitude": 148.4093,
-      "difficulty": "Medium",
-      "region": "New South Wales",
-      "country_code": "AU",
-      "country": "AU"
-    },
-    {
-      "name": "Pico Mountain",
-      "latitude": 43.66,
-      "longitude": -72.84,
-      "difficulty": "Intermediate",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Plattekill",
-      "latitude": 42.13,
-      "longitude": -74.65,
-      "difficulty": "Advanced",
-      "region": "New York",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Pleasant Mountain",
-      "latitude": 44.06,
-      "longitude": -70.81,
-      "difficulty": "Intermediate",
-      "region": "Maine",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Poiana Brașov",
-      "latitude": 45.6,
-      "longitude": 25.55,
-      "difficulty": "Intermediate",
-      "region": "Brașov",
-      "country_code": "RO",
-      "country": "Romania"
-    },
-    {
-      "name": "Porters",
-      "latitude": -43.3,
-      "longitude": 171.63,
-      "difficulty": "Intermediate",
-      "region": "Canterbury",
-      "country_code": "NZ",
-      "country": "New Zealand"
-    },
-    {
-      "name": "Powder Mountain",
-      "latitude": 41.38,
-      "longitude": -111.78,
-      "difficulty": "Medium",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Purgatory",
-      "latitude": 37.63,
-      "longitude": -107.81,
-      "difficulty": "Intermediate",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Ragged Mountain",
-      "latitude": 43.48,
-      "longitude": -71.84,
-      "difficulty": "Intermediate",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Red Lodge",
-      "latitude": 45.19,
-      "longitude": -109.34,
-      "difficulty": "Intermediate",
-      "region": "Montana",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Red Mountain",
-      "latitude": 49.1,
-      "longitude": -117.8167,
-      "difficulty": "Hard",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Red River",
-      "latitude": 36.71,
-      "longitude": -105.4,
-      "difficulty": "Intermediate",
-      "region": "New Mexico",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Revelstoke",
-      "latitude": 50.963,
-      "longitude": -118.164,
-      "difficulty": "Hard",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Riksgränsen",
-      "latitude": 68.43,
-      "longitude": 18.13,
-      "difficulty": "Advanced",
-      "region": "Lapland",
-      "country_code": "SE",
-      "country": "Sweden"
-    },
-    {
-      "name": "Ruka",
-      "latitude": 66.17,
-      "longitude": 29.15,
-      "difficulty": "Intermediate",
-      "region": "Lapland",
-      "country_code": "FI",
-      "country": "Finland"
-    },
-    {
-      "name": "Rusutsu",
-      "latitude": 42.7377,
-      "longitude": 140.773,
-      "difficulty": "Medium",
-      "region": "Hokkaido",
-      "country_code": "JP",
-      "country": "JP"
-    },
-    {
-      "name": "Saas-Fee",
-      "latitude": 46.11,
-      "longitude": 7.93,
-      "difficulty": "Intermediate",
-      "region": "Valais",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Saddleback",
-      "latitude": 44.94,
-      "longitude": -70.51,
-      "difficulty": "Intermediate",
-      "region": "Maine",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Sälen",
-      "latitude": 61.16,
-      "longitude": 13.26,
-      "difficulty": "Intermediate",
-      "region": "Dalarna",
-      "country_code": "SE",
-      "country": "Sweden"
-    },
-    {
-      "name": "San Martino di Castrozza",
-      "latitude": 46.26,
-      "longitude": 11.8,
-      "difficulty": "Intermediate",
-      "region": "Trentino",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Sauze d’Oulx",
-      "latitude": 45.03,
-      "longitude": 6.86,
-      "difficulty": "Intermediate",
-      "region": "Piedmont",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Schladming",
-      "latitude": 47.39,
-      "longitude": 13.69,
-      "difficulty": "Intermediate",
-      "region": "Styria",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Schweitzer",
-      "latitude": 48.3677,
-      "longitude": -116.6227,
-      "difficulty": "Medium",
-      "region": "Idaho",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Scuol",
-      "latitude": 46.8,
-      "longitude": 10.3,
-      "difficulty": "Intermediate",
-      "region": "Graubünden",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Seefeld",
-      "latitude": 47.33,
-      "longitude": 11.19,
-      "difficulty": "Beginner",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Serfaus-Fiss-Ladis",
-      "latitude": 47.04,
-      "longitude": 10.6,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Serre Chevalier",
-      "latitude": 44.94,
-      "longitude": 6.55,
-      "difficulty": "Intermediate",
-      "region": "Hautes-Alpes",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Sestriere",
-      "latitude": 44.96,
-      "longitude": 6.88,
-      "difficulty": "Intermediate",
-      "region": "Piedmont",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Seven Springs",
-      "latitude": 40.02,
-      "longitude": -79.3,
-      "difficulty": "Intermediate",
-      "region": "Pennsylvania",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Shiga Kogen",
-      "latitude": 36.7,
-      "longitude": 138.51,
-      "difficulty": "Intermediate",
-      "region": "Nagano",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Sierra at Tahoe",
-      "latitude": 38.8023,
-      "longitude": -120.0805,
-      "difficulty": "Medium",
-      "region": "California",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Silver Mountain",
-      "latitude": 47.5403,
-      "longitude": -116.1326,
-      "difficulty": "Medium",
-      "region": "Idaho",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Silver Star",
-      "latitude": 50.3642,
-      "longitude": -119.0496,
-      "difficulty": "Medium",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "Ski Apache",
-      "latitude": 33.4,
-      "longitude": -105.79,
-      "difficulty": "Intermediate",
-      "region": "New Mexico",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Ski Cooper",
-      "latitude": 39.36,
-      "longitude": -106.3,
-      "difficulty": "Intermediate",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Ski Santa Fe",
-      "latitude": 35.79,
-      "longitude": -105.8,
-      "difficulty": "Intermediate",
-      "region": "New Mexico",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Smugglers Notch",
-      "latitude": 44.5885,
-      "longitude": -72.79,
-      "difficulty": "Medium",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Snoqualmie Pass",
-      "latitude": 47.4374,
-      "longitude": -121.4143,
-      "difficulty": "Easy",
-      "region": "Washington",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Snow King",
-      "latitude": 43.46,
-      "longitude": -110.76,
-      "difficulty": "Advanced",
-      "region": "Wyoming",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Snow Summit",
-      "latitude": 34.23,
-      "longitude": -116.89,
-      "difficulty": "Intermediate",
-      "region": "California",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Snowbasin",
-      "latitude": 41.216,
-      "longitude": -111.8571,
-      "difficulty": "Medium",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Snowbird",
-      "latitude": 40.583,
-      "longitude": -111.6556,
-      "difficulty": "Hard",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Snowshoe",
-      "latitude": 38.4101,
-      "longitude": -79.9937,
-      "difficulty": "Medium",
-      "region": "West Virginia",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Solitude",
-      "latitude": 40.6199,
-      "longitude": -111.5919,
-      "difficulty": "Medium",
-      "region": "Utah",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Söll",
-      "latitude": 47.5,
-      "longitude": 12.19,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Squaw Valley",
-      "latitude": 39.1969,
-      "longitude": -120.2359,
-      "difficulty": "Hard",
-      "region": "California",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "St. Anton",
-      "latitude": 47.13,
-      "longitude": 10.27,
-      "difficulty": "Hard",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "AT"
-    },
-    {
-      "name": "Steamboat",
-      "latitude": 40.4572,
-      "longitude": -106.8045,
-      "difficulty": "Medium",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Stevens Pass",
-      "latitude": 47.7448,
-      "longitude": -121.089,
-      "difficulty": "Medium",
-      "region": "Washington",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Stoneham",
-      "latitude": 47.02,
-      "longitude": -71.36,
-      "difficulty": "Intermediate",
-      "region": "Quebec",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Stowe",
-      "latitude": 44.5303,
-      "longitude": -72.7814,
-      "difficulty": "Medium",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Stratton",
-      "latitude": 43.1134,
-      "longitude": -72.9081,
-      "difficulty": "Medium",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Stubai Glacier",
-      "latitude": 46.99,
-      "longitude": 11.12,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Sugar Bowl",
-      "latitude": 39.3037,
-      "longitude": -120.3337,
-      "difficulty": "Medium",
-      "region": "California",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Sugar Mountain",
-      "latitude": 36.13,
-      "longitude": -81.86,
-      "difficulty": "Intermediate",
-      "region": "North Carolina",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
       "name": "Sugarbush",
       "latitude": 44.1359,
       "longitude": -72.9275,
@@ -2350,31 +991,22 @@
       "country": "US"
     },
     {
-      "name": "Sugarloaf",
-      "latitude": 45.0314,
-      "longitude": -70.3131,
-      "difficulty": "Hard",
-      "region": "Maine",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Sun Valley",
-      "latitude": 43.6961,
-      "longitude": -114.351,
+      "name": "Deer Valley",
+      "latitude": 40.6374,
+      "longitude": -111.4783,
       "difficulty": "Medium",
-      "region": "Idaho",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Sundance",
-      "latitude": 40.39,
-      "longitude": -111.58,
-      "difficulty": "Intermediate",
       "region": "Utah",
       "country_code": "US",
-      "country": "United States"
+      "country": "US"
+    },
+    {
+      "name": "Las Leñas",
+      "latitude": -35.1500,
+      "longitude": -70.0833,
+      "difficulty": "Hard",
+      "region": "Mendoza",
+      "country_code": "AR",
+      "country": "AR"
     },
     {
       "name": "Sunday River",
@@ -2384,609 +1016,7 @@
       "region": "Maine",
       "country_code": "US",
       "country": "US"
-    },
-    {
-      "name": "Sunrise Park",
-      "latitude": 33.97,
-      "longitude": -109.56,
-      "difficulty": "Intermediate",
-      "region": "Arizona",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Tamarack",
-      "latitude": 44.67,
-      "longitude": -116.11,
-      "difficulty": "Intermediate",
-      "region": "Idaho",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Taos",
-      "latitude": 36.5972,
-      "longitude": -105.4545,
-      "difficulty": "Hard",
-      "region": "New Mexico",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Telluride",
-      "latitude": 37.9375,
-      "longitude": -107.8123,
-      "difficulty": "Hard",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Terry Peak",
-      "latitude": 44.32,
-      "longitude": -103.85,
-      "difficulty": "Intermediate",
-      "region": "South Dakota",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Timberline Lodge",
-      "latitude": 45.33,
-      "longitude": -121.71,
-      "difficulty": "Intermediate",
-      "region": "Oregon",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Tomamu",
-      "latitude": 43.06,
-      "longitude": 142.62,
-      "difficulty": "Intermediate",
-      "region": "Hokkaido",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Trysil",
-      "latitude": 61.3,
-      "longitude": 12.27,
-      "difficulty": "Intermediate",
-      "region": "Innlandet",
-      "country_code": "NO",
-      "country": "Norway"
-    },
-    {
-      "name": "Turoa",
-      "latitude": -39.3,
-      "longitude": 175.53,
-      "difficulty": "Intermediate",
-      "region": "Manawatū-Whanganui",
-      "country_code": "NZ",
-      "country": "New Zealand"
-    },
-    {
-      "name": "Vail",
-      "latitude": 39.6061,
-      "longitude": -106.355,
-      "difficulty": "Hard",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Val d'Isère",
-      "latitude": 45.4501,
-      "longitude": 6.9806,
-      "difficulty": "Hard",
-      "region": "Auvergne-Rhône-Alpes",
-      "country_code": "FR",
-      "country": "FR"
-    },
-    {
-      "name": "Valle Nevado",
-      "latitude": -33.3564,
-      "longitude": -70.2489,
-      "difficulty": "Medium",
-      "region": "Santiago Metropolitan",
-      "country_code": "CL",
-      "country": "CL"
-    },
-    {
-      "name": "Vallnord Pal-Arinsal",
-      "latitude": 42.55,
-      "longitude": 1.51,
-      "difficulty": "Intermediate",
-      "region": "La Massana",
-      "country_code": "AD",
-      "country": "Andorra"
-    },
-    {
-      "name": "Valmorel",
-      "latitude": 45.46,
-      "longitude": 6.44,
-      "difficulty": "Intermediate",
-      "region": "Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Verbier",
-      "latitude": 46.1,
-      "longitude": 7.2833,
-      "difficulty": "Hard",
-      "region": "Valais",
-      "country_code": "CH",
-      "country": "CH"
-    },
-    {
-      "name": "Villars",
-      "latitude": 46.3,
-      "longitude": 7.06,
-      "difficulty": "Intermediate",
-      "region": "Vaud",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Voss",
-      "latitude": 60.63,
-      "longitude": 6.42,
-      "difficulty": "Intermediate",
-      "region": "Vestland",
-      "country_code": "NO",
-      "country": "Norway"
-    },
-    {
-      "name": "Wachusett",
-      "latitude": 42.4993,
-      "longitude": -71.8868,
-      "difficulty": "Easy",
-      "region": "Massachusetts",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Waterville Valley",
-      "latitude": 43.9669,
-      "longitude": -71.5281,
-      "difficulty": "Medium",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Wengen",
-      "latitude": 46.61,
-      "longitude": 7.92,
-      "difficulty": "Intermediate",
-      "region": "Bernese Oberland",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Westendorf",
-      "latitude": 47.43,
-      "longitude": 12.21,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Whakapapa",
-      "latitude": -39.25,
-      "longitude": 175.55,
-      "difficulty": "Intermediate",
-      "region": "Manawatū-Whanganui",
-      "country_code": "NZ",
-      "country": "New Zealand"
-    },
-    {
-      "name": "Whistler Blackcomb",
-      "latitude": 50.1163,
-      "longitude": -122.9574,
-      "difficulty": "Hard",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "CA"
-    },
-    {
-      "name": "White Pass",
-      "latitude": 46.6375,
-      "longitude": -121.3914,
-      "difficulty": "Medium",
-      "region": "Washington",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Whitefish",
-      "latitude": 48.4801,
-      "longitude": -114.3366,
-      "difficulty": "Medium",
-      "region": "Montana",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Whitewater",
-      "latitude": 49.44,
-      "longitude": -117.15,
-      "difficulty": "Advanced",
-      "region": "British Columbia",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Wildcat",
-      "latitude": 44.26,
-      "longitude": -71.24,
-      "difficulty": "Advanced",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Wildcat Mountain",
-      "latitude": 44.264,
-      "longitude": -71.238,
-      "difficulty": "Medium",
-      "region": "New Hampshire",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Willamette Pass",
-      "latitude": 43.6,
-      "longitude": -122.04,
-      "difficulty": "Intermediate",
-      "region": "Oregon",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Windham",
-      "latitude": 42.29,
-      "longitude": -74.26,
-      "difficulty": "Intermediate",
-      "region": "New York",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Winter Park",
-      "latitude": 39.8868,
-      "longitude": -105.7625,
-      "difficulty": "Medium",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "US"
-    },
-    {
-      "name": "Wintergreen",
-      "latitude": 37.92,
-      "longitude": -78.94,
-      "difficulty": "Intermediate",
-      "region": "Virginia",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Wisp",
-      "latitude": 39.56,
-      "longitude": -79.36,
-      "difficulty": "Intermediate",
-      "region": "Maryland",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Wolf Creek",
-      "latitude": 37.47,
-      "longitude": -106.79,
-      "difficulty": "Intermediate",
-      "region": "Colorado",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Ylläs",
-      "latitude": 67.56,
-      "longitude": 24.24,
-      "difficulty": "Intermediate",
-      "region": "Lapland",
-      "country_code": "FI",
-      "country": "Finland"
-    },
-    {
-      "name": "Yongpyong",
-      "latitude": 37.64,
-      "longitude": 128.68,
-      "difficulty": "Intermediate",
-      "region": "Gangwon",
-      "country_code": "KR",
-      "country": "South Korea"
-    },
-    {
-      "name": "Zakopane",
-      "latitude": 49.27,
-      "longitude": 19.98,
-      "difficulty": "Intermediate",
-      "region": "Lesser Poland",
-      "country_code": "PL",
-      "country": "Poland"
-    },
-    {
-      "name": "Zao Onsen",
-      "latitude": 38.16,
-      "longitude": 140.4,
-      "difficulty": "Intermediate",
-      "region": "Yamagata",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Zell am See",
-      "latitude": 47.32,
-      "longitude": 12.79,
-      "difficulty": "Intermediate",
-      "region": "Salzburg",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Zermatt",
-      "latitude": 46.0207,
-      "longitude": 7.7491,
-      "difficulty": "Hard",
-      "region": "Valais",
-      "country_code": "CH",
-      "country": "CH"
-    },
-    {
-      "name": "Zürs",
-      "latitude": 47.17,
-      "longitude": 10.17,
-      "difficulty": "Advanced",
-      "region": "Vorarlberg",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Palisades Tahoe",
-      "latitude": 39.19257,
-      "longitude": -120.2471429,
-      "difficulty": "Advanced",
-      "region": "California",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Taos Ski Valley",
-      "latitude": 36.5772566,
-      "longitude": -105.437384,
-      "difficulty": "Expert",
-      "region": "New Mexico",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Mt. Bachelor",
-      "latitude": 43.979,
-      "longitude": -121.688,
-      "difficulty": "Intermediate",
-      "region": "Oregon",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Okemo",
-      "latitude": 43.4027963,
-      "longitude": -72.717207,
-      "difficulty": "Intermediate",
-      "region": "Vermont",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Whiteface",
-      "latitude": 44.3649159,
-      "longitude": -73.9022693,
-      "difficulty": "Advanced",
-      "region": "New York",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
-      "name": "Sunshine Village",
-      "latitude": 51.0875121,
-      "longitude": -115.7770635,
-      "difficulty": "Intermediate",
-      "region": "Alberta",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Marmot Basin",
-      "latitude": 52.8,
-      "longitude": -118.086,
-      "difficulty": "Intermediate",
-      "region": "Alberta",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
-      "name": "Davos",
-      "latitude": 46.7908549,
-      "longitude": 9.8226745,
-      "difficulty": "Intermediate",
-      "region": "Graubünden",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Laax",
-      "latitude": 46.809,
-      "longitude": 9.258,
-      "difficulty": "Intermediate",
-      "region": "Graubünden",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Engelberg",
-      "latitude": 46.8152262,
-      "longitude": 8.4040349,
-      "difficulty": "Expert",
-      "region": "Obwalden",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Grindelwald",
-      "latitude": 46.624,
-      "longitude": 8.041,
-      "difficulty": "Intermediate",
-      "region": "Bernese Oberland",
-      "country_code": "CH",
-      "country": "Switzerland"
-    },
-    {
-      "name": "Ischgl",
-      "latitude": 46.983,
-      "longitude": 10.292,
-      "difficulty": "Intermediate",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Sölden",
-      "latitude": 46.8728236,
-      "longitude": 11.0291663,
-      "difficulty": "Advanced",
-      "region": "Tyrol",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Saalbach",
-      "latitude": 47.3858297,
-      "longitude": 12.6523279,
-      "difficulty": "Intermediate",
-      "region": "Salzburg",
-      "country_code": "AT",
-      "country": "Austria"
-    },
-    {
-      "name": "Val d’Isère",
-      "latitude": 45.4621484,
-      "longitude": 6.9632931,
-      "difficulty": "Advanced",
-      "region": "Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Megève",
-      "latitude": 45.8642646,
-      "longitude": 6.6198164,
-      "difficulty": "Intermediate",
-      "region": "Haute-Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Avoriaz",
-      "latitude": 46.1963136,
-      "longitude": 6.7686223,
-      "difficulty": "Intermediate",
-      "region": "Haute-Savoie",
-      "country_code": "FR",
-      "country": "France"
-    },
-    {
-      "name": "Cortina d’Ampezzo",
-      "latitude": 46.5500732,
-      "longitude": 12.139611,
-      "difficulty": "Intermediate",
-      "region": "Veneto",
-      "country_code": "IT",
-      "country": "Italy"
-    },
-    {
-      "name": "Sierra Nevada",
-      "latitude": 37.0936109,
-      "longitude": -3.3987926,
-      "difficulty": "Intermediate",
-      "region": "Andalusia",
-      "country_code": "ES",
-      "country": "Spain"
-    },
-    {
-      "name": "Baqueira Beret",
-      "latitude": 42.7030431,
-      "longitude": 0.9387993,
-      "difficulty": "Intermediate",
-      "region": "Catalonia",
-      "country_code": "ES",
-      "country": "Spain"
-    },
-    {
-      "name": "Nozawa Onsen",
-      "latitude": 36.921,
-      "longitude": 138.441,
-      "difficulty": "Intermediate",
-      "region": "Nagano",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Furano",
-      "latitude": 43.3326173,
-      "longitude": 142.3281461,
-      "difficulty": "Intermediate",
-      "region": "Hokkaido",
-      "country_code": "JP",
-      "country": "Japan"
-    },
-    {
-      "name": "Cardrona",
-      "latitude": -44.8735076,
-      "longitude": 168.9491738,
-      "difficulty": "Intermediate",
-      "region": "Otago",
-      "country_code": "NZ",
-      "country": "New Zealand"
-    },
-    {
-      "name": "The Remarkables",
-      "latitude": -45.0549855,
-      "longitude": 168.8168978,
-      "difficulty": "Intermediate",
-      "region": "Otago",
-      "country_code": "NZ",
-      "country": "New Zealand"
-    },
-    {
-      "name": "Treble Cone",
-      "latitude": -44.6331452,
-      "longitude": 168.8964313,
-      "difficulty": "Advanced",
-      "region": "Otago",
-      "country_code": "NZ",
-      "country": "New Zealand"
-    },
-    {
-      "name": "Portillo",
-      "latitude": -32.835251,
-      "longitude": -70.128872,
-      "difficulty": "Advanced",
-      "region": "Valparaíso",
-      "country_code": "CL",
-      "country": "Chile"
     }
-  ]
+]
 }
+     

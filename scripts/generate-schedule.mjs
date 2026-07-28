@@ -27,9 +27,6 @@ function arg(name, fallback) {
 const DAYS = parseInt(arg('days', '90'));
 const GAMES_PER_DAY = parseInt(arg('games', '3'));
 const DRY_RUN = process.argv.includes('--dry-run');
-// Drop already-scheduled entries AFTER today so newly added resorts enter
-// rotation immediately. Past days and today are never touched.
-const REWRITE_FUTURE = process.argv.includes('--rewrite-future');
 
 // Deterministic PRNG so reruns on the same day produce the same schedule
 function mulberry32(seed) {
@@ -84,10 +81,6 @@ if (schedule.schedule[today] === undefined) {
 
 // Normalize existing entries to arrays; drop unknown ids
 for (const [date, entry] of Object.entries(schedule.schedule)) {
-  if (REWRITE_FUTURE && date > today) {
-    delete schedule.schedule[date];
-    continue;
-  }
   const ids = (Array.isArray(entry) ? entry : [entry]).filter(id => allIds.includes(id));
   schedule.schedule[date] = ids;
 }

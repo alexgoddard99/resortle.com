@@ -184,61 +184,38 @@ def detect(code, resort, extras, threshold, reader):
 
 
 def build_mask(image_shape, detections):
-    h, w = image_shape[:2]
-    mask = np.zeros((h, w), dtype=np.uint8)
+    mask = np.zeros(image_shape[:2], dtype=np.uint8)
     for d in detections:
         if not d.get("removed"):
             continue
         pts = np.array(d["box"], dtype=np.int32)
-        x0, y0, x1, y1 = box_bounds(d["box"])
+        cv2.fillPoly(mask, [pts], 255)
+        _, y0, _, y1 = box_bounds(d["box"])
         k = max(7, int(0.4 * (y1 - y0)))
-        # Dilate inside a padded ROI only — full-frame dilation per box is
-        # what made big maps crawl.
-        rx0, ry0 = max(0, x0 - 2 * k), max(0, y0 - 2 * k)
-        rx1, ry1 = min(w, x1 + 2 * k), min(h, y1 + 2 * k)
-        roi = np.zeros((ry1 - ry0, rx1 - rx0), dtype=np.uint8)
-        cv2.fillPoly(roi, [pts - [rx0, ry0]], 255)
         kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))
-        roi = cv2.dilate(roi, kernel)
-        mask[ry0:ry1, rx0:rx1] = cv2.bitwise_or(mask[ry0:ry1, rx0:rx1], roi)
+        # Dilate just this region so tall labels don't over-dilate small ones
+        region = np.zeros_like(mask)
+        cv2.fillPoly(region, [pts], 255)
+        region = cv2.dilate(region, kernel)
+        mask = cv2.bitwise_or(mask, region)
     return mask
 
 
 _lama = None
 
-CROP_PAD = 96
-
-
-def _lama_fill(image_bgr, mask):
-    """Run LaMa on padded crops around each masked region instead of the
-    full frame — orders of magnitude faster on large maps, same local result."""
-    global _lama
-    if _lama is None:
-        from simple_lama_inpainting import SimpleLama
-        _lama = SimpleLama()
-    from PIL import Image as PILImage
-
-    h, w = mask.shape
-    out = image_bgr.copy()
-    n, labels, stats, _ = cv2.connectedComponentsWithStats(mask, connectivity=8)
-    for i in range(1, n):
-        x, y, bw, bh = stats[i][:4]
-        x0, y0 = max(0, x - CROP_PAD), max(0, y - CROP_PAD)
-        x1, y1 = min(w, x + bw + CROP_PAD), min(h, y + bh + CROP_PAD)
-        crop = out[y0:y1, x0:x1]
-        crop_mask = ((labels[y0:y1, x0:x1] == i) * 255).astype(np.uint8)
-        rgb = cv2.cvtColor(crop, cv2.COLOR_BGR2RGB)
-        result = _lama(PILImage.fromarray(rgb), PILImage.fromarray(crop_mask))
-        res = cv2.cvtColor(np.array(result), cv2.COLOR_RGB2BGR)[: crop.shape[0], : crop.shape[1]]
-        sel = crop_mask > 0
-        crop[sel] = res[sel]
-    return out
-
 
 def inpaint(image, mask, method):
+    global _lama
     if method == "lama":
         try:
-            return _lama_fill(image, mask)
+            if _lama is None:
+                from simple_lama_inpainting import SimpleLama
+                _lama = SimpleLama()
+            from PIL import Image as PILImage
+            rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+            result = _lama(PILImage.fromarray(rgb), PILImage.fromarray(mask))
+            out = cv2.cvtColor(np.array(result), cv2.COLOR_RGB2BGR)
+            return out[: image.shape[0], : image.shape[1]]
         except Exception as e:  # noqa: BLE001 - fall back to classical inpainting
             print(f"  LaMa unavailable ({e}); falling back to Telea")
     return cv2.inpaint(image, mask, inpaintRadius=6, flags=cv2.INPAINT_TELEA)

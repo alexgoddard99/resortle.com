@@ -8,7 +8,7 @@ let todaysDate = '';
 // Bump when served map images change (e.g. after name-scrubbing) — maps are
 // cached immutable for a year, so this is the only way returning players get
 // the new files.
-const MAP_VERSION = 3;
+const MAP_VERSION = 2;
 
 const API_BASE_URL = ['localhost', '127.0.0.1'].includes(window.location.hostname)
   ? 'http://localhost:8787/api'
@@ -758,20 +758,9 @@ function updateDropdown() {
     return;
   }
 
-  // Match by resort name first; also match state/province or country so
-  // typing e.g. "Colorado" or "Austria" lists everything there.
-  const nameMatches = [];
-  const placeMatches = [];
-  for (const resort of window.availableResorts) {
-    if (resort.name.toLowerCase().includes(searchText)) {
-      nameMatches.push(resort);
-    } else if ((resort.region || '').toLowerCase().includes(searchText) ||
-               (resort.country || '').toLowerCase().includes(searchText)) {
-      placeMatches.push(resort);
-    }
-  }
-  const byName = (a, b) => a.name.localeCompare(b.name);
-  const filteredResorts = [...nameMatches.sort(byName), ...placeMatches.sort(byName)].slice(0, 50);
+  const filteredResorts = window.availableResorts.filter(resort =>
+    resort.name.toLowerCase().includes(searchText)
+  );
 
   dropdown.innerHTML = '';
 
@@ -779,11 +768,9 @@ function updateDropdown() {
     filteredResorts.forEach(resort => {
       const option = document.createElement('div');
       option.className = 'dropdown-item';
-      const place = resort.region ? `${resort.region}` : (resort.country || '');
       option.innerHTML = `
         ${getCountryFlag(resort.country_code)}
         <span>${resort.name}</span>
-        <span class="dropdown-place">${place}</span>
       `;
 
       option.addEventListener('click', () => {
