@@ -1,0 +1,718 @@
+{
+ "code": "1145",
+ "resort": "Bridger Bowl",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:40:48.041925+00:00",
+ "terms": [
+  "Bozeman",
+  "Bridger",
+  "Bridger Bowl",
+  "Ridge"
+ ],
+ "detections": [
+  {
+   "text": "8",
+   "conf": 0.469,
+   "box": [
+    [
+     500,
+     74
+    ],
+    [
+     530,
+     74
+    ],
+    [
+     530,
+     102
+    ],
+    [
+     500,
+     102
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Bridger",
+   "conf": 0.998,
+   "box": [
+    [
+     1679,
+     109
+    ],
+    [
+     1793,
+     109
+    ],
+    [
+     1793,
+     147
+    ],
+    [
+     1679,
+     147
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bridger",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Planned Lift",
+   "conf": 0.999,
+   "box": [
+    [
+     56,
+     138
+    ],
+    [
+     214,
+     138
+    ],
+    [
+     214,
+     168
+    ],
+    [
+     56,
+     168
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "9151 ft",
+   "conf": 0.996,
+   "box": [
+    [
+     792,
+     136
+    ],
+    [
+     864,
+     136
+    ],
+    [
+     864,
+     160
+    ],
+    [
+     792,
+     160
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 16.7,
+   "removed": false
+  },
+  {
+   "text": "ft",
+   "conf": 0.994,
+   "box": [
+    [
+     1093,
+     147
+    ],
+    [
+     1115,
+     147
+    ],
+    [
+     1115,
+     167
+    ],
+    [
+     1093,
+     167
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Range",
+   "conf": 1.0,
+   "box": [
+    [
+     1690,
+     141
+    ],
+    [
+     1782,
+     141
+    ],
+    [
+     1782,
+     173
+    ],
+    [
+     1690,
+     173
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "9150 ft",
+   "conf": 0.846,
+   "box": [
+    [
+     850,
+     160
+    ],
+    [
+     920,
+     160
+    ],
+    [
+     920,
+     184
+    ],
+    [
+     850,
+     184
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 16.7,
+   "removed": false
+  },
+  {
+   "text": "8000",
+   "conf": 1.0,
+   "box": [
+    [
+     1462,
+     250
+    ],
+    [
+     1518,
+     250
+    ],
+    [
+     1518,
+     276
+    ],
+    [
+     1462,
+     276
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Existing Lift",
+   "conf": 1.0,
+   "box": [
+    [
+     55,
+     274
+    ],
+    [
+     211,
+     274
+    ],
+    [
+     211,
+     318
+    ],
+    [
+     55,
+     318
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Planned SUP Adjustment",
+   "conf": 0.955,
+   "box": [
+    [
+     57,
+     412
+    ],
+    [
+     379,
+     412
+    ],
+    [
+     379,
+     454
+    ],
+    [
+     57,
+     454
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Planned Ski Run",
+   "conf": 0.758,
+   "box": [
+    [
+     56,
+     550
+    ],
+    [
+     266,
+     550
+    ],
+    [
+     266,
+     580
+    ],
+    [
+     56,
+     580
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "|",
+   "conf": 0.028,
+   "box": [
+    [
+     1817,
+     364
+    ],
+    [
+     1858,
+     364
+    ],
+    [
+     1858,
+     572
+    ],
+    [
+     1817,
+     572
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Existing Ski Run",
+   "conf": 0.741,
+   "box": [
+    [
+     55,
+     718
+    ],
+    [
+     263,
+     718
+    ],
+    [
+     263,
+     762
+    ],
+    [
+     55,
+     762
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Existing SUP Boundary",
+   "conf": 0.934,
+   "box": [
+    [
+     57,
+     893
+    ],
+    [
+     351,
+     893
+    ],
+    [
+     351,
+     933
+    ],
+    [
+     57,
+     933
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "7",
+   "conf": 0.494,
+   "box": [
+    [
+     2088,
+     930
+    ],
+    [
+     2114,
+     930
+    ],
+    [
+     2114,
+     954
+    ],
+    [
+     2088,
+     954
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Custer Gallatin National Forest",
+   "conf": 0.836,
+   "box": [
+    [
+     58,
+     1033
+    ],
+    [
+     446,
+     1033
+    ],
+    [
+     446,
+     1064
+    ],
+    [
+     58,
+     1064
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "8000",
+   "conf": 0.999,
+   "box": [
+    [
+     1964,
+     89
+    ],
+    [
+     2018,
+     62
+    ],
+    [
+     2029,
+     85
+    ],
+    [
+     1975,
+     112
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "18000",
+   "conf": 0.323,
+   "box": [
+    [
+     1033,
+     154
+    ],
+    [
+     1090,
+     146
+    ],
+    [
+     1093,
+     168
+    ],
+    [
+     1036,
+     176
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.412,
+   "box": [
+    [
+     1145,
+     404
+    ],
+    [
+     1170,
+     415
+    ],
+    [
+     1115,
+     538
+    ],
+    [
+     1090,
+     527
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "7000 ft",
+   "conf": 0.676,
+   "box": [
+    [
+     609,
+     441
+    ],
+    [
+     687,
+     451
+    ],
+    [
+     682,
+     479
+    ],
+    [
+     604,
+     469
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 16.7,
+   "removed": false
+  },
+  {
+   "text": "Creek",
+   "conf": 0.996,
+   "box": [
+    [
+     861,
+     743
+    ],
+    [
+     936,
+     720
+    ],
+    [
+     943,
+     743
+    ],
+    [
+     868,
+     767
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "L",
+   "conf": 0.417,
+   "box": [
+    [
+     846,
+     745
+    ],
+    [
+     874,
+     760
+    ],
+    [
+     812,
+     866
+    ],
+    [
+     785,
+     850
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "ridger",
+   "conf": 0.842,
+   "box": [
+    [
+     1462,
+     837
+    ],
+    [
+     1566,
+     851
+    ],
+    [
+     1560,
+     887
+    ],
+    [
+     1455,
+     874
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bridger",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "1",
+   "conf": 0.241,
+   "box": [
+    [
+     2017,
+     864
+    ],
+    [
+     2038,
+     850
+    ],
+    [
+     2075,
+     908
+    ],
+    [
+     2054,
+     922
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "3",
+   "conf": 0.906,
+   "box": [
+    [
+     2101,
+     956
+    ],
+    [
+     2122,
+     940
+    ],
+    [
+     2159,
+     986
+    ],
+    [
+     2139,
+     1002
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Bridger",
+   "conf": 0.999,
+   "box": [
+    [
+     914,
+     1076
+    ],
+    [
+     997,
+     1120
+    ],
+    [
+     983,
+     1146
+    ],
+    [
+     900,
+     1102
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bridger",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Creek",
+   "conf": 1.0,
+   "box": [
+    [
+     994,
+     1118
+    ],
+    [
+     1061,
+     1131
+    ],
+    [
+     1054,
+     1158
+    ],
+    [
+     988,
+     1145
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bridger",
+   "score": 100.0,
+   "removed": true,
+   "via_join": "Bridger Creek"
+  }
+ ]
+}

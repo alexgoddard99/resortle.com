@@ -1,3 +1,7 @@
 {
-  "_comment": "Per-map extra giveaway names to remove, keyed by resort code. Merged with the resort name and the giveaway_names field in target-resorts.json. Example: \"1002\": [\"Lionshead\", \"Eagle's Nest\"]"
+ "1176": [
+  "Wakatipu",
+  "Lake Alta"
+ ],
+ "_comment": "Per-map extra giveaway names to remove, keyed by resort code. Merged with the resort name and the giveaway_names field in target-resorts.json. Example: \"1002\": [\"Lionshead\", \"Eagle's Nest\"]"
 }

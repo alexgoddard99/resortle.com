@@ -1,0 +1,1212 @@
+{
+ "code": "1151",
+ "resort": "Big White",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:36:34.750619+00:00",
+ "terms": [
+  "Big White",
+  "Kelowna",
+  "Okanagan",
+  "White"
+ ],
+ "detections": [
+  {
+   "text": "Big",
+   "conf": 0.158,
+   "box": [
+    [
+     846,
+     28
+    ],
+    [
+     876,
+     28
+    ],
+    [
+     876,
+     58
+    ],
+    [
+     846,
+     58
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Big White",
+   "score": 90,
+   "removed": true
+  },
+  {
+   "text": "BIG WHITE",
+   "conf": 0.997,
+   "box": [
+    [
+     80,
+     33
+    ],
+    [
+     400,
+     33
+    ],
+    [
+     400,
+     110
+    ],
+    [
+     80,
+     110
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Big White",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "RD",
+   "conf": 0.996,
+   "box": [
+    [
+     915,
+     67
+    ],
+    [
+     941,
+     67
+    ],
+    [
+     941,
+     87
+    ],
+    [
+     915,
+     87
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "DISC GOLF",
+   "conf": 0.932,
+   "box": [
+    [
+     80,
+     112
+    ],
+    [
+     398,
+     112
+    ],
+    [
+     398,
+     190
+    ],
+    [
+     80,
+     190
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "VILDERPGENTRE",
+   "conf": 0.11,
+   "box": [
+    [
+     1025,
+     139
+    ],
+    [
+     1127,
+     139
+    ],
+    [
+     1127,
+     179
+    ],
+    [
+     1025,
+     179
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "TEE BOX",
+   "conf": 0.62,
+   "box": [
+    [
+     82,
+     250
+    ],
+    [
+     152,
+     250
+    ],
+    [
+     152,
+     276
+    ],
+    [
+     82,
+     276
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "WASHROOMS",
+   "conf": 1.0,
+   "box": [
+    [
+     292,
+     250
+    ],
+    [
+     398,
+     250
+    ],
+    [
+     398,
+     274
+    ],
+    [
+     292,
+     274
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "FAIRWAY",
+   "conf": 0.999,
+   "box": [
+    [
+     82,
+     284
+    ],
+    [
+     154,
+     284
+    ],
+    [
+     154,
+     308
+    ],
+    [
+     82,
+     308
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "FOOD & BEVERAGE",
+   "conf": 0.698,
+   "box": [
+    [
+     292,
+     284
+    ],
+    [
+     438,
+     284
+    ],
+    [
+     438,
+     308
+    ],
+    [
+     292,
+     308
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "BASKET",
+   "conf": 1.0,
+   "box": [
+    [
+     82,
+     318
+    ],
+    [
+     148,
+     318
+    ],
+    [
+     148,
+     342
+    ],
+    [
+     82,
+     342
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "RETAIL & RENTALS",
+   "conf": 0.968,
+   "box": [
+    [
+     292,
+     318
+    ],
+    [
+     436,
+     318
+    ],
+    [
+     436,
+     342
+    ],
+    [
+     292,
+     342
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "KETTLE VIEW RO",
+   "conf": 0.466,
+   "box": [
+    [
+     816,
+     336
+    ],
+    [
+     932,
+     336
+    ],
+    [
+     932,
+     368
+    ],
+    [
+     816,
+     368
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "GARBAGE",
+   "conf": 1.0,
+   "box": [
+    [
+     82,
+     352
+    ],
+    [
+     160,
+     352
+    ],
+    [
+     160,
+     376
+    ],
+    [
+     82,
+     376
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "PICNIC TABLES",
+   "conf": 1.0,
+   "box": [
+    [
+     290,
+     352
+    ],
+    [
+     408,
+     352
+    ],
+    [
+     408,
+     376
+    ],
+    [
+     290,
+     376
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "COURSE BOUNDARY",
+   "conf": 0.999,
+   "box": [
+    [
+     82,
+     386
+    ],
+    [
+     237,
+     386
+    ],
+    [
+     237,
+     410
+    ],
+    [
+     82,
+     410
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "LIFTS",
+   "conf": 0.999,
+   "box": [
+    [
+     290,
+     386
+    ],
+    [
+     340,
+     386
+    ],
+    [
+     340,
+     410
+    ],
+    [
+     290,
+     410
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Rental Discs available in the",
+   "conf": 0.741,
+   "box": [
+    [
+     126,
+     432
+    ],
+    [
+     362,
+     432
+    ],
+    [
+     362,
+     456
+    ],
+    [
+     126,
+     456
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Village Centre Mall during Hours of Operation",
+   "conf": 0.961,
+   "box": [
+    [
+     54,
+     453
+    ],
+    [
+     432,
+     453
+    ],
+    [
+     432,
+     485
+    ],
+    [
+     54,
+     485
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "DISC GOLF CODE OF CONDUCT",
+   "conf": 0.788,
+   "box": [
+    [
+     35,
+     531
+    ],
+    [
+     411,
+     531
+    ],
+    [
+     411,
+     569
+    ],
+    [
+     35,
+     569
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "PLAY SMART",
+   "conf": 0.761,
+   "box": [
+    [
+     36,
+     586
+    ],
+    [
+     156,
+     586
+    ],
+    [
+     156,
+     610
+    ],
+    [
+     36,
+     610
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Never throw into a blind area or when players, spectators,",
+   "conf": 0.731,
+   "box": [
+    [
+     36,
+     614
+    ],
+    [
+     416,
+     614
+    ],
+    [
+     416,
+     640
+    ],
+    [
+     36,
+     640
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "pedestrians, or other facility users are within range. Use a",
+   "conf": 0.845,
+   "box": [
+    [
+     33,
+     636
+    ],
+    [
+     418,
+     636
+    ],
+    [
+     418,
+     662
+    ],
+    [
+     33,
+     662
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "spotter to keep yourself and others safe.",
+   "conf": 0.879,
+   "box": [
+    [
+     34,
+     659
+    ],
+    [
+     302,
+     659
+    ],
+    [
+     302,
+     684
+    ],
+    [
+     34,
+     684
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "RESPECT THE COURSE",
+   "conf": 0.951,
+   "box": [
+    [
+     36,
+     692
+    ],
+    [
+     238,
+     692
+    ],
+    [
+     238,
+     718
+    ],
+    [
+     36,
+     718
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Observe all posted rules and warnings. No littering; graffiti;",
+   "conf": 0.662,
+   "box": [
+    [
+     36,
+     724
+    ],
+    [
+     422,
+     724
+    ],
+    [
+     422,
+     748
+    ],
+    [
+     36,
+     748
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "abuse of equipment or flora: Do not alter the course in",
+   "conf": 0.622,
+   "box": [
+    [
+     52,
+     743
+    ],
+    [
+     412,
+     743
+    ],
+    [
+     412,
+     769
+    ],
+    [
+     52,
+     769
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "any way:",
+   "conf": 0.945,
+   "box": [
+    [
+     37,
+     773
+    ],
+    [
+     99,
+     773
+    ],
+    [
+     99,
+     789
+    ],
+    [
+     37,
+     789
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "REPRESENT THE SPORT",
+   "conf": 0.978,
+   "box": [
+    [
+     36,
+     798
+    ],
+    [
+     264,
+     798
+    ],
+    [
+     264,
+     828
+    ],
+    [
+     36,
+     828
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Be positive and responsible Teach and share with others_",
+   "conf": 0.686,
+   "box": [
+    [
+     36,
+     826
+    ],
+    [
+     412,
+     826
+    ],
+    [
+     412,
+     854
+    ],
+    [
+     36,
+     854
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "100",
+   "conf": 0.999,
+   "box": [
+    [
+     659,
+     823
+    ],
+    [
+     691,
+     823
+    ],
+    [
+     691,
+     843
+    ],
+    [
+     659,
+     843
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "200m",
+   "conf": 0.764,
+   "box": [
+    [
+     815,
+     823
+    ],
+    [
+     865,
+     823
+    ],
+    [
+     865,
+     843
+    ],
+    [
+     815,
+     843
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Use this course at your Own risk_",
+   "conf": 0.918,
+   "box": [
+    [
+     84,
+     890
+    ],
+    [
+     382,
+     890
+    ],
+    [
+     382,
+     920
+    ],
+    [
+     84,
+     920
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Wlth",
+   "conf": 0.377,
+   "box": [
+    [
+     1066,
+     910
+    ],
+    [
+     1088,
+     910
+    ],
+    [
+     1088,
+     918
+    ],
+    [
+     1066,
+     918
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Project made possIble",
+   "conf": 0.64,
+   "box": [
+    [
+     962,
+     908
+    ],
+    [
+     1067,
+     908
+    ],
+    [
+     1067,
+     924
+    ],
+    [
+     962,
+     924
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "fundingand support from:",
+   "conf": 0.405,
+   "box": [
+    [
+     1089,
+     909
+    ],
+    [
+     1215,
+     909
+    ],
+    [
+     1215,
+     923
+    ],
+    [
+     1089,
+     923
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "This area is not patrolled.",
+   "conf": 0.988,
+   "box": [
+    [
+     114,
+     916
+    ],
+    [
+     352,
+     916
+    ],
+    [
+     352,
+     946
+    ],
+    [
+     114,
+     946
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Beware of flying discs while on course.",
+   "conf": 0.842,
+   "box": [
+    [
+     54,
+     943
+    ],
+    [
+     416,
+     943
+    ],
+    [
+     416,
+     974
+    ],
+    [
+     54,
+     974
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 80.0,
+   "removed": false
+  },
+  {
+   "text": "AWlue",
+   "conf": 0.086,
+   "box": [
+    [
+     554,
+     941
+    ],
+    [
+     707,
+     941
+    ],
+    [
+     707,
+     997
+    ],
+    [
+     554,
+     997
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Big White",
+   "score": 100.0,
+   "removed": true,
+   "via_join": "AWlue BiG WHITE"
+  },
+  {
+   "text": "BiG WHITE",
+   "conf": 0.463,
+   "box": [
+    [
+     762,
+     954
+    ],
+    [
+     862,
+     954
+    ],
+    [
+     862,
+     986
+    ],
+    [
+     762,
+     986
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Big White",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "MOUOTA_",
+   "conf": 0.113,
+   "box": [
+    [
+     876,
+     952
+    ],
+    [
+     974,
+     952
+    ],
+    [
+     974,
+     982
+    ],
+    [
+     876,
+     982
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "In case of emergency call 9-1-1",
+   "conf": 0.914,
+   "box": [
+    [
+     90,
+     976
+    ],
+    [
+     378,
+     976
+    ],
+    [
+     378,
+     1006
+    ],
+    [
+     90,
+     1006
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Chamber of Commerce",
+   "conf": 0.668,
+   "box": [
+    [
+     843,
+     983
+    ],
+    [
+     971,
+     983
+    ],
+    [
+     971,
+     997
+    ],
+    [
+     843,
+     997
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "BIG WHITE MOUNTAIN",
+   "conf": 0.993,
+   "box": [
+    [
+     1019,
+     973
+    ],
+    [
+     1207,
+     973
+    ],
+    [
+     1207,
+     993
+    ],
+    [
+     1019,
+     993
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Big White",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Ccmmuniyy Devalopmant Aopooiaion",
+   "conf": 0.259,
+   "box": [
+    [
+     1019,
+     993
+    ],
+    [
+     1209,
+     993
+    ],
+    [
+     1209,
+     1007
+    ],
+    [
+     1019,
+     1007
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "{White =",
+   "conf": 0.175,
+   "box": [
+    [
+     874,
+     39
+    ],
+    [
+     925,
+     66
+    ],
+    [
+     915,
+     86
+    ],
+    [
+     863,
+     59
+    ]
+   ],
+   "matched": true,
+   "matched_against": "White",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "BIG WHITE RD",
+   "conf": 0.727,
+   "box": [
+    [
+     1012,
+     774
+    ],
+    [
+     1095,
+     703
+    ],
+    [
+     1108,
+     725
+    ],
+    [
+     1026,
+     796
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Big White",
+   "score": 100.0,
+   "removed": true
+  }
+ ]
+}

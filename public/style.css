@@ -774,3 +774,12 @@ svg {
         font-size: 13px;
     }
 }
+
+/* Muted region/country context in guess dropdown */
+.dropdown-item .dropdown-place {
+    margin-left: auto;
+    color: #999;
+    font-size: 12px;
+    white-space: nowrap;
+    padding-left: 10px;
+}

@@ -1,0 +1,1652 @@
+{
+ "code": "1178",
+ "resort": "Portillo",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:40:14.082086+00:00",
+ "terms": [
+  "Laguna del Inca",
+  "Los Andes",
+  "Portillo"
+ ],
+ "detections": [
+  {
+   "text": "6,962CONCAGUBL",
+   "conf": 0.292,
+   "box": [
+    [
+     1124,
+     2
+    ],
+    [
+     1222,
+     2
+    ],
+    [
+     1222,
+     32
+    ],
+    [
+     1124,
+     32
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 35.3,
+   "removed": false
+  },
+  {
+   "text": "22,841 f.",
+   "conf": 0.148,
+   "box": [
+    [
+     1193,
+     17
+    ],
+    [
+     1245,
+     17
+    ],
+    [
+     1245,
+     31
+    ],
+    [
+     1193,
+     31
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 16.7,
+   "removed": false
+  },
+  {
+   "text": "Qjos DE AGUA",
+   "conf": 0.436,
+   "box": [
+    [
+     379,
+     99
+    ],
+    [
+     461,
+     99
+    ],
+    [
+     461,
+     115
+    ],
+    [
+     379,
+     115
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 62.5,
+   "removed": false
+  },
+  {
+   "text": "Los TreS HeRMANOS",
+   "conf": 0.344,
+   "box": [
+    [
+     757,
+     99
+    ],
+    [
+     879,
+     99
+    ],
+    [
+     879,
+     115
+    ],
+    [
+     757,
+     115
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 70.6,
+   "removed": false
+  },
+  {
+   "text": "4222 mlss",
+   "conf": 0.208,
+   "box": [
+    [
+     357,
+     111
+    ],
+    [
+     415,
+     111
+    ],
+    [
+     415,
+     127
+    ],
+    [
+     357,
+     127
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "713,852 #",
+   "conf": 0.277,
+   "box": [
+    [
+     423,
+     109
+    ],
+    [
+     475,
+     109
+    ],
+    [
+     475,
+     127
+    ],
+    [
+     423,
+     127
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 18.2,
+   "removed": false
+  },
+  {
+   "text": "PARN 850 IL",
+   "conf": 0.373,
+   "box": [
+    [
+     574,
+     112
+    ],
+    [
+     648,
+     112
+    ],
+    [
+     648,
+     142
+    ],
+    [
+     574,
+     142
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 45.5,
+   "removed": false
+  },
+  {
+   "text": "4.751 mts",
+   "conf": 0.786,
+   "box": [
+    [
+     729,
+     113
+    ],
+    [
+     785,
+     113
+    ],
+    [
+     785,
+     129
+    ],
+    [
+     729,
+     129
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 30.8,
+   "removed": false
+  },
+  {
+   "text": "4.595 mts ",
+   "conf": 0.487,
+   "box": [
+    [
+     789,
+     115
+    ],
+    [
+     845,
+     115
+    ],
+    [
+     845,
+     129
+    ],
+    [
+     789,
+     129
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 30.8,
+   "removed": false
+  },
+  {
+   "text": "6.274 mts ",
+   "conf": 0.283,
+   "box": [
+    [
+     849,
+     115
+    ],
+    [
+     905,
+     115
+    ],
+    [
+     905,
+     129
+    ],
+    [
+     849,
+     129
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 30.8,
+   "removed": false
+  },
+  {
+   "text": "4.831 mls",
+   "conf": 0.252,
+   "box": [
+    [
+     529,
+     127
+    ],
+    [
+     585,
+     127
+    ],
+    [
+     585,
+     141
+    ],
+    [
+     529,
+     141
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "15.587 #;",
+   "conf": 0.24,
+   "box": [
+    [
+     731,
+     129
+    ],
+    [
+     785,
+     129
+    ],
+    [
+     785,
+     145
+    ],
+    [
+     731,
+     145
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 16.7,
+   "removed": false
+  },
+  {
+   "text": "15.075 I",
+   "conf": 0.544,
+   "box": [
+    [
+     791,
+     129
+    ],
+    [
+     845,
+     129
+    ],
+    [
+     845,
+     145
+    ],
+    [
+     791,
+     145
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 30.8,
+   "removed": false
+  },
+  {
+   "text": "14.022 Il",
+   "conf": 0.441,
+   "box": [
+    [
+     851,
+     129
+    ],
+    [
+     905,
+     129
+    ],
+    [
+     905,
+     143
+    ],
+    [
+     851,
+     143
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.333,
+   "box": [
+    [
+     1163,
+     367
+    ],
+    [
+     1179,
+     367
+    ],
+    [
+     1179,
+     423
+    ],
+    [
+     1163,
+     423
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "8",
+   "conf": 0.998,
+   "box": [
+    [
+     1275,
+     473
+    ],
+    [
+     1295,
+     473
+    ],
+    [
+     1295,
+     495
+    ],
+    [
+     1275,
+     495
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "LAGUNA",
+   "conf": 0.696,
+   "box": [
+    [
+     891,
+     491
+    ],
+    [
+     949,
+     491
+    ],
+    [
+     949,
+     507
+    ],
+    [
+     891,
+     507
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Laguna del Inca",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "DEL INCA",
+   "conf": 1.0,
+   "box": [
+    [
+     889,
+     509
+    ],
+    [
+     951,
+     509
+    ],
+    [
+     951,
+     525
+    ],
+    [
+     889,
+     525
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Laguna del Inca",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "0",
+   "conf": 0.114,
+   "box": [
+    [
+     1301,
+     511
+    ],
+    [
+     1315,
+     511
+    ],
+    [
+     1315,
+     543
+    ],
+    [
+     1301,
+     543
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "8",
+   "conf": 0.802,
+   "box": [
+    [
+     1299,
+     539
+    ],
+    [
+     1315,
+     539
+    ],
+    [
+     1315,
+     565
+    ],
+    [
+     1299,
+     565
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "smd",
+   "conf": 0.412,
+   "box": [
+    [
+     749,
+     567
+    ],
+    [
+     793,
+     567
+    ],
+    [
+     793,
+     585
+    ],
+    [
+     749,
+     585
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Ghimm",
+   "conf": 0.095,
+   "box": [
+    [
+     1037,
+     583
+    ],
+    [
+     1109,
+     583
+    ],
+    [
+     1109,
+     603
+    ],
+    [
+     1037,
+     603
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 25.0,
+   "removed": false
+  },
+  {
+   "text": "Rlo_",
+   "conf": 0.712,
+   "box": [
+    [
+     926,
+     762
+    ],
+    [
+     954,
+     762
+    ],
+    [
+     954,
+     786
+    ],
+    [
+     926,
+     786
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Jaxis",
+   "conf": 0.097,
+   "box": [
+    [
+     1262,
+     746
+    ],
+    [
+     1318,
+     746
+    ],
+    [
+     1318,
+     778
+    ],
+    [
+     1262,
+     778
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "E",
+   "conf": 0.417,
+   "box": [
+    [
+     1126,
+     257
+    ],
+    [
+     1142,
+     261
+    ],
+    [
+     1130,
+     313
+    ],
+    [
+     1115,
+     310
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "PLATEAU :",
+   "conf": 0.743,
+   "box": [
+    [
+     1173,
+     327
+    ],
+    [
+     1228,
+     372
+    ],
+    [
+     1214,
+     390
+    ],
+    [
+     1159,
+     345
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "LAKE RUN",
+   "conf": 1.0,
+   "box": [
+    [
+     926,
+     400
+    ],
+    [
+     981,
+     347
+    ],
+    [
+     995,
+     367
+    ],
+    [
+     940,
+     420
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 61.5,
+   "removed": false
+  },
+  {
+   "text": "JJACK",
+   "conf": 0.882,
+   "box": [
+    [
+     559,
+     353
+    ],
+    [
+     593,
+     372
+    ],
+    [
+     584,
+     388
+    ],
+    [
+     550,
+     369
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "\"PRIMAVERA",
+   "conf": 0.862,
+   "box": [
+    [
+     652,
+     355
+    ],
+    [
+     718,
+     400
+    ],
+    [
+     706,
+     419
+    ],
+    [
+     640,
+     374
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "' SUPERIOR",
+   "conf": 0.389,
+   "box": [
+    [
+     1222,
+     367
+    ],
+    [
+     1284,
+     418
+    ],
+    [
+     1268,
+     438
+    ],
+    [
+     1207,
+     388
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.113,
+   "box": [
+    [
+     1351,
+     397
+    ],
+    [
+     1367,
+     410
+    ],
+    [
+     1312,
+     471
+    ],
+    [
+     1296,
+     458
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.487,
+   "box": [
+    [
+     451,
+     439
+    ],
+    [
+     466,
+     429
+    ],
+    [
+     508,
+     490
+    ],
+    [
+     493,
+     500
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "CRUCE",
+   "conf": 0.991,
+   "box": [
+    [
+     893,
+     433
+    ],
+    [
+     930,
+     460
+    ],
+    [
+     919,
+     475
+    ],
+    [
+     882,
+     448
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "ILAS LOMAS",
+   "conf": 0.85,
+   "box": [
+    [
+     1093,
+     468
+    ],
+    [
+     1169,
+     429
+    ],
+    [
+     1178,
+     450
+    ],
+    [
+     1102,
+     489
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 63.2,
+   "removed": false
+  },
+  {
+   "text": "TRAVESIA ",
+   "conf": 0.552,
+   "box": [
+    [
+     312,
+     457
+    ],
+    [
+     376,
+     431
+    ],
+    [
+     384,
+     453
+    ],
+    [
+     320,
+     479
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "~PUMA",
+   "conf": 0.732,
+   "box": [
+    [
+     1148,
+     465
+    ],
+    [
+     1187,
+     435
+    ],
+    [
+     1200,
+     454
+    ],
+    [
+     1162,
+     483
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.561,
+   "box": [
+    [
+     1029,
+     443
+    ],
+    [
+     1045,
+     450
+    ],
+    [
+     1019,
+     503
+    ],
+    [
+     1003,
+     496
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "ALAGUNA",
+   "conf": 0.445,
+   "box": [
+    [
+     763,
+     444
+    ],
+    [
+     819,
+     483
+    ],
+    [
+     809,
+     498
+    ],
+    [
+     752,
+     459
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Laguna del Inca",
+   "score": 92.3,
+   "removed": true
+  },
+  {
+   "text": "3",
+   "conf": 0.208,
+   "box": [
+    [
+     677,
+     460
+    ],
+    [
+     692,
+     453
+    ],
+    [
+     712,
+     496
+    ],
+    [
+     697,
+     503
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "|",
+   "conf": 0.047,
+   "box": [
+    [
+     1216,
+     451
+    ],
+    [
+     1237,
+     465
+    ],
+    [
+     1188,
+     530
+    ],
+    [
+     1167,
+     515
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "J",
+   "conf": 0.096,
+   "box": [
+    [
+     1272,
+     485
+    ],
+    [
+     1288,
+     493
+    ],
+    [
+     1261,
+     545
+    ],
+    [
+     1245,
+     537
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "RUN",
+   "conf": 0.997,
+   "box": [
+    [
+     962,
+     484
+    ],
+    [
+     993,
+     507
+    ],
+    [
+     981,
+     525
+    ],
+    [
+     950,
+     502
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "{",
+   "conf": 0.101,
+   "box": [
+    [
+     697,
+     498
+    ],
+    [
+     712,
+     490
+    ],
+    [
+     731,
+     532
+    ],
+    [
+     716,
+     539
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.236,
+   "box": [
+    [
+     368,
+     516
+    ],
+    [
+     385,
+     501
+    ],
+    [
+     439,
+     564
+    ],
+    [
+     422,
+     579
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "LASTOMAS",
+   "conf": 0.972,
+   "box": [
+    [
+     1080,
+     560
+    ],
+    [
+     1134,
+     514
+    ],
+    [
+     1144,
+     529
+    ],
+    [
+     1090,
+     575
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "DESCENSO",
+   "conf": 0.999,
+   "box": [
+    [
+     534,
+     571
+    ],
+    [
+     589,
+     518
+    ],
+    [
+     602,
+     535
+    ],
+    [
+     547,
+     588
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "I",
+   "conf": 0.341,
+   "box": [
+    [
+     358,
+     533
+    ],
+    [
+     373,
+     519
+    ],
+    [
+     423,
+     572
+    ],
+    [
+     408,
+     586
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "8",
+   "conf": 0.895,
+   "box": [
+    [
+     1247,
+     533
+    ],
+    [
+     1263,
+     540
+    ],
+    [
+     1248,
+     571
+    ],
+    [
+     1232,
+     564
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "j",
+   "conf": 0.141,
+   "box": [
+    [
+     158,
+     551
+    ],
+    [
+     175,
+     541
+    ],
+    [
+     215,
+     610
+    ],
+    [
+     197,
+     620
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "JUNCALILLO",
+   "conf": 0.994,
+   "box": [
+    [
+     417,
+     586
+    ],
+    [
+     489,
+     543
+    ],
+    [
+     499,
+     564
+    ],
+    [
+     426,
+     606
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "BAJADA",
+   "conf": 0.868,
+   "box": [
+    [
+     1265,
+     585
+    ],
+    [
+     1300,
+     556
+    ],
+    [
+     1312,
+     571
+    ],
+    [
+     1277,
+     600
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "CONEJO",
+   "conf": 0.975,
+   "box": [
+    [
+     823,
+     566
+    ],
+    [
+     878,
+     577
+    ],
+    [
+     874,
+     595
+    ],
+    [
+     819,
+     584
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "E CORHALTTO",
+   "conf": 0.108,
+   "box": [
+    [
+     1037,
+     597
+    ],
+    [
+     1110,
+     608
+    ],
+    [
+     1107,
+     626
+    ],
+    [
+     1033,
+     615
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "PRINCESA _",
+   "conf": 0.707,
+   "box": [
+    [
+     829,
+     607
+    ],
+    [
+     896,
+     599
+    ],
+    [
+     898,
+     617
+    ],
+    [
+     832,
+     625
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "ZORROS",
+   "conf": 0.998,
+   "box": [
+    [
+     579,
+     654
+    ],
+    [
+     633,
+     631
+    ],
+    [
+     640,
+     650
+    ],
+    [
+     586,
+     673
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "LA OLLA",
+   "conf": 0.999,
+   "box": [
+    [
+     388,
+     665
+    ],
+    [
+     445,
+     639
+    ],
+    [
+     454,
+     661
+    ],
+    [
+     396,
+     687
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "LOs =",
+   "conf": 0.135,
+   "box": [
+    [
+     555,
+     662
+    ],
+    [
+     586,
+     655
+    ],
+    [
+     590,
+     674
+    ],
+    [
+     559,
+     681
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Los Andes",
+   "score": 88.9,
+   "removed": true
+  },
+  {
+   "text": "0",
+   "conf": 0.119,
+   "box": [
+    [
+     60,
+     668
+    ],
+    [
+     76,
+     662
+    ],
+    [
+     106,
+     732
+    ],
+    [
+     90,
+     738
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "0",
+   "conf": 0.312,
+   "box": [
+    [
+     82,
+     671
+    ],
+    [
+     98,
+     666
+    ],
+    [
+     115,
+     715
+    ],
+    [
+     100,
+     721
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "ARGENTINA",
+   "conf": 0.921,
+   "box": [
+    [
+     1308,
+     682
+    ],
+    [
+     1380,
+     720
+    ],
+    [
+     1370,
+     740
+    ],
+    [
+     1298,
+     702
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.917,
+   "box": [
+    [
+     614,
+     695
+    ],
+    [
+     635,
+     709
+    ],
+    [
+     581,
+     779
+    ],
+    [
+     560,
+     764
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": ") JUNCALILLO",
+   "conf": 0.994,
+   "box": [
+    [
+     950,
+     765
+    ],
+    [
+     1030,
+     794
+    ],
+    [
+     1022,
+     815
+    ],
+    [
+     942,
+     786
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.943,
+   "box": [
+    [
+     478,
+     1060
+    ],
+    [
+     497,
+     1072
+    ],
+    [
+     455,
+     1134
+    ],
+    [
+     436,
+     1122
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  }
+ ]
+}

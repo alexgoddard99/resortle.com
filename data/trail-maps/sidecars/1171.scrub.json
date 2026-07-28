@@ -1,0 +1,2175 @@
+{
+ "code": "1171",
+ "resort": "Baqueira Beret",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:37:45.234155+00:00",
+ "terms": [
+  "Baqueira",
+  "Baqueira Beret",
+  "Beret",
+  "Bonaigua",
+  "Val d\u2019Aran"
+ ],
+ "detections": [
+  {
+   "text": "BERET",
+   "conf": 0.836,
+   "box": [
+    [
+     492,
+     344
+    ],
+    [
+     556,
+     344
+    ],
+    [
+     556,
+     368
+    ],
+    [
+     492,
+     368
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Baqueira Beret",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "BACIVER",
+   "conf": 0.999,
+   "box": [
+    [
+     978,
+     340
+    ],
+    [
+     1062,
+     340
+    ],
+    [
+     1062,
+     364
+    ],
+    [
+     978,
+     364
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "BAQUEIRA",
+   "conf": 0.661,
+   "box": [
+    [
+     1248,
+     344
+    ],
+    [
+     1346,
+     344
+    ],
+    [
+     1346,
+     368
+    ],
+    [
+     1248,
+     368
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Baqueira",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "BONAIGUA",
+   "conf": 1.0,
+   "box": [
+    [
+     1736,
+     344
+    ],
+    [
+     1836,
+     344
+    ],
+    [
+     1836,
+     368
+    ],
+    [
+     1736,
+     368
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bonaigua",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Tuc dc bucivel",
+   "conf": 0.112,
+   "box": [
+    [
+     886,
+     370
+    ],
+    [
+     946,
+     370
+    ],
+    [
+     946,
+     378
+    ],
+    [
+     886,
+     378
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Le44m",
+   "conf": 0.107,
+   "box": [
+    [
+     888,
+     380
+    ],
+    [
+     920,
+     380
+    ],
+    [
+     920,
+     388
+    ],
+    [
+     888,
+     388
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "Aneiver",
+   "conf": 0.282,
+   "box": [
+    [
+     1082,
+     398
+    ],
+    [
+     1114,
+     398
+    ],
+    [
+     1114,
+     406
+    ],
+    [
+     1082,
+     406
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Tuc doth Dostau",
+   "conf": 0.421,
+   "box": [
+    [
+     329,
+     403
+    ],
+    [
+     397,
+     403
+    ],
+    [
+     397,
+     415
+    ],
+    [
+     329,
+     415
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "Rcrnt",
+   "conf": 0.058,
+   "box": [
+    [
+     634,
+     406
+    ],
+    [
+     658,
+     406
+    ],
+    [
+     658,
+     414
+    ],
+    [
+     634,
+     414
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "2 Hon",
+   "conf": 0.043,
+   "box": [
+    [
+     1054,
+     408
+    ],
+    [
+     1086,
+     408
+    ],
+    [
+     1086,
+     416
+    ],
+    [
+     1054,
+     416
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "I5lom",
+   "conf": 0.057,
+   "box": [
+    [
+     362,
+     414
+    ],
+    [
+     394,
+     414
+    ],
+    [
+     394,
+     422
+    ],
+    [
+     362,
+     422
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "Zsront",
+   "conf": 0.197,
+   "box": [
+    [
+     612,
+     416
+    ],
+    [
+     644,
+     416
+    ],
+    [
+     644,
+     424
+    ],
+    [
+     612,
+     424
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Daqucira",
+   "conf": 0.569,
+   "box": [
+    [
+     1220,
+     432
+    ],
+    [
+     1261,
+     432
+    ],
+    [
+     1261,
+     446
+    ],
+    [
+     1220,
+     446
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 80.0,
+   "removed": false
+  },
+  {
+   "text": "do4 Linca",
+   "conf": 0.029,
+   "box": [
+    [
+     1514,
+     438
+    ],
+    [
+     1564,
+     438
+    ],
+    [
+     1564,
+     446
+    ],
+    [
+     1514,
+     446
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "TCD DOSSAU",
+   "conf": 0.278,
+   "box": [
+    [
+     404,
+     442
+    ],
+    [
+     450,
+     442
+    ],
+    [
+     450,
+     450
+    ],
+    [
+     404,
+     450
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "soom",
+   "conf": 0.374,
+   "box": [
+    [
+     1216,
+     444
+    ],
+    [
+     1240,
+     444
+    ],
+    [
+     1240,
+     452
+    ],
+    [
+     1216,
+     452
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Sninmn",
+   "conf": 0.003,
+   "box": [
+    [
+     1514,
+     448
+    ],
+    [
+     1546,
+     448
+    ],
+    [
+     1546,
+     454
+    ],
+    [
+     1514,
+     454
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "Montgarri",
+   "conf": 0.917,
+   "box": [
+    [
+     206,
+     454
+    ],
+    [
+     259,
+     454
+    ],
+    [
+     259,
+     470
+    ],
+    [
+     206,
+     470
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "PtEJclub)",
+   "conf": 0.031,
+   "box": [
+    [
+     536,
+     470
+    ],
+    [
+     582,
+     470
+    ],
+    [
+     582,
+     478
+    ],
+    [
+     536,
+     478
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "2.350 ",
+   "conf": 0.464,
+   "box": [
+    [
+     807,
+     469
+    ],
+    [
+     835,
+     469
+    ],
+    [
+     835,
+     481
+    ],
+    [
+     807,
+     481
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Tuc de [a Cigalera",
+   "conf": 0.756,
+   "box": [
+    [
+     1657,
+     469
+    ],
+    [
+     1733,
+     469
+    ],
+    [
+     1733,
+     481
+    ],
+    [
+     1657,
+     481
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 61.5,
+   "removed": false
+  },
+  {
+   "text": "502m",
+   "conf": 0.483,
+   "box": [
+    [
+     1680,
+     482
+    ],
+    [
+     1704,
+     482
+    ],
+    [
+     1704,
+     490
+    ],
+    [
+     1680,
+     490
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Cap de",
+   "conf": 0.623,
+   "box": [
+    [
+     2049,
+     473
+    ],
+    [
+     2079,
+     473
+    ],
+    [
+     2079,
+     487
+    ],
+    [
+     2049,
+     487
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "\"2 8r\"lla",
+   "conf": 0.205,
+   "box": [
+    [
+     2066,
+     472
+    ],
+    [
+     2118,
+     472
+    ],
+    [
+     2118,
+     496
+    ],
+    [
+     2066,
+     496
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "2.200",
+   "conf": 0.94,
+   "box": [
+    [
+     566,
+     506
+    ],
+    [
+     590,
+     506
+    ],
+    [
+     590,
+     514
+    ],
+    [
+     566,
+     514
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Rulz",
+   "conf": 0.071,
+   "box": [
+    [
+     2014,
+     510
+    ],
+    [
+     2036,
+     510
+    ],
+    [
+     2036,
+     518
+    ],
+    [
+     2014,
+     518
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Valencia",
+   "conf": 1.0,
+   "box": [
+    [
+     1805,
+     511
+    ],
+    [
+     1849,
+     511
+    ],
+    [
+     1849,
+     525
+    ],
+    [
+     1805,
+     525
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "Muc de Costanas",
+   "conf": 0.179,
+   "box": [
+    [
+     170,
+     522
+    ],
+    [
+     238,
+     522
+    ],
+    [
+     238,
+     530
+    ],
+    [
+     170,
+     530
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "aneu 15km",
+   "conf": 0.297,
+   "box": [
+    [
+     1801,
+     523
+    ],
+    [
+     1859,
+     523
+    ],
+    [
+     1859,
+     535
+    ],
+    [
+     1801,
+     535
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "JJBm",
+   "conf": 0.388,
+   "box": [
+    [
+     178,
+     530
+    ],
+    [
+     202,
+     530
+    ],
+    [
+     202,
+     538
+    ],
+    [
+     178,
+     538
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Bonaigua",
+   "conf": 0.999,
+   "box": [
+    [
+     1815,
+     571
+    ],
+    [
+     1873,
+     571
+    ],
+    [
+     1873,
+     585
+    ],
+    [
+     1815,
+     585
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bonaigua",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "900_",
+   "conf": 0.774,
+   "box": [
+    [
+     1847,
+     583
+    ],
+    [
+     1873,
+     583
+    ],
+    [
+     1873,
+     597
+    ],
+    [
+     1847,
+     597
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Cap del Port",
+   "conf": 0.19,
+   "box": [
+    [
+     1880,
+     640
+    ],
+    [
+     1938,
+     640
+    ],
+    [
+     1938,
+     648
+    ],
+    [
+     1880,
+     648
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Amull",
+   "conf": 0.572,
+   "box": [
+    [
+     1418,
+     646
+    ],
+    [
+     1450,
+     646
+    ],
+    [
+     1450,
+     654
+    ],
+    [
+     1418,
+     654
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "OTcD Caronliant",
+   "conf": 0.047,
+   "box": [
+    [
+     1964,
+     656
+    ],
+    [
+     2036,
+     656
+    ],
+    [
+     2036,
+     664
+    ],
+    [
+     1964,
+     664
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "TECIP DEL #jaT",
+   "conf": 0.122,
+   "box": [
+    [
+     1936,
+     686
+    ],
+    [
+     2000,
+     686
+    ],
+    [
+     2000,
+     694
+    ],
+    [
+     1936,
+     694
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 41.7,
+   "removed": false
+  },
+  {
+   "text": "Janniqun",
+   "conf": 0.186,
+   "box": [
+    [
+     1838,
+     690
+    ],
+    [
+     1880,
+     690
+    ],
+    [
+     1880,
+     698
+    ],
+    [
+     1838,
+     698
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Raamarrgtona",
+   "conf": 0.002,
+   "box": [
+    [
+     422,
+     696
+    ],
+    [
+     466,
+     696
+    ],
+    [
+     466,
+     704
+    ],
+    [
+     422,
+     704
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "2706",
+   "conf": 0.338,
+   "box": [
+    [
+     1258,
+     696
+    ],
+    [
+     1284,
+     696
+    ],
+    [
+     1284,
+     704
+    ],
+    [
+     1258,
+     704
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Hao",
+   "conf": 0.029,
+   "box": [
+    [
+     1934,
+     696
+    ],
+    [
+     1958,
+     696
+    ],
+    [
+     1958,
+     702
+    ],
+    [
+     1934,
+     702
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "He",
+   "conf": 0.002,
+   "box": [
+    [
+     1980,
+     696
+    ],
+    [
+     2002,
+     696
+    ],
+    [
+     2002,
+     702
+    ],
+    [
+     1980,
+     702
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Eunhitkx",
+   "conf": 0.239,
+   "box": [
+    [
+     392,
+     707
+    ],
+    [
+     427,
+     707
+    ],
+    [
+     427,
+     723
+    ],
+    [
+     392,
+     723
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "iEL",
+   "conf": 0.075,
+   "box": [
+    [
+     1825,
+     705
+    ],
+    [
+     1869,
+     705
+    ],
+    [
+     1869,
+     721
+    ],
+    [
+     1825,
+     721
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Bonaigua",
+   "conf": 0.866,
+   "box": [
+    [
+     1909,
+     707
+    ],
+    [
+     1963,
+     707
+    ],
+    [
+     1963,
+     721
+    ],
+    [
+     1909,
+     721
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bonaigua",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Retela",
+   "conf": 0.067,
+   "box": [
+    [
+     708,
+     722
+    ],
+    [
+     730,
+     722
+    ],
+    [
+     730,
+     730
+    ],
+    [
+     708,
+     730
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 75.0,
+   "removed": false
+  },
+  {
+   "text": "{072",
+   "conf": 0.211,
+   "box": [
+    [
+     1915,
+     719
+    ],
+    [
+     1943,
+     719
+    ],
+    [
+     1943,
+     733
+    ],
+    [
+     1915,
+     733
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Beret",
+   "conf": 0.922,
+   "box": [
+    [
+     521,
+     735
+    ],
+    [
+     557,
+     735
+    ],
+    [
+     557,
+     749
+    ],
+    [
+     521,
+     749
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Baqueira Beret",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "1.850",
+   "conf": 0.884,
+   "box": [
+    [
+     521,
+     747
+    ],
+    [
+     557,
+     747
+    ],
+    [
+     557,
+     761
+    ],
+    [
+     521,
+     761
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "eeL",
+   "conf": 0.026,
+   "box": [
+    [
+     379,
+     755
+    ],
+    [
+     407,
+     755
+    ],
+    [
+     407,
+     769
+    ],
+    [
+     379,
+     769
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Masda",
+   "conf": 0.029,
+   "box": [
+    [
+     665,
+     817
+    ],
+    [
+     687,
+     817
+    ],
+    [
+     687,
+     831
+    ],
+    [
+     665,
+     831
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Orri 1.850",
+   "conf": 0.776,
+   "box": [
+    [
+     789,
+     815
+    ],
+    [
+     849,
+     815
+    ],
+    [
+     849,
+     829
+    ],
+    [
+     789,
+     829
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Carrotora Part",
+   "conf": 0.437,
+   "box": [
+    [
+     1438,
+     818
+    ],
+    [
+     1505,
+     818
+    ],
+    [
+     1505,
+     832
+    ],
+    [
+     1438,
+     832
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Baniloun",
+   "conf": 0.16,
+   "box": [
+    [
+     1462,
+     832
+    ],
+    [
+     1504,
+     832
+    ],
+    [
+     1504,
+     840
+    ],
+    [
+     1462,
+     840
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "blanhiblar",
+   "conf": 0.371,
+   "box": [
+    [
+     245,
+     837
+    ],
+    [
+     303,
+     837
+    ],
+    [
+     303,
+     849
+    ],
+    [
+     245,
+     849
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Mlarlln lo ( 0anan",
+   "conf": 0.005,
+   "box": [
+    [
+     680,
+     840
+    ],
+    [
+     752,
+     840
+    ],
+    [
+     752,
+     848
+    ],
+    [
+     680,
+     848
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "5J808",
+   "conf": 0.127,
+   "box": [
+    [
+     1185,
+     833
+    ],
+    [
+     1215,
+     833
+    ],
+    [
+     1215,
+     853
+    ],
+    [
+     1185,
+     853
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Mlttnne",
+   "conf": 0.001,
+   "box": [
+    [
+     546,
+     848
+    ],
+    [
+     596,
+     848
+    ],
+    [
+     596,
+     854
+    ],
+    [
+     546,
+     854
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Bozout",
+   "conf": 0.646,
+   "box": [
+    [
+     1018,
+     858
+    ],
+    [
+     1052,
+     858
+    ],
+    [
+     1052,
+     866
+    ],
+    [
+     1018,
+     866
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Oeneei",
+   "conf": 0.016,
+   "box": [
+    [
+     824,
+     862
+    ],
+    [
+     862,
+     862
+    ],
+    [
+     862,
+     870
+    ],
+    [
+     824,
+     870
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "liwunavl",
+   "conf": 0.008,
+   "box": [
+    [
+     961,
+     897
+    ],
+    [
+     1057,
+     897
+    ],
+    [
+     1057,
+     917
+    ],
+    [
+     961,
+     917
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Tanau 1.700",
+   "conf": 0.98,
+   "box": [
+    [
+     787,
+     935
+    ],
+    [
+     859,
+     935
+    ],
+    [
+     859,
+     949
+    ],
+    [
+     787,
+     949
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "carreterd",
+   "conf": 0.256,
+   "box": [
+    [
+     684,
+     954
+    ],
+    [
+     730,
+     954
+    ],
+    [
+     730,
+     962
+    ],
+    [
+     684,
+     962
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "Beret; Orri",
+   "conf": 0.72,
+   "box": [
+    [
+     685,
+     963
+    ],
+    [
+     737,
+     963
+    ],
+    [
+     737,
+     975
+    ],
+    [
+     685,
+     975
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Beret",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "i @a",
+   "conf": 0.5,
+   "box": [
+    [
+     1103,
+     959
+    ],
+    [
+     1167,
+     959
+    ],
+    [
+     1167,
+     975
+    ],
+    [
+     1103,
+     975
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "orda",
+   "conf": 0.262,
+   "box": [
+    [
+     942,
+     1028
+    ],
+    [
+     972,
+     1028
+    ],
+    [
+     972,
+     1036
+    ],
+    [
+     942,
+     1036
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Nucleo 1.500",
+   "conf": 0.817,
+   "box": [
+    [
+     1085,
+     1025
+    ],
+    [
+     1163,
+     1025
+    ],
+    [
+     1163,
+     1041
+    ],
+    [
+     1085,
+     1041
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "iika",
+   "conf": 0.114,
+   "box": [
+    [
+     1183,
+     1027
+    ],
+    [
+     1251,
+     1027
+    ],
+    [
+     1251,
+     1043
+    ],
+    [
+     1183,
+     1043
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Salardu 4km",
+   "conf": 0.417,
+   "box": [
+    [
+     615,
+     1107
+    ],
+    [
+     677,
+     1107
+    ],
+    [
+     677,
+     1119
+    ],
+    [
+     615,
+     1119
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "Viclha",
+   "conf": 0.29,
+   "box": [
+    [
+     618,
+     1118
+    ],
+    [
+     646,
+     1118
+    ],
+    [
+     646,
+     1126
+    ],
+    [
+     618,
+     1126
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Iim",
+   "conf": 0.088,
+   "box": [
+    [
+     650,
+     1118
+    ],
+    [
+     676,
+     1118
+    ],
+    [
+     676,
+     1126
+    ],
+    [
+     650,
+     1126
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "94",
+   "conf": 0.235,
+   "box": [
+    [
+     2002,
+     526
+    ],
+    [
+     2036,
+     516
+    ],
+    [
+     2040,
+     530
+    ],
+    [
+     2006,
+     540
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Lyuga",
+   "conf": 0.029,
+   "box": [
+    [
+     1685,
+     521
+    ],
+    [
+     1711,
+     526
+    ],
+    [
+     1709,
+     537
+    ],
+    [
+     1683,
+     532
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "34",
+   "conf": 0.464,
+   "box": [
+    [
+     1976,
+     537
+    ],
+    [
+     2007,
+     525
+    ],
+    [
+     2013,
+     542
+    ],
+    [
+     1983,
+     554
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "~Labu",
+   "conf": 0.052,
+   "box": [
+    [
+     2003,
+     568
+    ],
+    [
+     2031,
+     546
+    ],
+    [
+     2039,
+     559
+    ],
+    [
+     2011,
+     580
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Jaj0oz",
+   "conf": 0.02,
+   "box": [
+    [
+     1756,
+     579
+    ],
+    [
+     1788,
+     590
+    ],
+    [
+     1785,
+     600
+    ],
+    [
+     1753,
+     588
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "~Rte daunldo_",
+   "conf": 0.056,
+   "box": [
+    [
+     1962,
+     608
+    ],
+    [
+     2016,
+     592
+    ],
+    [
+     2020,
+     606
+    ],
+    [
+     1966,
+     622
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "'F9t",
+   "conf": 0.013,
+   "box": [
+    [
+     399,
+     626
+    ],
+    [
+     433,
+     601
+    ],
+    [
+     448,
+     622
+    ],
+    [
+     413,
+     647
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Ntn Cta",
+   "conf": 0.004,
+   "box": [
+    [
+     425,
+     675
+    ],
+    [
+     457,
+     682
+    ],
+    [
+     455,
+     691
+    ],
+    [
+     423,
+     684
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "Vatt",
+   "conf": 0.009,
+   "box": [
+    [
+     699,
+     704
+    ],
+    [
+     729,
+     698
+    ],
+    [
+     731,
+     708
+    ],
+    [
+     701,
+     714
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "nranoile",
+   "conf": 0.006,
+   "box": [
+    [
+     407,
+     801
+    ],
+    [
+     445,
+     795
+    ],
+    [
+     447,
+     804
+    ],
+    [
+     409,
+     810
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "Ditol %",
+   "conf": 0.037,
+   "box": [
+    [
+     629,
+     829
+    ],
+    [
+     664,
+     819
+    ],
+    [
+     667,
+     829
+    ],
+    [
+     632,
+     840
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "OLsm",
+   "conf": 0.051,
+   "box": [
+    [
+     309,
+     823
+    ],
+    [
+     340,
+     825
+    ],
+    [
+     339,
+     834
+    ],
+    [
+     308,
+     831
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "aqucira",
+   "conf": 0.37,
+   "box": [
+    [
+     1228,
+     436
+    ],
+    [
+     1260,
+     436
+    ],
+    [
+     1260,
+     444
+    ],
+    [
+     1228,
+     444
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Baqueira",
+   "score": 85.7,
+   "removed": true,
+   "via_audit": true
+  }
+ ]
+}

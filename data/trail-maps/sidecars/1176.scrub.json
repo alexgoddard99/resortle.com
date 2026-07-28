@@ -1,0 +1,1552 @@
+{
+ "code": "1176",
+ "resort": "The Remarkables",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:51:11.088540+00:00",
+ "terms": [
+  "Lake Alta",
+  "Queenstown",
+  "Rastus Burn",
+  "Remarkables",
+  "The Remarkables",
+  "Wakatipu"
+ ],
+ "detections": [
+  {
+   "text": "doubLeCONe",
+   "conf": 0.153,
+   "box": [
+    [
+     1239,
+     49
+    ],
+    [
+     1329,
+     49
+    ],
+    [
+     1329,
+     63
+    ],
+    [
+     1239,
+     63
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "1,900m",
+   "conf": 0.547,
+   "box": [
+    [
+     929,
+     277
+    ],
+    [
+     981,
+     277
+    ],
+    [
+     981,
+     293
+    ],
+    [
+     929,
+     293
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 22.2,
+   "removed": false
+  },
+  {
+   "text": "60",
+   "conf": 0.262,
+   "box": [
+    [
+     1247,
+     291
+    ],
+    [
+     1271,
+     291
+    ],
+    [
+     1271,
+     311
+    ],
+    [
+     1247,
+     311
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "LAKE WAKATIPU",
+   "conf": 0.351,
+   "box": [
+    [
+     1873,
+     321
+    ],
+    [
+     1979,
+     321
+    ],
+    [
+     1979,
+     337
+    ],
+    [
+     1873,
+     337
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Wakatipu",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "1,8z0m",
+   "conf": 0.608,
+   "box": [
+    [
+     315,
+     327
+    ],
+    [
+     367,
+     327
+    ],
+    [
+     367,
+     345
+    ],
+    [
+     315,
+     345
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 22.2,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.266,
+   "box": [
+    [
+     865,
+     305
+    ],
+    [
+     879,
+     305
+    ],
+    [
+     879,
+     371
+    ],
+    [
+     865,
+     371
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "LAKE ALTA",
+   "conf": 0.996,
+   "box": [
+    [
+     1079,
+     341
+    ],
+    [
+     1139,
+     341
+    ],
+    [
+     1139,
+     355
+    ],
+    [
+     1079,
+     355
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Lake Alta",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "1,943m",
+   "conf": 0.996,
+   "box": [
+    [
+     1543,
+     335
+    ],
+    [
+     1595,
+     335
+    ],
+    [
+     1595,
+     351
+    ],
+    [
+     1543,
+     351
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 22.2,
+   "removed": false
+  },
+  {
+   "text": "3",
+   "conf": 0.959,
+   "box": [
+    [
+     979,
+     365
+    ],
+    [
+     993,
+     365
+    ],
+    [
+     993,
+     391
+    ],
+    [
+     979,
+     391
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "GOTHA ",
+   "conf": 0.359,
+   "box": [
+    [
+     719,
+     421
+    ],
+    [
+     771,
+     421
+    ],
+    [
+     771,
+     437
+    ],
+    [
+     719,
+     437
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "g",
+   "conf": 0.264,
+   "box": [
+    [
+     909,
+     415
+    ],
+    [
+     923,
+     415
+    ],
+    [
+     923,
+     437
+    ],
+    [
+     909,
+     437
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "48",
+   "conf": 0.349,
+   "box": [
+    [
+     1138,
+     426
+    ],
+    [
+     1170,
+     426
+    ],
+    [
+     1170,
+     456
+    ],
+    [
+     1138,
+     456
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "HOMEWARD RUN",
+   "conf": 0.706,
+   "box": [
+    [
+     1617,
+     465
+    ],
+    [
+     1713,
+     465
+    ],
+    [
+     1713,
+     479
+    ],
+    [
+     1617,
+     479
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "GALLERY -",
+   "conf": 0.624,
+   "box": [
+    [
+     449,
+     535
+    ],
+    [
+     505,
+     535
+    ],
+    [
+     505,
+     549
+    ],
+    [
+     449,
+     549
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "CALYPSO",
+   "conf": 0.934,
+   "box": [
+    [
+     1086,
+     544
+    ],
+    [
+     1139,
+     544
+    ],
+    [
+     1139,
+     561
+    ],
+    [
+     1086,
+     561
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Mid",
+   "conf": 0.36,
+   "box": [
+    [
+     1337,
+     547
+    ],
+    [
+     1361,
+     547
+    ],
+    [
+     1361,
+     561
+    ],
+    [
+     1337,
+     561
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "7",
+   "conf": 0.727,
+   "box": [
+    [
+     79,
+     543
+    ],
+    [
+     117,
+     543
+    ],
+    [
+     117,
+     597
+    ],
+    [
+     79,
+     597
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "9",
+   "conf": 0.205,
+   "box": [
+    [
+     98,
+     680
+    ],
+    [
+     124,
+     680
+    ],
+    [
+     124,
+     714
+    ],
+    [
+     98,
+     714
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "3",
+   "conf": 0.065,
+   "box": [
+    [
+     26,
+     704
+    ],
+    [
+     78,
+     704
+    ],
+    [
+     78,
+     812
+    ],
+    [
+     26,
+     812
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "41,610m",
+   "conf": 0.771,
+   "box": [
+    [
+     799,
+     749
+    ],
+    [
+     861,
+     749
+    ],
+    [
+     861,
+     765
+    ],
+    [
+     799,
+     765
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 20.0,
+   "removed": false
+  },
+  {
+   "text": "8Qwo",
+   "conf": 0.026,
+   "box": [
+    [
+     1054,
+     742
+    ],
+    [
+     1172,
+     742
+    ],
+    [
+     1172,
+     792
+    ],
+    [
+     1054,
+     792
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "P30",
+   "conf": 0.265,
+   "box": [
+    [
+     1084,
+     840
+    ],
+    [
+     1140,
+     840
+    ],
+    [
+     1140,
+     864
+    ],
+    [
+     1084,
+     864
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "P3",
+   "conf": 0.515,
+   "box": [
+    [
+     1118,
+     870
+    ],
+    [
+     1156,
+     870
+    ],
+    [
+     1156,
+     894
+    ],
+    [
+     1118,
+     894
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "0",
+   "conf": 0.595,
+   "box": [
+    [
+     89,
+     949
+    ],
+    [
+     155,
+     949
+    ],
+    [
+     155,
+     1021
+    ],
+    [
+     89,
+     1021
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "2e",
+   "conf": 0.294,
+   "box": [
+    [
+     0,
+     958
+    ],
+    [
+     94,
+     958
+    ],
+    [
+     94,
+     1076
+    ],
+    [
+     0,
+     1076
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "IAtor _=",
+   "conf": 0.076,
+   "box": [
+    [
+     1236,
+     290
+    ],
+    [
+     1262,
+     266
+    ],
+    [
+     1273,
+     279
+    ],
+    [
+     1247,
+     303
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "ELEVE",
+   "conf": 0.634,
+   "box": [
+    [
+     1216,
+     306
+    ],
+    [
+     1240,
+     284
+    ],
+    [
+     1252,
+     298
+    ],
+    [
+     1228,
+     320
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "ESCALATOR -",
+   "conf": 0.767,
+   "box": [
+    [
+     1232,
+     330
+    ],
+    [
+     1287,
+     287
+    ],
+    [
+     1296,
+     302
+    ],
+    [
+     1241,
+     345
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "DOUILE",
+   "conf": 0.307,
+   "box": [
+    [
+     895,
+     291
+    ],
+    [
+     935,
+     297
+    ],
+    [
+     933,
+     311
+    ],
+    [
+     893,
+     305
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "-ALTAL",
+   "conf": 0.208,
+   "box": [
+    [
+     1253,
+     331
+    ],
+    [
+     1281,
+     315
+    ],
+    [
+     1289,
+     329
+    ],
+    [
+     1261,
+     346
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 80.0,
+   "removed": false
+  },
+  {
+   "text": "KiGHM",
+   "conf": 0.107,
+   "box": [
+    [
+     1533,
+     352
+    ],
+    [
+     1568,
+     361
+    ],
+    [
+     1565,
+     374
+    ],
+    [
+     1530,
+     366
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "CALYPSO;",
+   "conf": 0.234,
+   "box": [
+    [
+     1442,
+     389
+    ],
+    [
+     1487,
+     358
+    ],
+    [
+     1496,
+     374
+    ],
+    [
+     1450,
+     405
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "WAy-",
+   "conf": 0.171,
+   "box": [
+    [
+     1500,
+     380
+    ],
+    [
+     1528,
+     368
+    ],
+    [
+     1534,
+     384
+    ],
+    [
+     1505,
+     395
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.415,
+   "box": [
+    [
+     898,
+     383
+    ],
+    [
+     912,
+     380
+    ],
+    [
+     920,
+     413
+    ],
+    [
+     906,
+     416
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "JEXPRESS '",
+   "conf": 0.083,
+   "box": [
+    [
+     1455,
+     406
+    ],
+    [
+     1503,
+     376
+    ],
+    [
+     1512,
+     393
+    ],
+    [
+     1465,
+     423
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "GLAss  _",
+   "conf": 0.122,
+   "box": [
+    [
+     1492,
+     400
+    ],
+    [
+     1530,
+     380
+    ],
+    [
+     1537,
+     396
+    ],
+    [
+     1500,
+     416
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "CAS",
+   "conf": 0.427,
+   "box": [
+    [
+     721,
+     390
+    ],
+    [
+     744,
+     393
+    ],
+    [
+     743,
+     402
+    ],
+    [
+     719,
+     399
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Rainibow warRiOR\"",
+   "conf": 0.256,
+   "box": [
+    [
+     1461,
+     435
+    ],
+    [
+     1563,
+     389
+    ],
+    [
+     1569,
+     408
+    ],
+    [
+     1467,
+     454
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Hour (",
+   "conf": 0.048,
+   "box": [
+    [
+     1463,
+     422
+    ],
+    [
+     1495,
+     398
+    ],
+    [
+     1506,
+     413
+    ],
+    [
+     1474,
+     437
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "'BOULDER [",
+   "conf": 0.451,
+   "box": [
+    [
+     1091,
+     440
+    ],
+    [
+     1146,
+     414
+    ],
+    [
+     1153,
+     432
+    ],
+    [
+     1098,
+     458
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "ASHADY LADY_",
+   "conf": 0.324,
+   "box": [
+    [
+     1476,
+     445
+    ],
+    [
+     1547,
+     416
+    ],
+    [
+     1553,
+     432
+    ],
+    [
+     1481,
+     461
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.6,
+   "removed": false
+  },
+  {
+   "text": "cROSS",
+   "conf": 0.669,
+   "box": [
+    [
+     630,
+     431
+    ],
+    [
+     665,
+     446
+    ],
+    [
+     661,
+     457
+    ],
+    [
+     626,
+     442
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "~The NOses=",
+   "conf": 0.022,
+   "box": [
+    [
+     1109,
+     495
+    ],
+    [
+     1163,
+     469
+    ],
+    [
+     1170,
+     487
+    ],
+    [
+     1116,
+     512
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 58.8,
+   "removed": false
+  },
+  {
+   "text": "SUGARBOWL ",
+   "conf": 0.787,
+   "box": [
+    [
+     558,
+     494
+    ],
+    [
+     623,
+     545
+    ],
+    [
+     611,
+     560
+    ],
+    [
+     547,
+     509
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "3",
+   "conf": 0.99,
+   "box": [
+    [
+     1032,
+     504
+    ],
+    [
+     1045,
+     507
+    ],
+    [
+     1040,
+     532
+    ],
+    [
+     1026,
+     528
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.881,
+   "box": [
+    [
+     1187,
+     501
+    ],
+    [
+     1201,
+     509
+    ],
+    [
+     1184,
+     535
+    ],
+    [
+     1170,
+     526
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "'Stationbo",
+   "conf": 0.392,
+   "box": [
+    [
+     1353,
+     547
+    ],
+    [
+     1411,
+     506
+    ],
+    [
+     1422,
+     526
+    ],
+    [
+     1364,
+     566
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "PER",
+   "conf": 0.968,
+   "box": [
+    [
+     427,
+     534
+    ],
+    [
+     449,
+     537
+    ],
+    [
+     447,
+     546
+    ],
+    [
+     425,
+     543
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "LOWER C",
+   "conf": 0.828,
+   "box": [
+    [
+     544,
+     543
+    ],
+    [
+     582,
+     571
+    ],
+    [
+     571,
+     586
+    ],
+    [
+     533,
+     558
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "EXPR",
+   "conf": 0.995,
+   "box": [
+    [
+     618,
+     544
+    ],
+    [
+     645,
+     560
+    ],
+    [
+     636,
+     575
+    ],
+    [
+     609,
+     559
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "RESS",
+   "conf": 0.976,
+   "box": [
+    [
+     638,
+     558
+    ],
+    [
+     667,
+     578
+    ],
+    [
+     657,
+     593
+    ],
+    [
+     628,
+     573
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "? GALLERY _",
+   "conf": 0.9,
+   "box": [
+    [
+     575,
+     566
+    ],
+    [
+     620,
+     605
+    ],
+    [
+     606,
+     620
+    ],
+    [
+     562,
+     582
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "6",
+   "conf": 0.17,
+   "box": [
+    [
+     78,
+     576
+    ],
+    [
+     136,
+     562
+    ],
+    [
+     159,
+     677
+    ],
+    [
+     101,
+     691
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "JADOW E",
+   "conf": 0.785,
+   "box": [
+    [
+     1121,
+     633
+    ],
+    [
+     1160,
+     606
+    ],
+    [
+     1169,
+     621
+    ],
+    [
+     1130,
+     647
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "5",
+   "conf": 0.755,
+   "box": [
+    [
+     38,
+     604
+    ],
+    [
+     73,
+     611
+    ],
+    [
+     49,
+     711
+    ],
+    [
+     14,
+     704
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "WATERFALLSI=",
+   "conf": 0.149,
+   "box": [
+    [
+     1123,
+     663
+    ],
+    [
+     1178,
+     614
+    ],
+    [
+     1188,
+     629
+    ],
+    [
+     1132,
+     678
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "'VALLEY FLOC",
+   "conf": 0.368,
+   "box": [
+    [
+     1146,
+     692
+    ],
+    [
+     1207,
+     662
+    ],
+    [
+     1214,
+     680
+    ],
+    [
+     1153,
+     709
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.24,
+   "box": [
+    [
+     976,
+     687
+    ],
+    [
+     991,
+     694
+    ],
+    [
+     976,
+     726
+    ],
+    [
+     960,
+     719
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "-ALTA",
+   "conf": 0.39,
+   "box": [
+    [
+     1253,
+     331
+    ],
+    [
+     1281,
+     315
+    ],
+    [
+     1289,
+     329
+    ],
+    [
+     1261,
+     346
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Lake Alta",
+   "score": 88.9,
+   "removed": true,
+   "via_audit": true
+  }
+ ]
+}

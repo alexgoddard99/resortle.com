@@ -25,17 +25,41 @@ function put(bucketKey, filePath) {
   console.log(`  put ${bucketKey}`);
   const base = ['wrangler', 'r2', 'object', 'put', `resortphotos/${bucketKey}`, '--file', filePath];
   const run = args => execFileSync('npx', args, { cwd: CF_DIR, stdio: ['ignore', 'ignore', 'pipe'] });
-  if (remoteFlagSupported !== false) {
+
+  const attempt = () => {
+    if (remoteFlagSupported !== false) {
+      try {
+        run([...base, '--remote']);
+        remoteFlagSupported = true;
+        return;
+      } catch (e) {
+        const msg = String(e.stderr || '');
+        if (msg.includes('Unknown argument')) {
+          remoteFlagSupported = false; // wrangler v3 — use bare put from now on
+        } else if (remoteFlagSupported === true) {
+          throw e;
+        } else {
+          remoteFlagSupported = false;
+        }
+      }
+    }
+    run(base);
+  };
+
+  for (let tries = 1; ; tries++) {
     try {
-      run([...base, '--remote']);
-      remoteFlagSupported = true;
+      attempt();
       return;
     } catch (e) {
-      if (remoteFlagSupported === true || !String(e.stderr).includes('Unknown argument')) throw e;
-      remoteFlagSupported = false;
+      const msg = String(e.stderr || e.message || '');
+      if (tries >= 3) {
+        console.error(`FAILED ${bucketKey} after ${tries} attempts:\n${msg.slice(-600)}`);
+        throw new Error(`upload failed for ${bucketKey}`);
+      }
+      console.warn(`  retry ${tries} for ${bucketKey}`);
+      execFileSync('sleep', [String(2 * tries)]);
     }
   }
-  run(base);
 }
 
 export async function uploadResort(code) {

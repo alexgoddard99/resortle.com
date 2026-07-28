@@ -1,0 +1,3682 @@
+{
+ "code": "1139",
+ "resort": "Sun Valley",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:38:52.334421+00:00",
+ "terms": [
+  "Bald Mountain",
+  "Dollar Mountain",
+  "Ketchum",
+  "Sun Valley",
+  "Warm Springs"
+ ],
+ "detections": [
+  {
+   "text": "Gomdola",
+   "conf": 0.328,
+   "box": [
+    [
+     1871,
+     31
+    ],
+    [
+     1919,
+     31
+    ],
+    [
+     1919,
+     45
+    ],
+    [
+     1871,
+     45
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Mouwiaim Pairol",
+   "conf": 0.4,
+   "box": [
+    [
+     2059,
+     31
+    ],
+    [
+     2147,
+     31
+    ],
+    [
+     2147,
+     45
+    ],
+    [
+     2059,
+     45
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "BALD MOUNTAIN HIKING & BIKING TRAILS",
+   "conf": 0.849,
+   "box": [
+    [
+     44,
+     30
+    ],
+    [
+     756,
+     30
+    ],
+    [
+     756,
+     62
+    ],
+    [
+     44,
+     62
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bald Mountain",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "LOOKout LODGE CLOSURE",
+   "conf": 0.513,
+   "box": [
+    [
+     1098,
+     33
+    ],
+    [
+     1351,
+     33
+    ],
+    [
+     1351,
+     58
+    ],
+    [
+     1098,
+     58
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "LIFt (noi oruating_",
+   "conf": 0.034,
+   "box": [
+    [
+     1871,
+     49
+    ],
+    [
+     1949,
+     49
+    ],
+    [
+     1949,
+     65
+    ],
+    [
+     1871,
+     65
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 52.2,
+   "removed": false
+  },
+  {
+   "text": "Suuviri",
+   "conf": 0.076,
+   "box": [
+    [
+     1957,
+     51
+    ],
+    [
+     1993,
+     51
+    ],
+    [
+     1993,
+     63
+    ],
+    [
+     1957,
+     63
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "708 612 6762",
+   "conf": 0.127,
+   "box": [
+    [
+     2059,
+     45
+    ],
+    [
+     2115,
+     45
+    ],
+    [
+     2115,
+     57
+    ],
+    [
+     2059,
+     57
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 14.3,
+   "removed": false
+  },
+  {
+   "text": "BALD MOUNTAIN",
+   "conf": 0.96,
+   "box": [
+    [
+     788,
+     68
+    ],
+    [
+     928,
+     68
+    ],
+    [
+     928,
+     92
+    ],
+    [
+     788,
+     92
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bald Mountain",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Lookout Lodge will be closed this summer due to Lookout and Christmas Lift Construction",
+   "conf": 0.779,
+   "box": [
+    [
+     1099,
+     64
+    ],
+    [
+     1664,
+     64
+    ],
+    [
+     1664,
+     90
+    ],
+    [
+     1099,
+     90
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.7,
+   "removed": false
+  },
+  {
+   "text": "MuLTI-USE TRAIL",
+   "conf": 0.291,
+   "box": [
+    [
+     1871,
+     73
+    ],
+    [
+     1949,
+     73
+    ],
+    [
+     1949,
+     87
+    ],
+    [
+     1871,
+     87
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "EMERGEMCY Phome",
+   "conf": 0.247,
+   "box": [
+    [
+     2059,
+     65
+    ],
+    [
+     2149,
+     65
+    ],
+    [
+     2149,
+     81
+    ],
+    [
+     2059,
+     81
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "9150\"",
+   "conf": 0.189,
+   "box": [
+    [
+     791,
+     93
+    ],
+    [
+     817,
+     93
+    ],
+    [
+     817,
+     105
+    ],
+    [
+     791,
+     105
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Projects There will be NO RESTROOMS or POTABLE WATER inside the Lodge but there",
+   "conf": 0.644,
+   "box": [
+    [
+     1101,
+     87
+    ],
+    [
+     1653,
+     87
+    ],
+    [
+     1653,
+     107
+    ],
+    [
+     1101,
+     107
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 58.3,
+   "removed": false
+  },
+  {
+   "text": "Mult USE uphill biking ONLY",
+   "conf": 0.359,
+   "box": [
+    [
+     1871,
+     89
+    ],
+    [
+     2013,
+     89
+    ],
+    [
+     2013,
+     105
+    ],
+    [
+     1871,
+     105
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "COURIESY PhOni",
+   "conf": 0.144,
+   "box": [
+    [
+     2059,
+     87
+    ],
+    [
+     2141,
+     87
+    ],
+    [
+     2141,
+     101
+    ],
+    [
+     2059,
+     101
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "OlondaiWc",
+   "conf": 0.054,
+   "box": [
+    [
+     647,
+     113
+    ],
+    [
+     723,
+     113
+    ],
+    [
+     723,
+     129
+    ],
+    [
+     647,
+     129
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "be portable restroom focilities avalable Full facillties will be avallable at Roundhouse",
+   "conf": 0.73,
+   "box": [
+    [
+     1123,
+     108
+    ],
+    [
+     1657,
+     108
+    ],
+    [
+     1657,
+     127
+    ],
+    [
+     1123,
+     127
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 70.0,
+   "removed": false
+  },
+  {
+   "text": "downhill OnlI TRAIL",
+   "conf": 0.149,
+   "box": [
+    [
+     1871,
+     109
+    ],
+    [
+     1975,
+     109
+    ],
+    [
+     1975,
+     123
+    ],
+    [
+     1871,
+     123
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 58.8,
+   "removed": false
+  },
+  {
+   "text": "TCKETS",
+   "conf": 0.795,
+   "box": [
+    [
+     2059,
+     107
+    ],
+    [
+     2097,
+     107
+    ],
+    [
+     2097,
+     121
+    ],
+    [
+     2059,
+     121
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "SEMUWoc d4 odGE",
+   "conf": 0.026,
+   "box": [
+    [
+     304,
+     128
+    ],
+    [
+     400,
+     128
+    ],
+    [
+     400,
+     136
+    ],
+    [
+     304,
+     136
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "WLShIgSIVIIO",
+   "conf": 0.046,
+   "box": [
+    [
+     453,
+     129
+    ],
+    [
+     547,
+     129
+    ],
+    [
+     547,
+     145
+    ],
+    [
+     453,
+     145
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 52.6,
+   "removed": false
+  },
+  {
+   "text": "hikIMG OMLY",
+   "conf": 0.147,
+   "box": [
+    [
+     1871,
+     125
+    ],
+    [
+     1933,
+     125
+    ],
+    [
+     1933,
+     141
+    ],
+    [
+     1871,
+     141
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "BIKE REMTAL",
+   "conf": 0.416,
+   "box": [
+    [
+     2059,
+     127
+    ],
+    [
+     2117,
+     127
+    ],
+    [
+     2117,
+     141
+    ],
+    [
+     2059,
+     141
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 45.5,
+   "removed": false
+  },
+  {
+   "text": "I[LO) esut",
+   "conf": 0.012,
+   "box": [
+    [
+     334,
+     138
+    ],
+    [
+     382,
+     138
+    ],
+    [
+     382,
+     146
+    ],
+    [
+     334,
+     146
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "IRAIL SEctIOMS IHAT Rum",
+   "conf": 0.105,
+   "box": [
+    [
+     1871,
+     143
+    ],
+    [
+     1989,
+     143
+    ],
+    [
+     1989,
+     159
+    ],
+    [
+     1871,
+     159
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "GEAR",
+   "conf": 0.659,
+   "box": [
+    [
+     2059,
+     147
+    ],
+    [
+     2087,
+     147
+    ],
+    [
+     2087,
+     161
+    ],
+    [
+     2059,
+     161
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "APPArEL Shop",
+   "conf": 0.118,
+   "box": [
+    [
+     2095,
+     147
+    ],
+    [
+     2163,
+     147
+    ],
+    [
+     2163,
+     161
+    ],
+    [
+     2095,
+     161
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 52.6,
+   "removed": false
+  },
+  {
+   "text": "Loo4out Dav Wodgi",
+   "conf": 0.053,
+   "box": [
+    [
+     921,
+     153
+    ],
+    [
+     1003,
+     153
+    ],
+    [
+     1003,
+     165
+    ],
+    [
+     921,
+     165
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 43.8,
+   "removed": false
+  },
+  {
+   "text": "BEHIMD VISIBLE TERRAIM",
+   "conf": 0.527,
+   "box": [
+    [
+     1871,
+     155
+    ],
+    [
+     1981,
+     155
+    ],
+    [
+     1981,
+     169
+    ],
+    [
+     1871,
+     169
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Wu",
+   "conf": 0.067,
+   "box": [
+    [
+     977,
+     165
+    ],
+    [
+     1001,
+     165
+    ],
+    [
+     1001,
+     177
+    ],
+    [
+     977,
+     177
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "REsiROOM",
+   "conf": 0.411,
+   "box": [
+    [
+     2059,
+     167
+    ],
+    [
+     2113,
+     167
+    ],
+    [
+     2113,
+     181
+    ],
+    [
+     2059,
+     181
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "NO BIKES",
+   "conf": 0.481,
+   "box": [
+    [
+     1871,
+     173
+    ],
+    [
+     1917,
+     173
+    ],
+    [
+     1917,
+     187
+    ],
+    [
+     1871,
+     187
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "FOOD",
+   "conf": 0.903,
+   "box": [
+    [
+     2059,
+     187
+    ],
+    [
+     2087,
+     187
+    ],
+    [
+     2087,
+     201
+    ],
+    [
+     2059,
+     201
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 21.1,
+   "removed": false
+  },
+  {
+   "text": "BEvERAGE",
+   "conf": 0.348,
+   "box": [
+    [
+     2097,
+     187
+    ],
+    [
+     2145,
+     187
+    ],
+    [
+     2145,
+     201
+    ],
+    [
+     2097,
+     201
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "TraILS cROSS",
+   "conf": 0.109,
+   "box": [
+    [
+     1871,
+     193
+    ],
+    [
+     1935,
+     193
+    ],
+    [
+     1935,
+     207
+    ],
+    [
+     1871,
+     207
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.1,
+   "removed": false
+  },
+  {
+   "text": "INTERSECT",
+   "conf": 0.898,
+   "box": [
+    [
+     1945,
+     193
+    ],
+    [
+     1993,
+     193
+    ],
+    [
+     1993,
+     207
+    ],
+    [
+     1945,
+     207
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "Hydratiom Siatiow",
+   "conf": 0.158,
+   "box": [
+    [
+     2059,
+     207
+    ],
+    [
+     2153,
+     207
+    ],
+    [
+     2153,
+     221
+    ],
+    [
+     2059,
+     221
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 41.7,
+   "removed": false
+  },
+  {
+   "text": "EASIER",
+   "conf": 0.135,
+   "box": [
+    [
+     1871,
+     215
+    ],
+    [
+     1905,
+     215
+    ],
+    [
+     1905,
+     229
+    ],
+    [
+     1871,
+     229
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "IMTERMEDIATE",
+   "conf": 0.325,
+   "box": [
+    [
+     1871,
+     233
+    ],
+    [
+     1937,
+     233
+    ],
+    [
+     1937,
+     247
+    ],
+    [
+     1871,
+     247
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 30.8,
+   "removed": false
+  },
+  {
+   "text": "Picnic TablE",
+   "conf": 0.18,
+   "box": [
+    [
+     2059,
+     227
+    ],
+    [
+     2121,
+     227
+    ],
+    [
+     2121,
+     243
+    ],
+    [
+     2059,
+     243
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 52.6,
+   "removed": false
+  },
+  {
+   "text": "CLOSEd AREA",
+   "conf": 0.243,
+   "box": [
+    [
+     741,
+     251
+    ],
+    [
+     829,
+     251
+    ],
+    [
+     829,
+     265
+    ],
+    [
+     741,
+     265
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "uivsttng m4t",
+   "conf": 0.004,
+   "box": [
+    [
+     1647,
+     247
+    ],
+    [
+     1723,
+     247
+    ],
+    [
+     1723,
+     259
+    ],
+    [
+     1647,
+     259
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "difacuLT",
+   "conf": 0.126,
+   "box": [
+    [
+     1871,
+     251
+    ],
+    [
+     1917,
+     251
+    ],
+    [
+     1917,
+     265
+    ],
+    [
+     1871,
+     265
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "Scenic Overiook",
+   "conf": 0.222,
+   "box": [
+    [
+     2059,
+     247
+    ],
+    [
+     2145,
+     247
+    ],
+    [
+     2145,
+     261
+    ],
+    [
+     2059,
+     261
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "MinslgtMoaah iN",
+   "conf": 0.0,
+   "box": [
+    [
+     1649,
+     257
+    ],
+    [
+     1761,
+     257
+    ],
+    [
+     1761,
+     271
+    ],
+    [
+     1649,
+     271
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 52.2,
+   "removed": false
+  },
+  {
+   "text": "FrEeride",
+   "conf": 0.322,
+   "box": [
+    [
+     1871,
+     271
+    ],
+    [
+     1915,
+     271
+    ],
+    [
+     1915,
+     283
+    ],
+    [
+     1871,
+     283
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "BEMCH",
+   "conf": 0.734,
+   "box": [
+    [
+     2059,
+     267
+    ],
+    [
+     2093,
+     267
+    ],
+    [
+     2093,
+     281
+    ],
+    [
+     2059,
+     281
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "cloSED FoR comsiruciiom",
+   "conf": 0.116,
+   "box": [
+    [
+     1871,
+     289
+    ],
+    [
+     1997,
+     289
+    ],
+    [
+     1997,
+     303
+    ],
+    [
+     1871,
+     303
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.7,
+   "removed": false
+  },
+  {
+   "text": "parking",
+   "conf": 0.531,
+   "box": [
+    [
+     2059,
+     287
+    ],
+    [
+     2103,
+     287
+    ],
+    [
+     2103,
+     301
+    ],
+    [
+     2059,
+     301
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 76.9,
+   "removed": false
+  },
+  {
+   "text": "ALL TRAILs ARE SUEJECT I0 TemPoRARY CLosuReS.",
+   "conf": 0.032,
+   "box": [
+    [
+     1863,
+     323
+    ],
+    [
+     2113,
+     323
+    ],
+    [
+     2113,
+     337
+    ],
+    [
+     1863,
+     337
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "CHECK TRAIL STATUS FoR MorE imFORMATiOH",
+   "conf": 0.07,
+   "box": [
+    [
+     1875,
+     333
+    ],
+    [
+     2103,
+     333
+    ],
+    [
+     2103,
+     349
+    ],
+    [
+     1875,
+     349
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.7,
+   "removed": false
+  },
+  {
+   "text": "AMD OBEY ALL Sighs Amd CLosurES .",
+   "conf": 0.077,
+   "box": [
+    [
+     1897,
+     347
+    ],
+    [
+     2077,
+     347
+    ],
+    [
+     2077,
+     361
+    ],
+    [
+     1897,
+     361
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "WARM SPRINGS ",
+   "conf": 0.617,
+   "box": [
+    [
+     1843,
+     621
+    ],
+    [
+     1927,
+     621
+    ],
+    [
+     1927,
+     635
+    ],
+    [
+     1843,
+     635
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Warm Springs",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "MlM",
+   "conf": 0.011,
+   "box": [
+    [
+     1846,
+     638
+    ],
+    [
+     1870,
+     638
+    ],
+    [
+     1870,
+     646
+    ],
+    [
+     1846,
+     646
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "cind? 04T LopGI",
+   "conf": 0.021,
+   "box": [
+    [
+     1879,
+     637
+    ],
+    [
+     1947,
+     637
+    ],
+    [
+     1947,
+     649
+    ],
+    [
+     1879,
+     649
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Koonnm",
+   "conf": 0.011,
+   "box": [
+    [
+     1846,
+     648
+    ],
+    [
+     1880,
+     648
+    ],
+    [
+     1880,
+     656
+    ],
+    [
+     1846,
+     656
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 38.1,
+   "removed": false
+  },
+  {
+   "text": "|",
+   "conf": 0.08,
+   "box": [
+    [
+     895,
+     684
+    ],
+    [
+     914,
+     684
+    ],
+    [
+     914,
+     793
+    ],
+    [
+     895,
+     793
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "BALD MOUNTAIN TRAIL IMPACTS",
+   "conf": 0.879,
+   "box": [
+    [
+     1891,
+     763
+    ],
+    [
+     2125,
+     763
+    ],
+    [
+     2125,
+     781
+    ],
+    [
+     1891,
+     781
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bald Mountain",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "The City of Ketchum",
+   "conf": 0.612,
+   "box": [
+    [
+     1891,
+     787
+    ],
+    [
+     2005,
+     787
+    ],
+    [
+     2005,
+     803
+    ],
+    [
+     1891,
+     803
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Ketchum",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "nev connector",
+   "conf": 0.686,
+   "box": [
+    [
+     2069,
+     789
+    ],
+    [
+     2157,
+     789
+    ],
+    [
+     2157,
+     803
+    ],
+    [
+     2069,
+     803
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 38.1,
+   "removed": false
+  },
+  {
+   "text": "Wadvsoings (owniciotC",
+   "conf": 0.004,
+   "box": [
+    [
+     1559,
+     799
+    ],
+    [
+     1675,
+     799
+    ],
+    [
+     1675,
+     819
+    ],
+    [
+     1559,
+     819
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 63.6,
+   "removed": false
+  },
+  {
+   "text": "trall fram Bald Mountain Tra l to Warm Spnngs",
+   "conf": 0.203,
+   "box": [
+    [
+     1891,
+     802
+    ],
+    [
+     2151,
+     802
+    ],
+    [
+     2151,
+     819
+    ],
+    [
+     1891,
+     819
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bald Mountain",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "SundM WnlO",
+   "conf": 0.033,
+   "box": [
+    [
+     1119,
+     817
+    ],
+    [
+     1197,
+     817
+    ],
+    [
+     1197,
+     835
+    ],
+    [
+     1119,
+     835
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 58.8,
+   "removed": false
+  },
+  {
+   "text": "that will not be occossibleuntl the tro",
+   "conf": 0.204,
+   "box": [
+    [
+     1891,
+     817
+    ],
+    [
+     2099,
+     817
+    ],
+    [
+     2099,
+     831
+    ],
+    [
+     1891,
+     831
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Flnthed",
+   "conf": 0.283,
+   "box": [
+    [
+     2115,
+     817
+    ],
+    [
+     2163,
+     817
+    ],
+    [
+     2163,
+     831
+    ],
+    [
+     2115,
+     831
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Thero will bo Intermlttent impacts t0 tho first",
+   "conf": 0.318,
+   "box": [
+    [
+     1893,
+     831
+    ],
+    [
+     2139,
+     831
+    ],
+    [
+     2139,
+     847
+    ],
+    [
+     1893,
+     847
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.7,
+   "removed": false
+  },
+  {
+   "text": "QL",
+   "conf": 0.019,
+   "box": [
+    [
+     1783,
+     839
+    ],
+    [
+     1807,
+     839
+    ],
+    [
+     1807,
+     855
+    ],
+    [
+     1783,
+     855
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "sectlon of Bald Mountain Trall thls summer Please",
+   "conf": 0.415,
+   "box": [
+    [
+     1891,
+     845
+    ],
+    [
+     2169,
+     845
+    ],
+    [
+     2169,
+     861
+    ],
+    [
+     1891,
+     861
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bald Mountain",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "cneci tnp mountoin mport for updalos",
+   "conf": 0.188,
+   "box": [
+    [
+     1891,
+     861
+    ],
+    [
+     2107,
+     861
+    ],
+    [
+     2107,
+     875
+    ],
+    [
+     1891,
+     875
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 61.5,
+   "removed": false
+  },
+  {
+   "text": "wwwsunvalley commountoin-upaates",
+   "conf": 0.766,
+   "box": [
+    [
+     1891,
+     875
+    ],
+    [
+     2109,
+     875
+    ],
+    [
+     2109,
+     891
+    ],
+    [
+     1891,
+     891
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Sun Valley",
+   "score": 90.0,
+   "removed": true
+  },
+  {
+   "text": "SRRISECTSS =",
+   "conf": 0.216,
+   "box": [
+    [
+     148,
+     892
+    ],
+    [
+     236,
+     892
+    ],
+    [
+     236,
+     924
+    ],
+    [
+     148,
+     924
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "6 Lookout LifT ENHANCEMENT",
+   "conf": 0.652,
+   "box": [
+    [
+     233,
+     893
+    ],
+    [
+     453,
+     893
+    ],
+    [
+     453,
+     909
+    ],
+    [
+     233,
+     909
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "OcG?i",
+   "conf": 0.042,
+   "box": [
+    [
+     801,
+     893
+    ],
+    [
+     859,
+     893
+    ],
+    [
+     859,
+     911
+    ],
+    [
+     801,
+     911
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "pinuocuY tu",
+   "conf": 0.021,
+   "box": [
+    [
+     791,
+     913
+    ],
+    [
+     859,
+     913
+    ],
+    [
+     859,
+     927
+    ],
+    [
+     791,
+     927
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Sun Valley Resort ranked #I for Iifts In North America",
+   "conf": 0.446,
+   "box": [
+    [
+     151,
+     926
+    ],
+    [
+     447,
+     926
+    ],
+    [
+     447,
+     944
+    ],
+    [
+     151,
+     944
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Sun Valley",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "58039'",
+   "conf": 0.114,
+   "box": [
+    [
+     831,
+     925
+    ],
+    [
+     859,
+     925
+    ],
+    [
+     859,
+     939
+    ],
+    [
+     831,
+     939
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "owdod LKD IM",
+   "conf": 0.026,
+   "box": [
+    [
+     987,
+     929
+    ],
+    [
+     1067,
+     929
+    ],
+    [
+     1067,
+     947
+    ],
+    [
+     987,
+     947
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "by Skl Magazing;",
+   "conf": 0.307,
+   "box": [
+    [
+     151,
+     939
+    ],
+    [
+     243,
+     939
+    ],
+    [
+     243,
+     958
+    ],
+    [
+     151,
+     958
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "doubling down on that reputalian fof",
+   "conf": 0.344,
+   "box": [
+    [
+     253,
+     940
+    ],
+    [
+     461,
+     940
+    ],
+    [
+     461,
+     958
+    ],
+    [
+     253,
+     958
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.8,
+   "removed": false
+  },
+  {
+   "text": "the 2026-27 season with two mojor upgrades on Bald",
+   "conf": 0.612,
+   "box": [
+    [
+     151,
+     955
+    ],
+    [
+     455,
+     955
+    ],
+    [
+     455,
+     973
+    ],
+    [
+     151,
+     973
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 52.6,
+   "removed": false
+  },
+  {
+   "text": "Mountaln Loakout Exptess steps Up fram 0 quad",
+   "conf": 0.298,
+   "box": [
+    [
+     151,
+     968
+    ],
+    [
+     423,
+     968
+    ],
+    [
+     423,
+     986
+    ],
+    [
+     151,
+     986
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "nex",
+   "conf": 0.371,
+   "box": [
+    [
+     443,
+     969
+    ],
+    [
+     473,
+     969
+    ],
+    [
+     473,
+     983
+    ],
+    [
+     443,
+     983
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "roRESSLrq",
+   "conf": 0.003,
+   "box": [
+    [
+     2092,
+     965
+    ],
+    [
+     2155,
+     965
+    ],
+    [
+     2155,
+     985
+    ],
+    [
+     2092,
+     985
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "~person",
+   "conf": 0.452,
+   "box": [
+    [
+     165,
+     985
+    ],
+    [
+     211,
+     985
+    ],
+    [
+     211,
+     997
+    ],
+    [
+     165,
+     997
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "spanning 2,673 vertlcal fect (-8.5 mln rdo)",
+   "conf": 0.234,
+   "box": [
+    [
+     227,
+     983
+    ],
+    [
+     467,
+     983
+    ],
+    [
+     467,
+     999
+    ],
+    [
+     227,
+     999
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "KETCHUM",
+   "conf": 0.999,
+   "box": [
+    [
+     1122,
+     982
+    ],
+    [
+     1210,
+     982
+    ],
+    [
+     1210,
+     1006
+    ],
+    [
+     1122,
+     1006
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Ketchum",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "whilc Lhe Chrisunas Lil",
+   "conf": 0.187,
+   "box": [
+    [
+     151,
+     997
+    ],
+    [
+     283,
+     997
+    ],
+    [
+     283,
+     1011
+    ],
+    [
+     151,
+     1011
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 63.2,
+   "removed": false
+  },
+  {
+   "text": "vergcai =",
+   "conf": 0.198,
+   "box": [
+    [
+     264,
+     996
+    ],
+    [
+     312,
+     996
+    ],
+    [
+     312,
+     1024
+    ],
+    [
+     264,
+     1024
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "prand-now thigh-spcod",
+   "conf": 0.235,
+   "box": [
+    [
+     319,
+     997
+    ],
+    [
+     451,
+     997
+    ],
+    [
+     451,
+     1013
+    ],
+    [
+     319,
+     1013
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 41.7,
+   "removed": false
+  },
+  {
+   "text": "(enelalattelt",
+   "conf": 0.007,
+   "box": [
+    [
+     686,
+     998
+    ],
+    [
+     753,
+     998
+    ],
+    [
+     753,
+     1013
+    ],
+    [
+     686,
+     1013
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "U",
+   "conf": 0.925,
+   "box": [
+    [
+     2095,
+     987
+    ],
+    [
+     2115,
+     987
+    ],
+    [
+     2115,
+     1019
+    ],
+    [
+     2095,
+     1019
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "qudd",
+   "conf": 0.462,
+   "box": [
+    [
+     151,
+     1011
+    ],
+    [
+     183,
+     1011
+    ],
+    [
+     183,
+     1025
+    ],
+    [
+     151,
+     1025
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "954",
+   "conf": 0.568,
+   "box": [
+    [
+     239,
+     1011
+    ],
+    [
+     265,
+     1011
+    ],
+    [
+     265,
+     1025
+    ],
+    [
+     239,
+     1025
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "feet(-",
+   "conf": 0.611,
+   "box": [
+    [
+     307,
+     1011
+    ],
+    [
+     343,
+     1011
+    ],
+    [
+     343,
+     1025
+    ],
+    [
+     307,
+     1025
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Smln ride) Boih Ilfts",
+   "conf": 0.346,
+   "box": [
+    [
+     351,
+     1007
+    ],
+    [
+     467,
+     1007
+    ],
+    [
+     467,
+     1025
+    ],
+    [
+     351,
+     1025
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.1,
+   "removed": false
+  },
+  {
+   "text": "aperote at spceds UP to 1 000 fcet pcr minute doliverng",
+   "conf": 0.133,
+   "box": [
+    [
+     151,
+     1023
+    ],
+    [
+     467,
+     1023
+    ],
+    [
+     467,
+     1041
+    ],
+    [
+     151,
+     1041
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Improved capacity reliabillly and the kInd of scumlass",
+   "conf": 0.487,
+   "box": [
+    [
+     151,
+     1037
+    ],
+    [
+     449,
+     1037
+    ],
+    [
+     449,
+     1053
+    ],
+    [
+     151,
+     1053
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.7,
+   "removed": false
+  },
+  {
+   "text": "uphll experience tnat put Sun Valley OT the top ofthe Ilst",
+   "conf": 0.179,
+   "box": [
+    [
+     151,
+     1051
+    ],
+    [
+     463,
+     1051
+    ],
+    [
+     463,
+     1065
+    ],
+    [
+     151,
+     1065
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Sun Valley",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Whitebark Pine",
+   "conf": 0.959,
+   "box": [
+    [
+     1976,
+     1070
+    ],
+    [
+     2168,
+     1070
+    ],
+    [
+     2168,
+     1100
+    ],
+    [
+     1976,
+     1100
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "The",
+   "conf": 1.0,
+   "box": [
+    [
+     61,
+     1099
+    ],
+    [
+     89,
+     1099
+    ],
+    [
+     89,
+     1115
+    ],
+    [
+     61,
+     1115
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "ditticulty ratings assigned t0 trails at Sun Valley are based",
+   "conf": 0.655,
+   "box": [
+    [
+     85,
+     1092
+    ],
+    [
+     458,
+     1092
+    ],
+    [
+     458,
+     1118
+    ],
+    [
+     85,
+     1118
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Sun Valley",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Ecosystem Foundation",
+   "conf": 0.823,
+   "box": [
+    [
+     1970,
+     1094
+    ],
+    [
+     2168,
+     1094
+    ],
+    [
+     2168,
+     1120
+    ],
+    [
+     1970,
+     1120
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 58.3,
+   "removed": false
+  },
+  {
+   "text": "on diliicully relative (0 Olher trails on Ihe same mountain: Users 0f",
+   "conf": 0.258,
+   "box": [
+    [
+     61,
+     1115
+    ],
+    [
+     479,
+     1115
+    ],
+    [
+     479,
+     1133
+    ],
+    [
+     61,
+     1133
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 76.9,
+   "removed": false
+  },
+  {
+   "text": "DOLLAR MOUNTAIN",
+   "conf": 0.904,
+   "box": [
+    [
+     736,
+     1118
+    ],
+    [
+     898,
+     1118
+    ],
+    [
+     898,
+     1142
+    ],
+    [
+     736,
+     1142
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Dollar Mountain",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "all ability levels should begin with easier trails before advancing",
+   "conf": 0.687,
+   "box": [
+    [
+     58,
+     1130
+    ],
+    [
+     466,
+     1130
+    ],
+    [
+     466,
+     1154
+    ],
+    [
+     58,
+     1154
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Bald Mountaln Is located In the Sawioothe",
+   "conf": 0.144,
+   "box": [
+    [
+     1903,
+     1133
+    ],
+    [
+     2167,
+     1133
+    ],
+    [
+     2167,
+     1151
+    ],
+    [
+     1903,
+     1151
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Bald Mountain",
+   "score": 92.3,
+   "removed": true
+  },
+  {
+   "text": "Nationol Forest on public lands managed",
+   "conf": 0.497,
+   "box": [
+    [
+     1905,
+     1150
+    ],
+    [
+     2169,
+     1150
+    ],
+    [
+     2169,
+     1168
+    ],
+    [
+     1905,
+     1168
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 48.0,
+   "removed": false
+  },
+  {
+   "text": "by Twln Falls Dlstrict_BLMASun Valloy ",
+   "conf": 0.35,
+   "box": [
+    [
+     1923,
+     1164
+    ],
+    [
+     2169,
+     1164
+    ],
+    [
+     2169,
+     1183
+    ],
+    [
+     1923,
+     1183
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Sun Valley",
+   "score": 90.0,
+   "removed": true
+  },
+  {
+   "text": "This map Is an artistic representation and may not",
+   "conf": 0.605,
+   "box": [
+    [
+     45,
+     1173
+    ],
+    [
+     371,
+     1173
+    ],
+    [
+     371,
+     1191
+    ],
+    [
+     45,
+     1191
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Cccungtals rerlect",
+   "conf": 0.041,
+   "box": [
+    [
+     368,
+     1168
+    ],
+    [
+     491,
+     1168
+    ],
+    [
+     491,
+     1207
+    ],
+    [
+     368,
+     1207
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "operatos under",
+   "conf": 0.576,
+   "box": [
+    [
+     1889,
+     1181
+    ],
+    [
+     1991,
+     1181
+    ],
+    [
+     1991,
+     1197
+    ],
+    [
+     1889,
+     1197
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "Speclaluge Pernimt from",
+   "conf": 0.371,
+   "box": [
+    [
+     2001,
+     1180
+    ],
+    [
+     2169,
+     1180
+    ],
+    [
+     2169,
+     1198
+    ],
+    [
+     2001,
+     1198
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "the contours or dlmensions ofthe resortor Its specif",
+   "conf": 0.294,
+   "box": [
+    [
+     45,
+     1191
+    ],
+    [
+     383,
+     1191
+    ],
+    [
+     383,
+     1205
+    ],
+    [
+     45,
+     1205
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "the US Forest Service.",
+   "conf": 0.647,
+   "box": [
+    [
+     2017,
+     1195
+    ],
+    [
+     2165,
+     1195
+    ],
+    [
+     2165,
+     1211
+    ],
+    [
+     2017,
+     1211
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "WM",
+   "conf": 0.123,
+   "box": [
+    [
+     1099,
+     111
+    ],
+    [
+     1125,
+     108
+    ],
+    [
+     1127,
+     121
+    ],
+    [
+     1101,
+     124
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "[OQKDUI",
+   "conf": 0.16,
+   "box": [
+    [
+     905,
+     133
+    ],
+    [
+     947,
+     138
+    ],
+    [
+     945,
+     152
+    ],
+    [
+     903,
+     147
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "CcoDSudo",
+   "conf": 0.022,
+   "box": [
+    [
+     63,
+     275
+    ],
+    [
+     159,
+     246
+    ],
+    [
+     164,
+     263
+    ],
+    [
+     67,
+     292
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.159,
+   "box": [
+    [
+     494,
+     306
+    ],
+    [
+     504,
+     297
+    ],
+    [
+     525,
+     319
+    ],
+    [
+     515,
+     328
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Zomo",
+   "conf": 0.115,
+   "box": [
+    [
+     1692,
+     419
+    ],
+    [
+     1751,
+     399
+    ],
+    [
+     1756,
+     415
+    ],
+    [
+     1697,
+     435
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "CHALLENGER _",
+   "conf": 0.23,
+   "box": [
+    [
+     1678,
+     531
+    ],
+    [
+     1736,
+     573
+    ],
+    [
+     1726,
+     587
+    ],
+    [
+     1668,
+     545
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "FLYING =",
+   "conf": 0.31,
+   "box": [
+    [
+     1630,
+     546
+    ],
+    [
+     1668,
+     565
+    ],
+    [
+     1661,
+     580
+    ],
+    [
+     1623,
+     561
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "squirael",
+   "conf": 0.444,
+   "box": [
+    [
+     1663,
+     563
+    ],
+    [
+     1711,
+     590
+    ],
+    [
+     1703,
+     605
+    ],
+    [
+     1655,
+     577
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "MDdD",
+   "conf": 0.161,
+   "box": [
+    [
+     975,
+     623
+    ],
+    [
+     1015,
+     607
+    ],
+    [
+     1020,
+     621
+    ],
+    [
+     980,
+     636
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Baoadi",
+   "conf": 0.249,
+   "box": [
+    [
+     440,
+     649
+    ],
+    [
+     470,
+     633
+    ],
+    [
+     476,
+     645
+    ],
+    [
+     447,
+     661
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "builaing",
+   "conf": 0.504,
+   "box": [
+    [
+     2015,
+     783
+    ],
+    [
+     2062,
+     789
+    ],
+    [
+     2059,
+     805
+    ],
+    [
+     2012,
+     799
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "L",
+   "conf": 0.134,
+   "box": [
+    [
+     1758,
+     851
+    ],
+    [
+     1786,
+     842
+    ],
+    [
+     1790,
+     855
+    ],
+    [
+     1762,
+     864
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Coo ",
+   "conf": 0.092,
+   "box": [
+    [
+     1733,
+     860
+    ],
+    [
+     1762,
+     850
+    ],
+    [
+     1766,
+     865
+    ],
+    [
+     1737,
+     874
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "KW",
+   "conf": 0.133,
+   "box": [
+    [
+     70,
+     868
+    ],
+    [
+     110,
+     856
+    ],
+    [
+     119,
+     886
+    ],
+    [
+     78,
+     898
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "MuDD",
+   "conf": 0.026,
+   "box": [
+    [
+     33,
+     890
+    ],
+    [
+     58,
+     880
+    ],
+    [
+     63,
+     893
+    ],
+    [
+     38,
+     903
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Load",
+   "conf": 0.155,
+   "box": [
+    [
+     1638,
+     894
+    ],
+    [
+     1671,
+     883
+    ],
+    [
+     1675,
+     897
+    ],
+    [
+     1642,
+     908
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 35.3,
+   "removed": false
+  },
+  {
+   "text": "Gu",
+   "conf": 0.067,
+   "box": [
+    [
+     41,
+     896
+    ],
+    [
+     67,
+     888
+    ],
+    [
+     70,
+     901
+    ],
+    [
+     44,
+     908
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "PRINOSE",
+   "conf": 0.253,
+   "box": [
+    [
+     1595,
+     911
+    ],
+    [
+     1642,
+     892
+    ],
+    [
+     1647,
+     905
+    ],
+    [
+     1600,
+     924
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 76.9,
+   "removed": false
+  },
+  {
+   "text": "Strtn",
+   "conf": 0.114,
+   "box": [
+    [
+     1300,
+     1010
+    ],
+    [
+     1335,
+     1001
+    ],
+    [
+     1338,
+     1014
+    ],
+    [
+     1303,
+     1023
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "covenng",
+   "conf": 0.55,
+   "box": [
+    [
+     183,
+     1007
+    ],
+    [
+     232,
+     1012
+    ],
+    [
+     231,
+     1026
+    ],
+    [
+     182,
+     1021
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "HAIN",
+   "conf": 0.141,
+   "box": [
+    [
+     1271,
+     1017
+    ],
+    [
+     1301,
+     1010
+    ],
+    [
+     1303,
+     1020
+    ],
+    [
+     1273,
+     1027
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "Mailnt",
+   "conf": 0.066,
+   "box": [
+    [
+     777,
+     1018
+    ],
+    [
+     815,
+     1013
+    ],
+    [
+     817,
+     1025
+    ],
+    [
+     779,
+     1031
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "SAll",
+   "conf": 0.14,
+   "box": [
+    [
+     837,
+     1013
+    ],
+    [
+     868,
+     1016
+    ],
+    [
+     867,
+     1028
+    ],
+    [
+     836,
+     1025
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Hichwal 75",
+   "conf": 0.11,
+   "box": [
+    [
+     865,
+     1015
+    ],
+    [
+     933,
+     1026
+    ],
+    [
+     931,
+     1040
+    ],
+    [
+     863,
+     1029
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Hich",
+   "conf": 0.106,
+   "box": [
+    [
+     1813,
+     1074
+    ],
+    [
+     1845,
+     1078
+    ],
+    [
+     1843,
+     1088
+    ],
+    [
+     1812,
+     1084
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Valut =",
+   "conf": 0.112,
+   "box": [
+    [
+     1499,
+     1198
+    ],
+    [
+     1539,
+     1212
+    ],
+    [
+     1535,
+     1224
+    ],
+    [
+     1495,
+     1210
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Road",
+   "conf": 0.357,
+   "box": [
+    [
+     1535,
+     1212
+    ],
+    [
+     1569,
+     1221
+    ],
+    [
+     1565,
+     1236
+    ],
+    [
+     1531,
+     1226
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 31.6,
+   "removed": false
+  }
+ ]
+}

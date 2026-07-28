@@ -1,0 +1,639 @@
+{
+ "code": "1141",
+ "resort": "Powder Mountain",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:39:34.623060+00:00",
+ "terms": [
+  "Eden",
+  "Lightning Ridge",
+  "Powder",
+  "Powder Mountain"
+ ],
+ "detections": [
+  {
+   "text": "Powder Mountain proposed lifts",
+   "conf": 0.831,
+   "box": [
+    [
+     5,
+     6
+    ],
+    [
+     221,
+     6
+    ],
+    [
+     221,
+     24
+    ],
+    [
+     5,
+     24
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Powder",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Powaler Mountain has plans",
+   "conf": 0.331,
+   "box": [
+    [
+     5,
+     27
+    ],
+    [
+     147,
+     27
+    ],
+    [
+     147,
+     41
+    ],
+    [
+     5,
+     41
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Powder Mountain",
+   "score": 86.7,
+   "removed": true
+  },
+  {
+   "text": "add tWO newv lifts by the 2026-27 season Both of thern; Primetirne and Half Pint, will be private and accessible",
+   "conf": 0.347,
+   "box": [
+    [
+     157,
+     25
+    ],
+    [
+     697,
+     25
+    ],
+    [
+     697,
+     41
+    ],
+    [
+     157,
+     41
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "ony by the resort '$ homeowvners-",
+   "conf": 0.265,
+   "box": [
+    [
+     5,
+     41
+    ],
+    [
+     171,
+     41
+    ],
+    [
+     171,
+     53
+    ],
+    [
+     5,
+     53
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "public | ft thal accesses the area krowvn as DMlhas also been targeted Dy the resort, but no completion",
+   "conf": 0.228,
+   "box": [
+    [
+     183,
+     39
+    ],
+    [
+     691,
+     39
+    ],
+    [
+     691,
+     55
+    ],
+    [
+     183,
+     55
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 75.0,
+   "removed": false
+  },
+  {
+   "text": "Cene",
+   "conf": 0.011,
+   "box": [
+    [
+     6,
+     56
+    ],
+    [
+     28,
+     56
+    ],
+    [
+     28,
+     62
+    ],
+    [
+     6,
+     62
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "has Deen set",
+   "conf": 0.982,
+   "box": [
+    [
+     29,
+     53
+    ],
+    [
+     95,
+     53
+    ],
+    [
+     95,
+     67
+    ],
+    [
+     29,
+     67
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 75.0,
+   "removed": false
+  },
+  {
+   "text": "Half Pint (private)",
+   "conf": 0.981,
+   "box": [
+    [
+     37,
+     85
+    ],
+    [
+     151,
+     85
+    ],
+    [
+     151,
+     101
+    ],
+    [
+     37,
+     101
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Lift",
+   "conf": 0.417,
+   "box": [
+    [
+     291,
+     103
+    ],
+    [
+     313,
+     103
+    ],
+    [
+     313,
+     117
+    ],
+    [
+     291,
+     117
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 31.6,
+   "removed": false
+  },
+  {
+   "text": "DMI (public)",
+   "conf": 0.761,
+   "box": [
+    [
+     575,
+     105
+    ],
+    [
+     657,
+     105
+    ],
+    [
+     657,
+     123
+    ],
+    [
+     575,
+     123
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Ui",
+   "conf": 0.207,
+   "box": [
+    [
+     179,
+     113
+    ],
+    [
+     203,
+     113
+    ],
+    [
+     203,
+     129
+    ],
+    [
+     179,
+     129
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "ddleHom",
+   "conf": 0.959,
+   "box": [
+    [
+     385,
+     131
+    ],
+    [
+     439,
+     131
+    ],
+    [
+     439,
+     151
+    ],
+    [
+     385,
+     151
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Sunrise",
+   "conf": 0.858,
+   "box": [
+    [
+     278,
+     146
+    ],
+    [
+     317,
+     146
+    ],
+    [
+     317,
+     161
+    ],
+    [
+     278,
+     161
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Primetime (private)",
+   "conf": 0.934,
+   "box": [
+    [
+     217,
+     339
+    ],
+    [
+     345,
+     339
+    ],
+    [
+     345,
+     357
+    ],
+    [
+     217,
+     357
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Detall ",
+   "conf": 0.673,
+   "box": [
+    [
+     667,
+     377
+    ],
+    [
+     705,
+     377
+    ],
+    [
+     705,
+     391
+    ],
+    [
+     667,
+     391
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Current Iifts",
+   "conf": 0.514,
+   "box": [
+    [
+     591,
+     427
+    ],
+    [
+     651,
+     427
+    ],
+    [
+     651,
+     439
+    ],
+    [
+     591,
+     439
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Newr lifts",
+   "conf": 0.225,
+   "box": [
+    [
+     589,
+     447
+    ],
+    [
+     637,
+     447
+    ],
+    [
+     637,
+     459
+    ],
+    [
+     589,
+     459
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "GrAPhIC by chmistorhen CHERaINGTON",
+   "conf": 0.072,
+   "box": [
+    [
+     470,
+     480
+    ],
+    [
+     635,
+     480
+    ],
+    [
+     635,
+     493
+    ],
+    [
+     470,
+     493
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Millane_",
+   "conf": 0.075,
+   "box": [
+    [
+     254,
+     92
+    ],
+    [
+     294,
+     103
+    ],
+    [
+     290,
+     117
+    ],
+    [
+     250,
+     106
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Mary!",
+   "conf": 0.165,
+   "box": [
+    [
+     142,
+     133
+    ],
+    [
+     182,
+     118
+    ],
+    [
+     187,
+     133
+    ],
+    [
+     146,
+     146
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Indown",
+   "conf": 0.449,
+   "box": [
+    [
+     493,
+     144
+    ],
+    [
+     522,
+     116
+    ],
+    [
+     532,
+     129
+    ],
+    [
+     503,
+     157
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "] Ridge",
+   "conf": 0.334,
+   "box": [
+    [
+     513,
+     186
+    ],
+    [
+     552,
+     179
+    ],
+    [
+     555,
+     195
+    ],
+    [
+     516,
+     203
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Lightning Ridge",
+   "score": 92.3,
+   "removed": true
+  },
+  {
+   "text": "gttnina",
+   "conf": 0.095,
+   "box": [
+    [
+     468,
+     205
+    ],
+    [
+     519,
+     188
+    ],
+    [
+     523,
+     202
+    ],
+    [
+     472,
+     219
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 71.4,
+   "removed": false
+  },
+  {
+   "text": "Ralntree",
+   "conf": 0.891,
+   "box": [
+    [
+     201,
+     231
+    ],
+    [
+     248,
+     240
+    ],
+    [
+     245,
+     255
+    ],
+    [
+     198,
+     245
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  }
+ ]
+}

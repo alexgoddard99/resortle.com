@@ -1,0 +1,4384 @@
+{
+ "code": "1165",
+ "resort": "Saalbach",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:42:56.021541+00:00",
+ "terms": [
+  "Fieberbrunn",
+  "Hinterglemm",
+  "Leogang",
+  "Saalbach",
+  "Skicircus"
+ ],
+ "detections": [
+  {
+   "text": "saalbach |",
+   "conf": 0.804,
+   "box": [
+    [
+     1941,
+     67
+    ],
+    [
+     2129,
+     67
+    ],
+    [
+     2129,
+     127
+    ],
+    [
+     1941,
+     127
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Saalbach",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "HINTERGLEMM",
+   "conf": 0.999,
+   "box": [
+    [
+     1869,
+     131
+    ],
+    [
+     1963,
+     131
+    ],
+    [
+     1963,
+     147
+    ],
+    [
+     1869,
+     147
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Hinterglemm",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "LEOGANG - FIEBERBRUNN",
+   "conf": 0.976,
+   "box": [
+    [
+     1969,
+     129
+    ],
+    [
+     2131,
+     129
+    ],
+    [
+     2131,
+     149
+    ],
+    [
+     1969,
+     149
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Fieberbrunn",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Wildseeloder",
+   "conf": 0.627,
+   "box": [
+    [
+     1887,
+     233
+    ],
+    [
+     1973,
+     233
+    ],
+    [
+     1973,
+     249
+    ],
+    [
+     1887,
+     249
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "GroBvenediger",
+   "conf": 1.0,
+   "box": [
+    [
+     134,
+     243
+    ],
+    [
+     233,
+     243
+    ],
+    [
+     233,
+     263
+    ],
+    [
+     134,
+     263
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Hoher Mahdstein",
+   "conf": 0.813,
+   "box": [
+    [
+     1255,
+     247
+    ],
+    [
+     1367,
+     247
+    ],
+    [
+     1367,
+     263
+    ],
+    [
+     1255,
+     263
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Jin",
+   "conf": 0.104,
+   "box": [
+    [
+     1916,
+     246
+    ],
+    [
+     1940,
+     246
+    ],
+    [
+     1940,
+     254
+    ],
+    [
+     1916,
+     254
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "46624",
+   "conf": 0.225,
+   "box": [
+    [
+     172,
+     260
+    ],
+    [
+     200,
+     260
+    ],
+    [
+     200,
+     268
+    ],
+    [
+     172,
+     268
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "GeiBstein",
+   "conf": 0.996,
+   "box": [
+    [
+     451,
+     263
+    ],
+    [
+     515,
+     263
+    ],
+    [
+     515,
+     277
+    ],
+    [
+     451,
+     277
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Sonnspitze",
+   "conf": 1.0,
+   "box": [
+    [
+     1170,
+     260
+    ],
+    [
+     1243,
+     260
+    ],
+    [
+     1243,
+     278
+    ],
+    [
+     1170,
+     278
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "70ub0",
+   "conf": 0.047,
+   "box": [
+    [
+     1296,
+     262
+    ],
+    [
+     1324,
+     262
+    ],
+    [
+     1324,
+     270
+    ],
+    [
+     1296,
+     270
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "Hochhorndlerspitze",
+   "conf": 0.985,
+   "box": [
+    [
+     1448,
+     256
+    ],
+    [
+     1576,
+     256
+    ],
+    [
+     1576,
+     272
+    ],
+    [
+     1448,
+     272
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Henne",
+   "conf": 1.0,
+   "box": [
+    [
+     1748,
+     262
+    ],
+    [
+     1793,
+     262
+    ],
+    [
+     1793,
+     279
+    ],
+    [
+     1748,
+     279
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "Tristkogel",
+   "conf": 1.0,
+   "box": [
+    [
+     827,
+     267
+    ],
+    [
+     891,
+     267
+    ],
+    [
+     891,
+     285
+    ],
+    [
+     827,
+     285
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Staffkogel",
+   "conf": 0.805,
+   "box": [
+    [
+     1007,
+     267
+    ],
+    [
+     1077,
+     267
+    ],
+    [
+     1077,
+     285
+    ],
+    [
+     1007,
+     285
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "19514",
+   "conf": 0.238,
+   "box": [
+    [
+     1502,
+     270
+    ],
+    [
+     1528,
+     270
+    ],
+    [
+     1528,
+     278
+    ],
+    [
+     1502,
+     278
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "7005n",
+   "conf": 0.214,
+   "box": [
+    [
+     844,
+     280
+    ],
+    [
+     874,
+     280
+    ],
+    [
+     874,
+     288
+    ],
+    [
+     844,
+     288
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "2lSm",
+   "conf": 0.141,
+   "box": [
+    [
+     1026,
+     280
+    ],
+    [
+     1052,
+     280
+    ],
+    [
+     1052,
+     288
+    ],
+    [
+     1026,
+     288
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "z0z0m",
+   "conf": 0.247,
+   "box": [
+    [
+     1702,
+     298
+    ],
+    [
+     1726,
+     298
+    ],
+    [
+     1726,
+     306
+    ],
+    [
+     1702,
+     306
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Platte",
+   "conf": 1.0,
+   "box": [
+    [
+     2071,
+     299
+    ],
+    [
+     2113,
+     299
+    ],
+    [
+     2113,
+     315
+    ],
+    [
+     2071,
+     315
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Febit",
+   "conf": 0.002,
+   "box": [
+    [
+     2078,
+     316
+    ],
+    [
+     2106,
+     316
+    ],
+    [
+     2106,
+     322
+    ],
+    [
+     2078,
+     322
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Hohe Penhab",
+   "conf": 0.997,
+   "box": [
+    [
+     493,
+     317
+    ],
+    [
+     567,
+     317
+    ],
+    [
+     567,
+     329
+    ],
+    [
+     493,
+     329
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Zwolferkogel",
+   "conf": 0.937,
+   "box": [
+    [
+     565,
+     339
+    ],
+    [
+     639,
+     339
+    ],
+    [
+     639,
+     353
+    ],
+    [
+     565,
+     353
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Spieleckkogel",
+   "conf": 0.973,
+   "box": [
+    [
+     1007,
+     347
+    ],
+    [
+     1085,
+     347
+    ],
+    [
+     1085,
+     361
+    ],
+    [
+     1007,
+     361
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "{ex",
+   "conf": 0.394,
+   "box": [
+    [
+     1071,
+     371
+    ],
+    [
+     1097,
+     371
+    ],
+    [
+     1097,
+     385
+    ],
+    [
+     1071,
+     385
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "nkalnt",
+   "conf": 0.245,
+   "box": [
+    [
+     1936,
+     412
+    ],
+    [
+     1964,
+     412
+    ],
+    [
+     1964,
+     420
+    ],
+    [
+     1936,
+     420
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Perdcich",
+   "conf": 0.169,
+   "box": [
+    [
+     804,
+     436
+    ],
+    [
+     836,
+     436
+    ],
+    [
+     836,
+     444
+    ],
+    [
+     804,
+     444
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Lengau",
+   "conf": 1.0,
+   "box": [
+    [
+     825,
+     453
+    ],
+    [
+     873,
+     453
+    ],
+    [
+     873,
+     469
+    ],
+    [
+     825,
+     469
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 72.7,
+   "removed": false
+  },
+  {
+   "text": "Larchfllzkogel",
+   "conf": 0.958,
+   "box": [
+    [
+     1903,
+     449
+    ],
+    [
+     1981,
+     449
+    ],
+    [
+     1981,
+     465
+    ],
+    [
+     1903,
+     465
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 61.5,
+   "removed": false
+  },
+  {
+   "text": "Reichkendlkopf",
+   "conf": 0.996,
+   "box": [
+    [
+     1168,
+     461
+    ],
+    [
+     1254,
+     461
+    ],
+    [
+     1254,
+     477
+    ],
+    [
+     1168,
+     477
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Surhdul",
+   "conf": 0.155,
+   "box": [
+    [
+     1280,
+     494
+    ],
+    [
+     1318,
+     494
+    ],
+    [
+     1318,
+     502
+    ],
+    [
+     1280,
+     502
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "Hochalmspitze",
+   "conf": 0.863,
+   "box": [
+    [
+     1197,
+     531
+    ],
+    [
+     1279,
+     531
+    ],
+    [
+     1279,
+     545
+    ],
+    [
+     1197,
+     545
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Stemmerkogel",
+   "conf": 0.998,
+   "box": [
+    [
+     199,
+     539
+    ],
+    [
+     281,
+     539
+    ],
+    [
+     281,
+     555
+    ],
+    [
+     199,
+     555
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Schattberg West",
+   "conf": 0.998,
+   "box": [
+    [
+     372,
+     541
+    ],
+    [
+     465,
+     541
+    ],
+    [
+     465,
+     559
+    ],
+    [
+     372,
+     559
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "estqiplelhuele",
+   "conf": 0.193,
+   "box": [
+    [
+     364,
+     570
+    ],
+    [
+     408,
+     570
+    ],
+    [
+     408,
+     578
+    ],
+    [
+     364,
+     578
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "1o}",
+   "conf": 0.155,
+   "box": [
+    [
+     229,
+     599
+    ],
+    [
+     255,
+     599
+    ],
+    [
+     255,
+     613
+    ],
+    [
+     229,
+     613
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Hasenauer",
+   "conf": 0.999,
+   "box": [
+    [
+     1149,
+     595
+    ],
+    [
+     1209,
+     595
+    ],
+    [
+     1209,
+     609
+    ],
+    [
+     1149,
+     609
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "Kopfl",
+   "conf": 0.989,
+   "box": [
+    [
+     1165,
+     607
+    ],
+    [
+     1197,
+     607
+    ],
+    [
+     1197,
+     621
+    ],
+    [
+     1165,
+     621
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Mum",
+   "conf": 0.067,
+   "box": [
+    [
+     1170,
+     620
+    ],
+    [
+     1192,
+     620
+    ],
+    [
+     1192,
+     626
+    ],
+    [
+     1170,
+     626
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "unnoy",
+   "conf": 0.01,
+   "box": [
+    [
+     1366,
+     624
+    ],
+    [
+     1390,
+     624
+    ],
+    [
+     1390,
+     630
+    ],
+    [
+     1366,
+     630
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 75.0,
+   "removed": false
+  },
+  {
+   "text": "mg",
+   "conf": 0.204,
+   "box": [
+    [
+     1787,
+     617
+    ],
+    [
+     1819,
+     617
+    ],
+    [
+     1819,
+     635
+    ],
+    [
+     1787,
+     635
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Schattberg Ost",
+   "conf": 0.985,
+   "box": [
+    [
+     276,
+     631
+    ],
+    [
+     361,
+     631
+    ],
+    [
+     361,
+     647
+    ],
+    [
+     276,
+     647
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "{O}",
+   "conf": 0.282,
+   "box": [
+    [
+     1309,
+     645
+    ],
+    [
+     1335,
+     645
+    ],
+    [
+     1335,
+     659
+    ],
+    [
+     1309,
+     659
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "ndl Sadlma",
+   "conf": 0.276,
+   "box": [
+    [
+     778,
+     659
+    ],
+    [
+     819,
+     659
+    ],
+    [
+     819,
+     673
+    ],
+    [
+     778,
+     673
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Reiterkogel",
+   "conf": 0.995,
+   "box": [
+    [
+     1165,
+     655
+    ],
+    [
+     1233,
+     655
+    ],
+    [
+     1233,
+     669
+    ],
+    [
+     1165,
+     669
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 63.2,
+   "removed": false
+  },
+  {
+   "text": "Helmaln",
+   "conf": 0.059,
+   "box": [
+    [
+     1000,
+     686
+    ],
+    [
+     1032,
+     686
+    ],
+    [
+     1032,
+     694
+    ],
+    [
+     1000,
+     694
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.337,
+   "box": [
+    [
+     1494,
+     698
+    ],
+    [
+     1502,
+     698
+    ],
+    [
+     1502,
+     722
+    ],
+    [
+     1494,
+     722
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Maiskopf",
+   "conf": 0.996,
+   "box": [
+    [
+     1798,
+     695
+    ],
+    [
+     1853,
+     695
+    ],
+    [
+     1853,
+     713
+    ],
+    [
+     1798,
+     713
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Gollhalb'",
+   "conf": 0.018,
+   "box": [
+    [
+     929,
+     721
+    ],
+    [
+     971,
+     721
+    ],
+    [
+     971,
+     737
+    ],
+    [
+     929,
+     737
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "{0}",
+   "conf": 0.313,
+   "box": [
+    [
+     1165,
+     719
+    ],
+    [
+     1189,
+     719
+    ],
+    [
+     1189,
+     733
+    ],
+    [
+     1165,
+     733
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Wineaechichs",
+   "conf": 0.034,
+   "box": [
+    [
+     1524,
+     734
+    ],
+    [
+     1604,
+     734
+    ],
+    [
+     1604,
+     742
+    ],
+    [
+     1524,
+     742
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "Dabz",
+   "conf": 0.126,
+   "box": [
+    [
+     775,
+     737
+    ],
+    [
+     845,
+     737
+    ],
+    [
+     845,
+     757
+    ],
+    [
+     775,
+     757
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "u letten Rthtohmtne",
+   "conf": 0.001,
+   "box": [
+    [
+     1523,
+     743
+    ],
+    [
+     1607,
+     743
+    ],
+    [
+     1607,
+     751
+    ],
+    [
+     1523,
+     751
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "EEAEAmns",
+   "conf": 0.002,
+   "box": [
+    [
+     1550,
+     754
+    ],
+    [
+     1600,
+     754
+    ],
+    [
+     1600,
+     760
+    ],
+    [
+     1550,
+     760
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "PLEASeNote",
+   "conf": 0.143,
+   "box": [
+    [
+     1525,
+     761
+    ],
+    [
+     1581,
+     761
+    ],
+    [
+     1581,
+     773
+    ],
+    [
+     1525,
+     773
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Tttnetnenue",
+   "conf": 0.0,
+   "box": [
+    [
+     1540,
+     774
+    ],
+    [
+     1592,
+     774
+    ],
+    [
+     1592,
+     780
+    ],
+    [
+     1540,
+     780
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.1,
+   "removed": false
+  },
+  {
+   "text": "Hinterglemm",
+   "conf": 1.0,
+   "box": [
+    [
+     836,
+     774
+    ],
+    [
+     923,
+     774
+    ],
+    [
+     923,
+     794
+    ],
+    [
+     836,
+     794
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Hinterglemm",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Bernkogel",
+   "conf": 0.631,
+   "box": [
+    [
+     1229,
+     773
+    ],
+    [
+     1289,
+     773
+    ],
+    [
+     1289,
+     789
+    ],
+    [
+     1229,
+     789
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "750r-",
+   "conf": 0.015,
+   "box": [
+    [
+     1526,
+     782
+    ],
+    [
+     1548,
+     782
+    ],
+    [
+     1548,
+     790
+    ],
+    [
+     1526,
+     790
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 22.2,
+   "removed": false
+  },
+  {
+   "text": "sonnalmla",
+   "conf": 0.282,
+   "box": [
+    [
+     984,
+     790
+    ],
+    [
+     1024,
+     790
+    ],
+    [
+     1024,
+     798
+    ],
+    [
+     984,
+     798
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "Spielberghorn",
+   "conf": 0.999,
+   "box": [
+    [
+     1453,
+     851
+    ],
+    [
+     1531,
+     851
+    ],
+    [
+     1531,
+     865
+    ],
+    [
+     1453,
+     865
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 63.6,
+   "removed": false
+  },
+  {
+   "text": "Emlanhutte",
+   "conf": 0.49,
+   "box": [
+    [
+     1932,
+     852
+    ],
+    [
+     1970,
+     852
+    ],
+    [
+     1970,
+     860
+    ],
+    [
+     1932,
+     860
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Fieberbrunni",
+   "conf": 0.261,
+   "box": [
+    [
+     2101,
+     863
+    ],
+    [
+     2181,
+     863
+    ],
+    [
+     2181,
+     877
+    ],
+    [
+     2101,
+     877
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Fieberbrunn",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Eibing",
+   "conf": 1.0,
+   "box": [
+    [
+     758,
+     883
+    ],
+    [
+     799,
+     883
+    ],
+    [
+     799,
+     903
+    ],
+    [
+     758,
+     903
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Kohlmaiskopf",
+   "conf": 1.0,
+   "box": [
+    [
+     1205,
+     917
+    ],
+    [
+     1281,
+     917
+    ],
+    [
+     1281,
+     933
+    ],
+    [
+     1205,
+     933
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "642",
+   "conf": 0.116,
+   "box": [
+    [
+     1061,
+     963
+    ],
+    [
+     1083,
+     963
+    ],
+    [
+     1083,
+     977
+    ],
+    [
+     1061,
+     977
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "PancomaAlm",
+   "conf": 0.178,
+   "box": [
+    [
+     1134,
+     966
+    ],
+    [
+     1182,
+     966
+    ],
+    [
+     1182,
+     974
+    ],
+    [
+     1134,
+     974
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Saalbach",
+   "conf": 0.959,
+   "box": [
+    [
+     653,
+     969
+    ],
+    [
+     713,
+     969
+    ],
+    [
+     713,
+     985
+    ],
+    [
+     653,
+     985
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Saalbach",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Gw}",
+   "conf": 0.033,
+   "box": [
+    [
+     795,
+     989
+    ],
+    [
+     817,
+     989
+    ],
+    [
+     817,
+     1001
+    ],
+    [
+     795,
+     1001
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "paloramni",
+   "conf": 0.181,
+   "box": [
+    [
+     1078,
+     988
+    ],
+    [
+     1116,
+     988
+    ],
+    [
+     1116,
+     996
+    ],
+    [
+     1078,
+     996
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Aiter_tm",
+   "conf": 0.232,
+   "box": [
+    [
+     924,
+     996
+    ],
+    [
+     967,
+     996
+    ],
+    [
+     967,
+     1010
+    ],
+    [
+     924,
+     1010
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Wnaysts SkLalim",
+   "conf": 0.085,
+   "box": [
+    [
+     780,
+     1004
+    ],
+    [
+     839,
+     1004
+    ],
+    [
+     839,
+     1018
+    ],
+    [
+     780,
+     1018
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Kuhlntatt ${ub ",
+   "conf": 0.064,
+   "box": [
+    [
+     776,
+     1032
+    ],
+    [
+     828,
+     1032
+    ],
+    [
+     828,
+     1040
+    ],
+    [
+     776,
+     1040
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "Hochfilzen)",
+   "conf": 0.553,
+   "box": [
+    [
+     1857,
+     1029
+    ],
+    [
+     1923,
+     1029
+    ],
+    [
+     1923,
+     1043
+    ],
+    [
+     1857,
+     1043
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "hurncmim",
+   "conf": 0.326,
+   "box": [
+    [
+     1072,
+     1078
+    ],
+    [
+     1106,
+     1078
+    ],
+    [
+     1106,
+     1084
+    ],
+    [
+     1072,
+     1084
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Prundelkopf",
+   "conf": 0.994,
+   "box": [
+    [
+     1123,
+     1075
+    ],
+    [
+     1191,
+     1075
+    ],
+    [
+     1191,
+     1089
+    ],
+    [
+     1123,
+     1089
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "tonat",
+   "conf": 0.005,
+   "box": [
+    [
+     1550,
+     1136
+    ],
+    [
+     1586,
+     1136
+    ],
+    [
+     1586,
+     1142
+    ],
+    [
+     1550,
+     1142
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Kleiner Asitz",
+   "conf": 1.0,
+   "box": [
+    [
+     1273,
+     1139
+    ],
+    [
+     1343,
+     1139
+    ],
+    [
+     1343,
+     1153
+    ],
+    [
+     1273,
+     1153
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Kniestichkogee",
+   "conf": 0.736,
+   "box": [
+    [
+     1505,
+     1157
+    ],
+    [
+     1583,
+     1157
+    ],
+    [
+     1583,
+     1171
+    ],
+    [
+     1505,
+     1171
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "Wildenkarkogel",
+   "conf": 0.638,
+   "box": [
+    [
+     931,
+     1169
+    ],
+    [
+     1013,
+     1169
+    ],
+    [
+     1013,
+     1183
+    ],
+    [
+     931,
+     1183
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "unm",
+   "conf": 0.52,
+   "box": [
+    [
+     962,
+     1180
+    ],
+    [
+     984,
+     1180
+    ],
+    [
+     984,
+     1186
+    ],
+    [
+     962,
+     1186
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Schmittenhohe",
+   "conf": 0.918,
+   "box": [
+    [
+     45,
+     1193
+    ],
+    [
+     119,
+     1193
+    ],
+    [
+     119,
+     1205
+    ],
+    [
+     45,
+     1205
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "Groller Asitz",
+   "conf": 0.807,
+   "box": [
+    [
+     1093,
+     1199
+    ],
+    [
+     1163,
+     1199
+    ],
+    [
+     1163,
+     1211
+    ],
+    [
+     1093,
+     1211
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "NEU",
+   "conf": 0.999,
+   "box": [
+    [
+     1177,
+     1195
+    ],
+    [
+     1211,
+     1195
+    ],
+    [
+     1211,
+     1209
+    ],
+    [
+     1177,
+     1209
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Zcll am Sce",
+   "conf": 0.766,
+   "box": [
+    [
+     57,
+     1205
+    ],
+    [
+     113,
+     1205
+    ],
+    [
+     113,
+     1217
+    ],
+    [
+     57,
+     1217
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "rarni",
+   "conf": 0.02,
+   "box": [
+    [
+     774,
+     1212
+    ],
+    [
+     806,
+     1212
+    ],
+    [
+     806,
+     1218
+    ],
+    [
+     774,
+     1218
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "Vorderglemm",
+   "conf": 0.998,
+   "box": [
+    [
+     495,
+     1211
+    ],
+    [
+     579,
+     1211
+    ],
+    [
+     579,
+     1229
+    ],
+    [
+     495,
+     1229
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 77.8,
+   "removed": false
+  },
+  {
+   "text": "NEW",
+   "conf": 0.998,
+   "box": [
+    [
+     1175,
+     1211
+    ],
+    [
+     1213,
+     1211
+    ],
+    [
+     1213,
+     1225
+    ],
+    [
+     1175,
+     1225
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Foclwanalm",
+   "conf": 0.116,
+   "box": [
+    [
+     756,
+     1232
+    ],
+    [
+     800,
+     1232
+    ],
+    [
+     800,
+     1238
+    ],
+    [
+     756,
+     1238
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "MitD =",
+   "conf": 0.03,
+   "box": [
+    [
+     1303,
+     1221
+    ],
+    [
+     1329,
+     1221
+    ],
+    [
+     1329,
+     1239
+    ],
+    [
+     1303,
+     1239
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Pareride",
+   "conf": 0.93,
+   "box": [
+    [
+     1251,
+     1249
+    ],
+    [
+     1283,
+     1249
+    ],
+    [
+     1283,
+     1267
+    ],
+    [
+     1251,
+     1267
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Sonnkogel",
+   "conf": 0.999,
+   "box": [
+    [
+     1069,
+     1359
+    ],
+    [
+     1129,
+     1359
+    ],
+    [
+     1129,
+     1373
+    ],
+    [
+     1069,
+     1373
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Hhathe",
+   "conf": 0.075,
+   "box": [
+    [
+     740,
+     1404
+    ],
+    [
+     780,
+     1404
+    ],
+    [
+     780,
+     1410
+    ],
+    [
+     740,
+     1410
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "Maisholen",
+   "conf": 0.797,
+   "box": [
+    [
+     399,
+     1457
+    ],
+    [
+     453,
+     1457
+    ],
+    [
+     453,
+     1471
+    ],
+    [
+     399,
+     1471
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "Viehhofen",
+   "conf": 0.999,
+   "box": [
+    [
+     509,
+     1455
+    ],
+    [
+     573,
+     1455
+    ],
+    [
+     573,
+     1471
+    ],
+    [
+     509,
+     1471
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Leogang",
+   "conf": 1.0,
+   "box": [
+    [
+     1973,
+     1461
+    ],
+    [
+     2029,
+     1461
+    ],
+    [
+     2029,
+     1477
+    ],
+    [
+     1973,
+     1477
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Leogang",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Zellam See",
+   "conf": 0.989,
+   "box": [
+    [
+     399,
+     1471
+    ],
+    [
+     455,
+     1471
+    ],
+    [
+     455,
+     1483
+    ],
+    [
+     399,
+     1483
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 35.3,
+   "removed": false
+  },
+  {
+   "text": "Seilbahn und Lift",
+   "conf": 0.896,
+   "box": [
+    [
+     69,
+     1495
+    ],
+    [
+     165,
+     1495
+    ],
+    [
+     165,
+     1511
+    ],
+    [
+     69,
+     1511
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Rodelbahn",
+   "conf": 0.886,
+   "box": [
+    [
+     241,
+     1495
+    ],
+    [
+     303,
+     1495
+    ],
+    [
+     303,
+     1511
+    ],
+    [
+     241,
+     1511
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 61.5,
+   "removed": false
+  },
+  {
+   "text": "Snowpark",
+   "conf": 0.998,
+   "box": [
+    [
+     397,
+     1495
+    ],
+    [
+     457,
+     1495
+    ],
+    [
+     457,
+     1511
+    ],
+    [
+     397,
+     1511
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Restaurant",
+   "conf": 1.0,
+   "box": [
+    [
+     535,
+     1495
+    ],
+    [
+     599,
+     1495
+    ],
+    [
+     599,
+     1511
+    ],
+    [
+     535,
+     1511
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Skicircus Zone",
+   "conf": 0.976,
+   "box": [
+    [
+     707,
+     1495
+    ],
+    [
+     787,
+     1495
+    ],
+    [
+     787,
+     1511
+    ],
+    [
+     707,
+     1511
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Skicircus",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "slod Mun",
+   "conf": 0.255,
+   "box": [
+    [
+     240,
+     1510
+    ],
+    [
+     276,
+     1510
+    ],
+    [
+     276,
+     1518
+    ],
+    [
+     240,
+     1518
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "SlowodC",
+   "conf": 0.021,
+   "box": [
+    [
+     398,
+     1510
+    ],
+    [
+     442,
+     1510
+    ],
+    [
+     442,
+     1518
+    ],
+    [
+     398,
+     1518
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Holtourmtut",
+   "conf": 0.107,
+   "box": [
+    [
+     534,
+     1510
+    ],
+    [
+     582,
+     1510
+    ],
+    [
+     582,
+     1518
+    ],
+    [
+     534,
+     1518
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.1,
+   "removed": false
+  },
+  {
+   "text": "Skiccus Zolld",
+   "conf": 0.357,
+   "box": [
+    [
+     708,
+     1510
+    ],
+    [
+     770,
+     1510
+    ],
+    [
+     770,
+     1518
+    ],
+    [
+     708,
+     1518
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Skicircus",
+   "score": 87.5,
+   "removed": true
+  },
+  {
+   "text": "Pisteleicht",
+   "conf": 1.0,
+   "box": [
+    [
+     69,
+     1521
+    ],
+    [
+     135,
+     1521
+    ],
+    [
+     135,
+     1537
+    ],
+    [
+     69,
+     1537
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 55.6,
+   "removed": false
+  },
+  {
+   "text": "Loipe",
+   "conf": 0.718,
+   "box": [
+    [
+     239,
+     1521
+    ],
+    [
+     273,
+     1521
+    ],
+    [
+     273,
+     1537
+    ],
+    [
+     239,
+     1537
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Rennstrecke",
+   "conf": 0.789,
+   "box": [
+    [
+     397,
+     1521
+    ],
+    [
+     471,
+     1521
+    ],
+    [
+     471,
+     1537
+    ],
+    [
+     397,
+     1537
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.1,
+   "removed": false
+  },
+  {
+   "text": "Skidepot",
+   "conf": 0.998,
+   "box": [
+    [
+     533,
+     1521
+    ],
+    [
+     589,
+     1521
+    ],
+    [
+     589,
+     1537
+    ],
+    [
+     533,
+     1537
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "Parkplatz",
+   "conf": 1.0,
+   "box": [
+    [
+     709,
+     1521
+    ],
+    [
+     765,
+     1521
+    ],
+    [
+     765,
+     1537
+    ],
+    [
+     709,
+     1537
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Saalfelden",
+   "conf": 0.855,
+   "box": [
+    [
+     2029,
+     1527
+    ],
+    [
+     2081,
+     1527
+    ],
+    [
+     2081,
+     1539
+    ],
+    [
+     2029,
+     1539
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "coutyturun",
+   "conf": 0.047,
+   "box": [
+    [
+     270,
+     1536
+    ],
+    [
+     332,
+     1536
+    ],
+    [
+     332,
+     1544
+    ],
+    [
+     270,
+     1544
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Ancocounl",
+   "conf": 0.206,
+   "box": [
+    [
+     398,
+     1536
+    ],
+    [
+     450,
+     1536
+    ],
+    [
+     450,
+     1544
+    ],
+    [
+     398,
+     1544
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Suetonsc",
+   "conf": 0.152,
+   "box": [
+    [
+     534,
+     1536
+    ],
+    [
+     582,
+     1536
+    ],
+    [
+     582,
+     1544
+    ],
+    [
+     534,
+     1544
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "mittel",
+   "conf": 1.0,
+   "box": [
+    [
+     97,
+     1547
+    ],
+    [
+     137,
+     1547
+    ],
+    [
+     137,
+     1561
+    ],
+    [
+     97,
+     1561
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "Wintenwanderweg",
+   "conf": 0.65,
+   "box": [
+    [
+     238,
+     1546
+    ],
+    [
+     345,
+     1546
+    ],
+    [
+     345,
+     1565
+    ],
+    [
+     238,
+     1565
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Speedstrecke",
+   "conf": 0.98,
+   "box": [
+    [
+     397,
+     1547
+    ],
+    [
+     477,
+     1547
+    ],
+    [
+     477,
+     1563
+    ],
+    [
+     397,
+     1563
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "Photopoint",
+   "conf": 0.992,
+   "box": [
+    [
+     534,
+     1546
+    ],
+    [
+     599,
+     1546
+    ],
+    [
+     599,
+     1564
+    ],
+    [
+     534,
+     1564
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Parkhaus",
+   "conf": 1.0,
+   "box": [
+    [
+     708,
+     1546
+    ],
+    [
+     763,
+     1546
+    ],
+    [
+     763,
+     1563
+    ],
+    [
+     708,
+     1563
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "glovo",
+   "conf": 0.139,
+   "box": [
+    [
+     126,
+     1562
+    ],
+    [
+     150,
+     1562
+    ],
+    [
+     150,
+     1570
+    ],
+    [
+     126,
+     1570
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Sujcd counso",
+   "conf": 0.088,
+   "box": [
+    [
+     398,
+     1562
+    ],
+    [
+     456,
+     1562
+    ],
+    [
+     456,
+     1570
+    ],
+    [
+     398,
+     1570
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "pitotopomt",
+   "conf": 0.103,
+   "box": [
+    [
+     534,
+     1562
+    ],
+    [
+     582,
+     1562
+    ],
+    [
+     582,
+     1570
+    ],
+    [
+     534,
+     1570
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 30.0,
+   "removed": false
+  },
+  {
+   "text": "Parkin garant",
+   "conf": 0.304,
+   "box": [
+    [
+     707,
+     1561
+    ],
+    [
+     772,
+     1561
+    ],
+    [
+     772,
+     1570
+    ],
+    [
+     707,
+     1570
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "xhantaihutio",
+   "conf": 0.012,
+   "box": [
+    [
+     1954,
+     1568
+    ],
+    [
+     1998,
+     1568
+    ],
+    [
+     1998,
+     1576
+    ],
+    [
+     1954,
+     1576
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "Piste schwer",
+   "conf": 0.996,
+   "box": [
+    [
+     69,
+     1573
+    ],
+    [
+     141,
+     1573
+    ],
+    [
+     141,
+     1587
+    ],
+    [
+     69,
+     1587
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Flutlicht",
+   "conf": 1.0,
+   "box": [
+    [
+     241,
+     1573
+    ],
+    [
+     289,
+     1573
+    ],
+    [
+     289,
+     1589
+    ],
+    [
+     241,
+     1589
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "Snow Trail",
+   "conf": 0.834,
+   "box": [
+    [
+     396,
+     1572
+    ],
+    [
+     457,
+     1572
+    ],
+    [
+     457,
+     1590
+    ],
+    [
+     396,
+     1590
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "LVS Checkpoint",
+   "conf": 0.929,
+   "box": [
+    [
+     533,
+     1573
+    ],
+    [
+     625,
+     1573
+    ],
+    [
+     625,
+     1589
+    ],
+    [
+     533,
+     1589
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Information",
+   "conf": 0.998,
+   "box": [
+    [
+     709,
+     1573
+    ],
+    [
+     775,
+     1573
+    ],
+    [
+     775,
+     1589
+    ],
+    [
+     709,
+     1589
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.1,
+   "removed": false
+  },
+  {
+   "text": "DunculteoL 0",
+   "conf": 0.171,
+   "box": [
+    [
+     70,
+     1588
+    ],
+    [
+     132,
+     1588
+    ],
+    [
+     132,
+     1596
+    ],
+    [
+     70,
+     1596
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Flooduants",
+   "conf": 0.228,
+   "box": [
+    [
+     240,
+     1588
+    ],
+    [
+     290,
+     1588
+    ],
+    [
+     290,
+     1596
+    ],
+    [
+     240,
+     1596
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Slownd",
+   "conf": 0.259,
+   "box": [
+    [
+     398,
+     1588
+    ],
+    [
+     436,
+     1588
+    ],
+    [
+     436,
+     1596
+    ],
+    [
+     398,
+     1596
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Avllancho bo.c0",
+   "conf": 0.235,
+   "box": [
+    [
+     536,
+     1588
+    ],
+    [
+     608,
+     1588
+    ],
+    [
+     608,
+     1596
+    ],
+    [
+     536,
+     1596
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 62.5,
+   "removed": false
+  },
+  {
+   "text": "chock-polnt",
+   "conf": 0.732,
+   "box": [
+    [
+     613,
+     1587
+    ],
+    [
+     669,
+     1587
+    ],
+    [
+     669,
+     1599
+    ],
+    [
+     613,
+     1599
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Mto UoMm",
+   "conf": 0.108,
+   "box": [
+    [
+     708,
+     1588
+    ],
+    [
+     750,
+     1588
+    ],
+    [
+     750,
+     1596
+    ],
+    [
+     708,
+     1596
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Skiroute",
+   "conf": 0.998,
+   "box": [
+    [
+     69,
+     1599
+    ],
+    [
+     119,
+     1599
+    ],
+    [
+     119,
+     1613
+    ],
+    [
+     69,
+     1613
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 62.5,
+   "removed": false
+  },
+  {
+   "text": "Skibus",
+   "conf": 0.998,
+   "box": [
+    [
+     239,
+     1599
+    ],
+    [
+     279,
+     1599
+    ],
+    [
+     279,
+     1613
+    ],
+    [
+     239,
+     1613
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Funslope",
+   "conf": 1.0,
+   "box": [
+    [
+     398,
+     1598
+    ],
+    [
+     451,
+     1598
+    ],
+    [
+     451,
+     1616
+    ],
+    [
+     398,
+     1616
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "LVS Suchfeld",
+   "conf": 0.83,
+   "box": [
+    [
+     533,
+     1599
+    ],
+    [
+     609,
+     1599
+    ],
+    [
+     609,
+     1615
+    ],
+    [
+     533,
+     1615
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "Sperrgebiet",
+   "conf": 0.999,
+   "box": [
+    [
+     707,
+     1599
+    ],
+    [
+     777,
+     1599
+    ],
+    [
+     777,
+     1617
+    ],
+    [
+     707,
+     1617
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "ckirouto",
+   "conf": 0.11,
+   "box": [
+    [
+     70,
+     1614
+    ],
+    [
+     108,
+     1614
+    ],
+    [
+     108,
+     1622
+    ],
+    [
+     70,
+     1622
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Skibue",
+   "conf": 0.634,
+   "box": [
+    [
+     240,
+     1614
+    ],
+    [
+     270,
+     1614
+    ],
+    [
+     270,
+     1622
+    ],
+    [
+     240,
+     1622
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Fungloun",
+   "conf": 0.128,
+   "box": [
+    [
+     398,
+     1614
+    ],
+    [
+     438,
+     1614
+    ],
+    [
+     438,
+     1622
+    ],
+    [
+     398,
+     1622
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "Avalancale bojcen goarch fiold",
+   "conf": 0.108,
+   "box": [
+    [
+     533,
+     1611
+    ],
+    [
+     663,
+     1611
+    ],
+    [
+     663,
+     1623
+    ],
+    [
+     533,
+     1623
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Cloroduroa",
+   "conf": 0.122,
+   "box": [
+    [
+     707,
+     1611
+    ],
+    [
+     761,
+     1611
+    ],
+    [
+     761,
+     1623
+    ],
+    [
+     707,
+     1623
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Mochalm",
+   "conf": 0.06,
+   "box": [
+    [
+     1115,
+     504
+    ],
+    [
+     1149,
+     497
+    ],
+    [
+     1151,
+     508
+    ],
+    [
+     1117,
+     515
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Te O1 46n1130",
+   "conf": 0.013,
+   "box": [
+    [
+     1058,
+     503
+    ],
+    [
+     1107,
+     499
+    ],
+    [
+     1108,
+     509
+    ],
+    [
+     1059,
+     514
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "Huthalrtahn",
+   "conf": 0.098,
+   "box": [
+    [
+     969,
+     539
+    ],
+    [
+     1018,
+     523
+    ],
+    [
+     1021,
+     533
+    ],
+    [
+     972,
+     549
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "Wionmi",
+   "conf": 0.1,
+   "box": [
+    [
+     976,
+     606
+    ],
+    [
+     1036,
+     591
+    ],
+    [
+     1040,
+     606
+    ],
+    [
+     979,
+     619
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.164,
+   "box": [
+    [
+     1814,
+     632
+    ],
+    [
+     1826,
+     640
+    ],
+    [
+     1801,
+     678
+    ],
+    [
+     1788,
+     671
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Reltettogtbahte",
+   "conf": 0.039,
+   "box": [
+    [
+     968,
+     722
+    ],
+    [
+     1024,
+     695
+    ],
+    [
+     1028,
+     705
+    ],
+    [
+     972,
+     731
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Umterg =",
+   "conf": 0.217,
+   "box": [
+    [
+     232,
+     734
+    ],
+    [
+     262,
+     712
+    ],
+    [
+     270,
+     723
+    ],
+    [
+     240,
+     746
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "ots",
+   "conf": 0.272,
+   "box": [
+    [
+     1339,
+     730
+    ],
+    [
+     1362,
+     738
+    ],
+    [
+     1359,
+     745
+    ],
+    [
+     1337,
+     738
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Fale",
+   "conf": 0.026,
+   "box": [
+    [
+     1524,
+     754
+    ],
+    [
+     1549,
+     751
+    ],
+    [
+     1550,
+     759
+    ],
+    [
+     1525,
+     762
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Bergtieohft =",
+   "conf": 0.08,
+   "box": [
+    [
+     798,
+     776
+    ],
+    [
+     844,
+     798
+    ],
+    [
+     837,
+     812
+    ],
+    [
+     791,
+     791
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Hm5i",
+   "conf": 0.003,
+   "box": [
+    [
+     1548,
+     783
+    ],
+    [
+     1577,
+     780
+    ],
+    [
+     1578,
+     789
+    ],
+    [
+     1549,
+     791
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Kohi Ibahnth",
+   "conf": 0.039,
+   "box": [
+    [
+     1083,
+     960
+    ],
+    [
+     1145,
+     952
+    ],
+    [
+     1146,
+     962
+    ],
+    [
+     1085,
+     970
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Konimn Alaho |",
+   "conf": 0.123,
+   "box": [
+    [
+     882,
+     988
+    ],
+    [
+     941,
+     981
+    ],
+    [
+     942,
+     992
+    ],
+    [
+     883,
+     998
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "Stho nla Ieneuan [",
+   "conf": 0.102,
+   "box": [
+    [
+     613,
+     1200
+    ],
+    [
+     679,
+     1214
+    ],
+    [
+     677,
+     1224
+    ],
+    [
+     611,
+     1210
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "aatonlatrrujar II",
+   "conf": 0.006,
+   "box": [
+    [
+     834,
+     1215
+    ],
+    [
+     903,
+     1203
+    ],
+    [
+     905,
+     1213
+    ],
+    [
+     835,
+     1224
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 53.3,
+   "removed": false
+  },
+  {
+   "text": "Schoninn",
+   "conf": 0.158,
+   "box": [
+    [
+     833,
+     1228
+    ],
+    [
+     877,
+     1221
+    ],
+    [
+     879,
+     1230
+    ],
+    [
+     835,
+     1237
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 54.5,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.627,
+   "box": [
+    [
+     1279,
+     1243
+    ],
+    [
+     1289,
+     1241
+    ],
+    [
+     1294,
+     1269
+    ],
+    [
+     1285,
+     1271
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Avtzkegetbsh",
+   "conf": 0.093,
+   "box": [
+    [
+     1183,
+     1247
+    ],
+    [
+     1232,
+     1274
+    ],
+    [
+     1225,
+     1288
+    ],
+    [
+     1175,
+     1261
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.1,
+   "removed": false
+  },
+  {
+   "text": "Jne",
+   "conf": 0.008,
+   "box": [
+    [
+     536,
+     1265
+    ],
+    [
+     567,
+     1256
+    ],
+    [
+     570,
+     1267
+    ],
+    [
+     539,
+     1276
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Folen",
+   "conf": 0.784,
+   "box": [
+    [
+     964,
+     1301
+    ],
+    [
+     989,
+     1297
+    ],
+    [
+     991,
+     1307
+    ],
+    [
+     965,
+     1311
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Pite",
+   "conf": 0.251,
+   "box": [
+    [
+     69,
+     1546
+    ],
+    [
+     98,
+     1549
+    ],
+    [
+     97,
+     1563
+    ],
+    [
+     68,
+     1560
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Incalo",
+   "conf": 0.05,
+   "box": [
+    [
+     97,
+     1559
+    ],
+    [
+     126,
+     1561
+    ],
+    [
+     125,
+     1570
+    ],
+    [
+     96,
+     1567
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  }
+ ]
+}

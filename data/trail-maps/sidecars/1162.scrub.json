@@ -1,0 +1,172 @@
+{
+ "code": "1162",
+ "resort": "Kitzb\u00fchel",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:41:23.027951+00:00",
+ "terms": [
+  "Hahnenkamm",
+  "Kirchberg",
+  "KitzSki",
+  "Kitzb\u00fchel",
+  "Streif"
+ ],
+ "detections": [
+  {
+   "text": "WgcHEI",
+   "conf": 0.002,
+   "box": [
+    [
+     1722,
+     652
+    ],
+    [
+     1750,
+     652
+    ],
+    [
+     1750,
+     660
+    ],
+    [
+     1722,
+     660
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Jncann ",
+   "conf": 0.004,
+   "box": [
+    [
+     652,
+     934
+    ],
+    [
+     678,
+     934
+    ],
+    [
+     678,
+     940
+    ],
+    [
+     652,
+     940
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Amac",
+   "conf": 0.004,
+   "box": [
+    [
+     720,
+     1120
+    ],
+    [
+     744,
+     1120
+    ],
+    [
+     744,
+     1126
+    ],
+    [
+     720,
+     1126
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "Kete",
+   "conf": 0.001,
+   "box": [
+    [
+     1902,
+     1128
+    ],
+    [
+     1926,
+     1128
+    ],
+    [
+     1926,
+     1134
+    ],
+    [
+     1902,
+     1134
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Ktwilit",
+   "conf": 0.032,
+   "box": [
+    [
+     924,
+     1234
+    ],
+    [
+     960,
+     1234
+    ],
+    [
+     960,
+     1242
+    ],
+    [
+     924,
+     1242
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "ethonciteuhn",
+   "conf": 0.106,
+   "box": [
+    [
+     1776,
+     1524
+    ],
+    [
+     1844,
+     1524
+    ],
+    [
+     1844,
+     1532
+    ],
+    [
+     1776,
+     1532
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  }
+ ]
+}

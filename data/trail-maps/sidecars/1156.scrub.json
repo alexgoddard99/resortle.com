@@ -1,0 +1,2329 @@
+{
+ "code": "1156",
+ "resort": "Le Massif",
+ "engine": "easyocr",
+ "threshold": 82,
+ "timestamp": "2026-07-27T23:38:30.310278+00:00",
+ "terms": [
+  "Charlevoix",
+  "Le Massif",
+  "Massif",
+  "Petite-Rivi\u00e8re"
+ ],
+ "detections": [
+  {
+   "text": "RUREAU DESVENTES",
+   "conf": 0.445,
+   "box": [
+    [
+     681,
+     127
+    ],
+    [
+     777,
+     127
+    ],
+    [
+     777,
+     139
+    ],
+    [
+     681,
+     139
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Camp-BoulE",
+   "conf": 0.184,
+   "box": [
+    [
+     865,
+     130
+    ],
+    [
+     927,
+     130
+    ],
+    [
+     927,
+     146
+    ],
+    [
+     865,
+     146
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Secveur",
+   "conf": 0.526,
+   "box": [
+    [
+     1047,
+     135
+    ],
+    [
+     1093,
+     135
+    ],
+    [
+     1093,
+     147
+    ],
+    [
+     1047,
+     147
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "aEFUOES",
+   "conf": 0.15,
+   "box": [
+    [
+     1048,
+     146
+    ],
+    [
+     1090,
+     146
+    ],
+    [
+     1090,
+     154
+    ],
+    [
+     1048,
+     154
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "Letugeron_",
+   "conf": 0.283,
+   "box": [
+    [
+     938,
+     152
+    ],
+    [
+     1029,
+     152
+    ],
+    [
+     1029,
+     179
+    ],
+    [
+     938,
+     179
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "2,22km",
+   "conf": 0.989,
+   "box": [
+    [
+     1531,
+     161
+    ],
+    [
+     1583,
+     161
+    ],
+    [
+     1583,
+     173
+    ],
+    [
+     1531,
+     173
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "Wia5km",
+   "conf": 0.277,
+   "box": [
+    [
+     981,
+     173
+    ],
+    [
+     1029,
+     173
+    ],
+    [
+     1029,
+     187
+    ],
+    [
+     981,
+     187
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 28.6,
+   "removed": false
+  },
+  {
+   "text": "al. 800",
+   "conf": 0.68,
+   "box": [
+    [
+     1667,
+     175
+    ],
+    [
+     1721,
+     175
+    ],
+    [
+     1721,
+     191
+    ],
+    [
+     1667,
+     191
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "SECTEUR HORS-PISTE",
+   "conf": 0.878,
+   "box": [
+    [
+     1550,
+     191
+    ],
+    [
+     1671,
+     191
+    ],
+    [
+     1671,
+     209
+    ],
+    [
+     1550,
+     209
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.1,
+   "removed": false
+  },
+  {
+   "text": "Omk Trall Suclot",
+   "conf": 0.128,
+   "box": [
+    [
+     1554,
+     206
+    ],
+    [
+     1618,
+     206
+    ],
+    [
+     1618,
+     214
+    ],
+    [
+     1554,
+     214
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "secicur",
+   "conf": 0.284,
+   "box": [
+    [
+     675,
+     211
+    ],
+    [
+     721,
+     211
+    ],
+    [
+     721,
+     223
+    ],
+    [
+     675,
+     223
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "Nondoltouiilg/utoduoico",
+   "conf": 0.015,
+   "box": [
+    [
+     1552,
+     218
+    ],
+    [
+     1664,
+     218
+    ],
+    [
+     1664,
+     226
+    ],
+    [
+     1552,
+     226
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Chalatforai",
+   "conf": 0.049,
+   "box": [
+    [
+     676,
+     222
+    ],
+    [
+     744,
+     222
+    ],
+    [
+     744,
+     230
+    ],
+    [
+     676,
+     230
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "CHALET DU SOMMET",
+   "conf": 0.985,
+   "box": [
+    [
+     317,
+     253
+    ],
+    [
+     495,
+     253
+    ],
+    [
+     495,
+     273
+    ],
+    [
+     317,
+     273
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "alt:",
+   "conf": 0.91,
+   "box": [
+    [
+     711,
+     253
+    ],
+    [
+     735,
+     253
+    ],
+    [
+     735,
+     265
+    ],
+    [
+     711,
+     265
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Summit Lodge",
+   "conf": 1.0,
+   "box": [
+    [
+     319,
+     272
+    ],
+    [
+     423,
+     272
+    ],
+    [
+     423,
+     292
+    ],
+    [
+     319,
+     292
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 47.6,
+   "removed": false
+  },
+  {
+   "text": "alt: 710 m",
+   "conf": 0.478,
+   "box": [
+    [
+     471,
+     271
+    ],
+    [
+     537,
+     271
+    ],
+    [
+     537,
+     289
+    ],
+    [
+     471,
+     289
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 36.4,
+   "removed": false
+  },
+  {
+   "text": "alts z90m",
+   "conf": 0.393,
+   "box": [
+    [
+     1659,
+     271
+    ],
+    [
+     1725,
+     271
+    ],
+    [
+     1725,
+     285
+    ],
+    [
+     1659,
+     285
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "alt7IO",
+   "conf": 0.455,
+   "box": [
+    [
+     497,
+     323
+    ],
+    [
+     545,
+     323
+    ],
+    [
+     545,
+     339
+    ],
+    [
+     497,
+     339
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Goelette",
+   "conf": 0.521,
+   "box": [
+    [
+     677,
+     364
+    ],
+    [
+     747,
+     364
+    ],
+    [
+     747,
+     388
+    ],
+    [
+     677,
+     388
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 57.1,
+   "removed": false
+  },
+  {
+   "text": "Ola Gagne",
+   "conf": 0.615,
+   "box": [
+    [
+     983,
+     453
+    ],
+    [
+     1069,
+     453
+    ],
+    [
+     1069,
+     473
+    ],
+    [
+     983,
+     473
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "65km",
+   "conf": 0.766,
+   "box": [
+    [
+     1831,
+     493
+    ],
+    [
+     1871,
+     493
+    ],
+    [
+     1871,
+     509
+    ],
+    [
+     1831,
+     509
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "9",
+   "conf": 0.704,
+   "box": [
+    [
+     773,
+     539
+    ],
+    [
+     795,
+     539
+    ],
+    [
+     795,
+     559
+    ],
+    [
+     773,
+     559
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Les",
+   "conf": 0.421,
+   "box": [
+    [
+     43,
+     567
+    ],
+    [
+     69,
+     567
+    ],
+    [
+     69,
+     583
+    ],
+    [
+     43,
+     583
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "%",
+   "conf": 0.231,
+   "box": [
+    [
+     973,
+     561
+    ],
+    [
+     993,
+     561
+    ],
+    [
+     993,
+     583
+    ],
+    [
+     973,
+     583
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.463,
+   "box": [
+    [
+     793,
+     645
+    ],
+    [
+     807,
+     645
+    ],
+    [
+     807,
+     695
+    ],
+    [
+     793,
+     695
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "9",
+   "conf": 0.857,
+   "box": [
+    [
+     619,
+     721
+    ],
+    [
+     633,
+     721
+    ],
+    [
+     633,
+     745
+    ],
+    [
+     619,
+     745
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "45 km",
+   "conf": 0.682,
+   "box": [
+    [
+     1227,
+     723
+    ],
+    [
+     1269,
+     723
+    ],
+    [
+     1269,
+     737
+    ],
+    [
+     1227,
+     737
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "0",
+   "conf": 0.947,
+   "box": [
+    [
+     702,
+     707
+    ],
+    [
+     726,
+     707
+    ],
+    [
+     726,
+     786
+    ],
+    [
+     702,
+     786
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "0,7 km",
+   "conf": 0.58,
+   "box": [
+    [
+     917,
+     899
+    ],
+    [
+     961,
+     899
+    ],
+    [
+     961,
+     915
+    ],
+    [
+     917,
+     915
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "#3km",
+   "conf": 0.681,
+   "box": [
+    [
+     1423,
+     915
+    ],
+    [
+     1469,
+     915
+    ],
+    [
+     1469,
+     931
+    ],
+    [
+     1423,
+     931
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "L2km",
+   "conf": 0.504,
+   "box": [
+    [
+     939,
+     1025
+    ],
+    [
+     981,
+     1025
+    ],
+    [
+     981,
+     1041
+    ],
+    [
+     939,
+     1041
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "8",
+   "conf": 0.958,
+   "box": [
+    [
+     375,
+     1091
+    ],
+    [
+     393,
+     1091
+    ],
+    [
+     393,
+     1113
+    ],
+    [
+     375,
+     1113
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Racine",
+   "conf": 0.4,
+   "box": [
+    [
+     1030,
+     1093
+    ],
+    [
+     1083,
+     1093
+    ],
+    [
+     1083,
+     1113
+    ],
+    [
+     1030,
+     1113
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "CHALEI",
+   "conf": 0.467,
+   "box": [
+    [
+     238,
+     1134
+    ],
+    [
+     274,
+     1134
+    ],
+    [
+     274,
+     1142
+    ],
+    [
+     238,
+     1142
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Charlevoix",
+   "score": 83.3,
+   "removed": true
+  },
+  {
+   "text": "daahdepointe",
+   "conf": 0.323,
+   "box": [
+    [
+     238,
+     1144
+    ],
+    [
+     312,
+     1144
+    ],
+    [
+     312,
+     1152
+    ],
+    [
+     238,
+     1152
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "FUIUATFUIUAE",
+   "conf": 0.172,
+   "box": [
+    [
+     408,
+     1154
+    ],
+    [
+     480,
+     1154
+    ],
+    [
+     480,
+     1162
+    ],
+    [
+     408,
+     1162
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 34.8,
+   "removed": false
+  },
+  {
+   "text": "cmpdloose",
+   "conf": 0.074,
+   "box": [
+    [
+     408,
+     1164
+    ],
+    [
+     474,
+     1164
+    ],
+    [
+     474,
+     1172
+    ],
+    [
+     408,
+     1172
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "LESAPPIATEHENIS",
+   "conf": 0.147,
+   "box": [
+    [
+     228,
+     1198
+    ],
+    [
+     320,
+     1198
+    ],
+    [
+     320,
+     1206
+    ],
+    [
+     228,
+     1206
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "DELORANDE poIhIE",
+   "conf": 0.079,
+   "box": [
+    [
+     228,
+     1208
+    ],
+    [
+     328,
+     1208
+    ],
+    [
+     328,
+     1216
+    ],
+    [
+     228,
+     1216
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "La",
+   "conf": 0.995,
+   "box": [
+    [
+     679,
+     1201
+    ],
+    [
+     701,
+     1201
+    ],
+    [
+     701,
+     1215
+    ],
+    [
+     679,
+     1215
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "ClubMedw",
+   "conf": 0.968,
+   "box": [
+    [
+     928,
+     1222
+    ],
+    [
+     1038,
+     1222
+    ],
+    [
+     1038,
+     1248
+    ],
+    [
+     928,
+     1248
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "CHALET DE LA BASE",
+   "conf": 0.609,
+   "box": [
+    [
+     147,
+     1275
+    ],
+    [
+     319,
+     1275
+    ],
+    [
+     319,
+     1293
+    ],
+    [
+     147,
+     1293
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "Base Lodge",
+   "conf": 1.0,
+   "box": [
+    [
+     151,
+     1295
+    ],
+    [
+     237,
+     1295
+    ],
+    [
+     237,
+     1311
+    ],
+    [
+     151,
+     1311
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "alt.38 m",
+   "conf": 0.644,
+   "box": [
+    [
+     259,
+     1293
+    ],
+    [
+     319,
+     1293
+    ],
+    [
+     319,
+     1309
+    ],
+    [
+     259,
+     1309
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "KMAMASTIN",
+   "conf": 0.166,
+   "box": [
+    [
+     1140,
+     1337
+    ],
+    [
+     1341,
+     1337
+    ],
+    [
+     1341,
+     1377
+    ],
+    [
+     1140,
+     1377
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.619,
+   "box": [
+    [
+     1064,
+     265
+    ],
+    [
+     1078,
+     254
+    ],
+    [
+     1121,
+     311
+    ],
+    [
+     1106,
+     322
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "L",
+   "conf": 0.412,
+   "box": [
+    [
+     1120,
+     276
+    ],
+    [
+     1135,
+     268
+    ],
+    [
+     1167,
+     328
+    ],
+    [
+     1152,
+     336
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.304,
+   "box": [
+    [
+     1107,
+     315
+    ],
+    [
+     1122,
+     306
+    ],
+    [
+     1153,
+     358
+    ],
+    [
+     1138,
+     366
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "8",
+   "conf": 0.156,
+   "box": [
+    [
+     1056,
+     325
+    ],
+    [
+     1070,
+     316
+    ],
+    [
+     1091,
+     343
+    ],
+    [
+     1078,
+     353
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "lerin;",
+   "conf": 0.598,
+   "box": [
+    [
+     1014,
+     327
+    ],
+    [
+     1044,
+     350
+    ],
+    [
+     1033,
+     364
+    ],
+    [
+     1004,
+     341
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Iean-Noele",
+   "conf": 0.349,
+   "box": [
+    [
+     858,
+     368
+    ],
+    [
+     923,
+     392
+    ],
+    [
+     916,
+     409
+    ],
+    [
+     852,
+     385
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 37.5,
+   "removed": false
+  },
+  {
+   "text": "\"dins,",
+   "conf": 0.242,
+   "box": [
+    [
+     955,
+     368
+    ],
+    [
+     989,
+     385
+    ],
+    [
+     982,
+     401
+    ],
+    [
+     948,
+     384
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 25.0,
+   "removed": false
+  },
+  {
+   "text": "Derive",
+   "conf": 0.999,
+   "box": [
+    [
+     677,
+     453
+    ],
+    [
+     721,
+     426
+    ],
+    [
+     730,
+     442
+    ],
+    [
+     686,
+     469
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 66.7,
+   "removed": false
+  },
+  {
+   "text": "EEzore",
+   "conf": 0.242,
+   "box": [
+    [
+     439,
+     451
+    ],
+    [
+     481,
+     480
+    ],
+    [
+     470,
+     496
+    ],
+    [
+     428,
+     468
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "3",
+   "conf": 0.762,
+   "box": [
+    [
+     555,
+     498
+    ],
+    [
+     565,
+     494
+    ],
+    [
+     573,
+     516
+    ],
+    [
+     563,
+     520
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "ua98",
+   "conf": 0.723,
+   "box": [
+    [
+     1157,
+     520
+    ],
+    [
+     1187,
+     492
+    ],
+    [
+     1203,
+     512
+    ],
+    [
+     1173,
+     540
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Charlevoix",
+   "conf": 0.753,
+   "box": [
+    [
+     255,
+     582
+    ],
+    [
+     321,
+     530
+    ],
+    [
+     334,
+     552
+    ],
+    [
+     269,
+     604
+    ]
+   ],
+   "matched": true,
+   "matched_against": "Charlevoix",
+   "score": 100.0,
+   "removed": true
+  },
+  {
+   "text": "Cretes",
+   "conf": 0.553,
+   "box": [
+    [
+     63,
+     561
+    ],
+    [
+     104,
+     542
+    ],
+    [
+     111,
+     558
+    ],
+    [
+     70,
+     577
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Vileillle:",
+   "conf": 0.183,
+   "box": [
+    [
+     724,
+     568
+    ],
+    [
+     772,
+     545
+    ],
+    [
+     781,
+     564
+    ],
+    [
+     733,
+     588
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 42.9,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.567,
+   "box": [
+    [
+     625,
+     556
+    ],
+    [
+     640,
+     559
+    ],
+    [
+     631,
+     619
+    ],
+    [
+     616,
+     616
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "7",
+   "conf": 0.52,
+   "box": [
+    [
+     459,
+     573
+    ],
+    [
+     480,
+     580
+    ],
+    [
+     456,
+     647
+    ],
+    [
+     435,
+     640
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "J",
+   "conf": 0.071,
+   "box": [
+    [
+     432,
+     575
+    ],
+    [
+     448,
+     584
+    ],
+    [
+     404,
+     649
+    ],
+    [
+     388,
+     640
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Fenomene:",
+   "conf": 0.995,
+   "box": [
+    [
+     485,
+     625
+    ],
+    [
+     551,
+     582
+    ],
+    [
+     559,
+     599
+    ],
+    [
+     494,
+     643
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 30.8,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.901,
+   "box": [
+    [
+     658,
+     640
+    ],
+    [
+     672,
+     650
+    ],
+    [
+     654,
+     675
+    ],
+    [
+     640,
+     665
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "mb",
+   "conf": 0.999,
+   "box": [
+    [
+     1033,
+     673
+    ],
+    [
+     1053,
+     655
+    ],
+    [
+     1064,
+     668
+    ],
+    [
+     1044,
+     686
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.807,
+   "box": [
+    [
+     767,
+     664
+    ],
+    [
+     782,
+     661
+    ],
+    [
+     794,
+     713
+    ],
+    [
+     779,
+     717
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.202,
+   "box": [
+    [
+     548,
+     744
+    ],
+    [
+     565,
+     752
+    ],
+    [
+     537,
+     807
+    ],
+    [
+     521,
+     800
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.262,
+   "box": [
+    [
+     579,
+     747
+    ],
+    [
+     596,
+     751
+    ],
+    [
+     576,
+     814
+    ],
+    [
+     559,
+     809
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "'Ecoutille-",
+   "conf": 0.631,
+   "box": [
+    [
+     362,
+     789
+    ],
+    [
+     418,
+     753
+    ],
+    [
+     427,
+     771
+    ],
+    [
+     371,
+     807
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 55.6,
+   "removed": false
+  },
+  {
+   "text": "L",
+   "conf": 0.194,
+   "box": [
+    [
+     475,
+     761
+    ],
+    [
+     493,
+     771
+    ],
+    [
+     452,
+     839
+    ],
+    [
+     433,
+     829
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "EaLa",
+   "conf": 0.254,
+   "box": [
+    [
+     632,
+     772
+    ],
+    [
+     669,
+     782
+    ],
+    [
+     664,
+     799
+    ],
+    [
+     627,
+     789
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Bordage",
+   "conf": 0.713,
+   "box": [
+    [
+     670,
+     780
+    ],
+    [
+     727,
+     802
+    ],
+    [
+     720,
+     819
+    ],
+    [
+     664,
+     797
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  },
+  {
+   "text": "0",
+   "conf": 0.136,
+   "box": [
+    [
+     592,
+     787
+    ],
+    [
+     609,
+     790
+    ],
+    [
+     597,
+     841
+    ],
+    [
+     580,
+     837
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.409,
+   "box": [
+    [
+     233,
+     796
+    ],
+    [
+     251,
+     810
+    ],
+    [
+     186,
+     884
+    ],
+    [
+     168,
+     870
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Coule0-",
+   "conf": 0.316,
+   "box": [
+    [
+     1001,
+     838
+    ],
+    [
+     1055,
+     812
+    ],
+    [
+     1063,
+     831
+    ],
+    [
+     1009,
+     857
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "\"Ecoutille",
+   "conf": 0.918,
+   "box": [
+    [
+     350,
+     866
+    ],
+    [
+     412,
+     894
+    ],
+    [
+     404,
+     911
+    ],
+    [
+     342,
+     883
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 50.0,
+   "removed": false
+  },
+  {
+   "text": "Combee>",
+   "conf": 0.239,
+   "box": [
+    [
+     655,
+     937
+    ],
+    [
+     707,
+     890
+    ],
+    [
+     719,
+     907
+    ],
+    [
+     667,
+     954
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 30.8,
+   "removed": false
+  },
+  {
+   "text": "Le Forestier",
+   "conf": 0.969,
+   "box": [
+    [
+     1338,
+     937
+    ],
+    [
+     1420,
+     906
+    ],
+    [
+     1427,
+     925
+    ],
+    [
+     1345,
+     956
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 61.5,
+   "removed": false
+  },
+  {
+   "text": "L",
+   "conf": 0.113,
+   "box": [
+    [
+     774,
+     916
+    ],
+    [
+     791,
+     930
+    ],
+    [
+     730,
+     999
+    ],
+    [
+     712,
+     985
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.188,
+   "box": [
+    [
+     351,
+     978
+    ],
+    [
+     370,
+     986
+    ],
+    [
+     347,
+     1036
+    ],
+    [
+     328,
+     1028
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "combe",
+   "conf": 0.941,
+   "box": [
+    [
+     478,
+     1001
+    ],
+    [
+     534,
+     994
+    ],
+    [
+     536,
+     1010
+    ],
+    [
+     480,
+     1017
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 33.3,
+   "removed": false
+  },
+  {
+   "text": "Cabaret",
+   "conf": 0.94,
+   "box": [
+    [
+     466,
+     1079
+    ],
+    [
+     516,
+     1041
+    ],
+    [
+     525,
+     1057
+    ],
+    [
+     475,
+     1095
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 61.5,
+   "removed": false
+  },
+  {
+   "text": "1",
+   "conf": 0.513,
+   "box": [
+    [
+     402,
+     1048
+    ],
+    [
+     417,
+     1055
+    ],
+    [
+     399,
+     1089
+    ],
+    [
+     384,
+     1081
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Maree",
+   "conf": 0.696,
+   "box": [
+    [
+     560,
+     1087
+    ],
+    [
+     611,
+     1070
+    ],
+    [
+     616,
+     1086
+    ],
+    [
+     565,
+     1103
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 60.0,
+   "removed": false
+  },
+  {
+   "text": "Icienne",
+   "conf": 0.827,
+   "box": [
+    [
+     778,
+     1076
+    ],
+    [
+     823,
+     1099
+    ],
+    [
+     815,
+     1113
+    ],
+    [
+     771,
+     1091
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 46.2,
+   "removed": false
+  },
+  {
+   "text": "9",
+   "conf": 0.198,
+   "box": [
+    [
+     657,
+     1101
+    ],
+    [
+     674,
+     1113
+    ],
+    [
+     639,
+     1160
+    ],
+    [
+     621,
+     1148
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 0.0,
+   "removed": false
+  },
+  {
+   "text": "Glaco",
+   "conf": 0.724,
+   "box": [
+    [
+     736,
+     1184
+    ],
+    [
+     786,
+     1176
+    ],
+    [
+     789,
+     1194
+    ],
+    [
+     739,
+     1201
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 40.0,
+   "removed": false
+  },
+  {
+   "text": "Brise-C",
+   "conf": 0.649,
+   "box": [
+    [
+     697,
+     1194
+    ],
+    [
+     742,
+     1186
+    ],
+    [
+     745,
+     1204
+    ],
+    [
+     700,
+     1212
+    ]
+   ],
+   "matched": false,
+   "matched_against": null,
+   "score": 44.4,
+   "removed": false
+  }
+ ]
+}
