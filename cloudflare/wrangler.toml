@@ -13,6 +13,20 @@ bucket_name = "resortphotos"
 #   { pattern = "api.resortle.com/*", zone_name = "resortle.com" }
 # ]
 
+# Staging worker: separate URL (resortle-api-dev.workers.dev), same bucket,
+# but reads data JSONs from the dev-data/ prefix so schedule/data changes can
+# be tested without touching what production serves.
+# Deploy with: npx wrangler deploy --env dev
+[env.dev]
+name = "resortle-api-dev"
+
+[env.dev.vars]
+DATA_PREFIX = "dev-data/"
+
+[[env.dev.r2_buckets]]
+binding = "TRAIL_MAPS"
+bucket_name = "resortphotos"
+
 # Observability
 [observability]
 enabled = true

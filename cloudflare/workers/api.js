@@ -90,8 +90,11 @@ function getDailyResorts(targetResorts, schedule) {
   return ids.map(id => resorts.find(r => r.id === id));
 }
 
-// Helper to fetch JSON from R2
-async function getJsonFromR2(env, key) {
+// Helper to fetch JSON from R2. DATA_PREFIX lets the dev worker read a
+// separate copy of the data files (dev-data/) from the same bucket;
+// production has no DATA_PREFIX var and keeps reading data/.
+async function getJsonFromR2(env, name) {
+  const key = (env.DATA_PREFIX || 'data/') + name;
   const object = await env.TRAIL_MAPS.get(key);
   if (!object) {
     throw new Error(`File not found: ${key}`);
@@ -125,7 +128,7 @@ router.options('*', () => new Response(null, { headers: corsHeaders }));
 // GET /api/available-resorts
 router.get('/api/available-resorts', async (request, env) => {
   try {
-    const data = await getJsonFromR2(env, 'data/available-resorts.json');
+    const data = await getJsonFromR2(env, 'available-resorts.json');
     return jsonResponse(data);
   } catch (error) {
     return jsonResponse({ error: error.message }, 500);
@@ -136,8 +139,8 @@ router.get('/api/available-resorts', async (request, env) => {
 // Optional ?game=n returns another of today's games.
 router.get('/api/daily-target', async (request, env) => {
   try {
-    const targetResorts = await getJsonFromR2(env, 'data/target-resorts.json');
-    const schedule = await getJsonFromR2(env, 'data/daily-schedule.json');
+    const targetResorts = await getJsonFromR2(env, 'target-resorts.json');
+    const schedule = await getJsonFromR2(env, 'daily-schedule.json');
 
     const dailyResorts = getDailyResorts(targetResorts, schedule);
     const url = new URL(request.url);
@@ -157,8 +160,8 @@ router.get('/api/daily-target', async (request, env) => {
 // GET /api/daily-targets — all of today's games
 router.get('/api/daily-targets', async (request, env) => {
   try {
-    const targetResorts = await getJsonFromR2(env, 'data/target-resorts.json');
-    const schedule = await getJsonFromR2(env, 'data/daily-schedule.json');
+    const targetResorts = await getJsonFromR2(env, 'target-resorts.json');
+    const schedule = await getJsonFromR2(env, 'daily-schedule.json');
 
     const dailyResorts = getDailyResorts(targetResorts, schedule);
 
@@ -182,7 +185,7 @@ router.get('/api/today', () => {
 // GET /api/resort-codes
 router.get('/api/resort-codes', async (request, env) => {
   try {
-    const data = await getJsonFromR2(env, 'data/resort-codes.json');
+    const data = await getJsonFromR2(env, 'resort-codes.json');
     return jsonResponse(data);
   } catch (error) {
     return jsonResponse({ error: error.message }, 500);
@@ -194,8 +197,8 @@ router.post('/api/check-guess', async (request, env) => {
   try {
     const { guessedResortName, targetResortId } = await request.json();
     
-    const availableResorts = await getJsonFromR2(env, 'data/available-resorts.json');
-    const targetResorts = await getJsonFromR2(env, 'data/target-resorts.json');
+    const availableResorts = await getJsonFromR2(env, 'available-resorts.json');
+    const targetResorts = await getJsonFromR2(env, 'target-resorts.json');
     
     const guessedResort = availableResorts.resorts.find(
       r => r.name.toLowerCase() === guessedResortName.toLowerCase()
@@ -244,7 +247,7 @@ router.post('/api/check-guess', async (request, env) => {
 router.get('/api/reveal/:targetId', async (request, env) => {
   try {
     const targetId = parseInt(request.params.targetId);
-    const targetResorts = await getJsonFromR2(env, 'data/target-resorts.json');
+    const targetResorts = await getJsonFromR2(env, 'target-resorts.json');
     
     const targetResort = targetResorts.resorts.find(r => r.id === targetId);
     
@@ -277,7 +280,7 @@ router.get('/api/resort-details', async (request, env) => {
       return jsonResponse({ error: 'Resort ID is required' }, 400);
     }
     
-    const targetResorts = await getJsonFromR2(env, 'data/target-resorts.json');
+    const targetResorts = await getJsonFromR2(env, 'target-resorts.json');
     const resort = targetResorts.resorts.find(r => r.id === id);
     
     if (!resort) {

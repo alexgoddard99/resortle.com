@@ -10,9 +10,13 @@ let todaysDate = '';
 // the new files.
 const MAP_VERSION = 2;
 
+// localhost -> local wrangler dev; resortle.com -> production API;
+// anything else (Vercel preview deployments) -> staging API + staging data
 const API_BASE_URL = ['localhost', '127.0.0.1'].includes(window.location.hostname)
   ? 'http://localhost:8787/api'
-  : 'https://resortle-api.afg53.workers.dev/api';
+  : ['www.resortle.com', 'resortle.com'].includes(window.location.hostname)
+    ? 'https://resortle-api.afg53.workers.dev/api'
+    : 'https://resortle-api-dev.afg53.workers.dev/api';
 
 // ==================== localStorage keys ====================
 
@@ -758,9 +762,20 @@ function updateDropdown() {
     return;
   }
 
-  const filteredResorts = window.availableResorts.filter(resort =>
-    resort.name.toLowerCase().includes(searchText)
-  );
+  // Match by resort name first; also match state/province or country so
+  // typing e.g. "Colorado" or "Switzerland" lists everything there.
+  const nameMatches = [];
+  const placeMatches = [];
+  for (const resort of window.availableResorts) {
+    if (resort.name.toLowerCase().includes(searchText)) {
+      nameMatches.push(resort);
+    } else if ((resort.region || '').toLowerCase().includes(searchText) ||
+               (resort.country || '').toLowerCase().includes(searchText)) {
+      placeMatches.push(resort);
+    }
+  }
+  const byName = (a, b) => a.name.localeCompare(b.name);
+  const filteredResorts = [...nameMatches.sort(byName), ...placeMatches.sort(byName)].slice(0, 50);
 
   dropdown.innerHTML = '';
 
@@ -768,9 +783,14 @@ function updateDropdown() {
     filteredResorts.forEach(resort => {
       const option = document.createElement('div');
       option.className = 'dropdown-item';
+      // US resorts are best known by state; everywhere else, by country
+      const place = resort.country_code === 'US'
+        ? (resort.region || 'United States')
+        : (resort.country || resort.region || '');
       option.innerHTML = `
         ${getCountryFlag(resort.country_code)}
         <span>${resort.name}</span>
+        <span class="dropdown-place">${place}</span>
       `;
 
       option.addEventListener('click', () => {
@@ -812,6 +832,10 @@ function createGameUI() {
 
   if (gameElement && guessesElement) {
     gameElement.insertBefore(guessForm, guessesElement);
+    const searchTip = document.createElement('div');
+    searchTip.id = 'search-tip';
+    searchTip.textContent = 'Tip: type a country or state — like “Switzerland” or “Colorado” — to see every resort there.';
+    gameElement.insertBefore(searchTip, guessesElement);
   } else {
     console.error("Required elements not found");
   }

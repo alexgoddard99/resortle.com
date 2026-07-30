@@ -1,7 +1,9 @@
 // Simplified resort-details.js without access restrictions
 const API_BASE_URL = ['localhost', '127.0.0.1'].includes(window.location.hostname)
     ? 'http://localhost:8787/api'
-    : 'https://resortle-api.afg53.workers.dev/api';
+    : ['www.resortle.com', 'resortle.com'].includes(window.location.hostname)
+      ? 'https://resortle-api.afg53.workers.dev/api'
+      : 'https://resortle-api-dev.afg53.workers.dev/api';
 const MAP_VERSION = 2; // keep in sync with script.js
 
 document.addEventListener('DOMContentLoaded', async function() {
