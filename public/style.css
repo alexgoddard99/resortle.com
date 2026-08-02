@@ -828,3 +828,28 @@ svg {
     justify-content: center;
     margin: 20px auto 30px;
 }
+
+/* Archive page subtitle */
+#archive-subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin: -8px 0 12px;
+}
+
+/* Size the Buy Me a Coffee button to match the Guess button (~38px) */
+#support-footer .bmc-btn {
+    height: 38px !important;
+    min-height: 38px !important;
+    padding: 0 14px !important;
+    font-size: 15px !important;
+    line-height: 38px !important;
+    border-radius: 6px !important;
+}
+
+#support-footer .bmc-btn img,
+#support-footer .bmc-btn svg {
+    height: 20px !important;
+    width: 20px !important;
+    margin-bottom: 0 !important;
+}

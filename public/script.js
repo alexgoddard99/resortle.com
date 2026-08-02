@@ -10,6 +10,9 @@ let realToday = '';
 let archiveDays = 3;
 let staticDataLoaded = false;
 
+// Archive page (index.html?archive=1): play the last archiveDays days
+const ARCHIVE_MODE = new URLSearchParams(window.location.search).has('archive');
+
 // Bump when served map images change (e.g. after name-scrubbing) — maps are
 // cached immutable for a year, so this is the only way returning players get
 // the new files.
@@ -266,22 +269,37 @@ function pastDates() {
 function renderDayTabs() {
   const container = document.getElementById('day-tabs');
   if (!container || !realToday) return;
+
+  // Day tabs only exist on the Archive page; the main page is today-only
+  if (!ARCHIVE_MODE) {
+    container.style.display = 'none';
+    return;
+  }
   container.style.display = 'flex';
   container.innerHTML = '';
 
-  const days = [{ date: realToday, label: 'Today' }]
-    .concat(pastDates().map(d => ({ date: d, label: shortDayLabel(d) })));
-
-  days.forEach(({ date, label }) => {
+  pastDates().forEach(date => {
     const tab = document.createElement('button');
     tab.className = 'day-tab';
     if (date === todaysDate) tab.classList.add('active');
-    tab.textContent = label;
+    tab.textContent = shortDayLabel(date);
     tab.addEventListener('click', () => {
-      if (date !== todaysDate) loadGameData(date === realToday ? undefined : date);
+      if (date !== todaysDate) loadGameData(date);
     });
     container.appendChild(tab);
   });
+}
+
+function setupArchiveChrome() {
+  if (!ARCHIVE_MODE) return;
+  const title = document.getElementById('page-title');
+  if (title) title.textContent = 'Resortle Archive';
+  const subtitle = document.getElementById('archive-subtitle');
+  if (subtitle) subtitle.style.display = 'block';
+  const navPlay = document.getElementById('nav-play');
+  const navArchive = document.getElementById('nav-archive');
+  if (navPlay) navPlay.classList.remove('active');
+  if (navArchive) navArchive.classList.add('active');
 }
 
 function hydrateGames(dailyGames) {
@@ -735,7 +753,13 @@ async function showGameOverPanel(game) {
 
   const backBtn = document.getElementById('back-to-today-btn');
   if (backBtn) {
-    backBtn.addEventListener('click', () => loadGameData());
+    backBtn.addEventListener('click', () => {
+      if (ARCHIVE_MODE) {
+        window.location.href = 'index.html';
+      } else {
+        loadGameData();
+      }
+    });
   }
 
   if (!nextGame && !isArchiveDay) {
@@ -979,5 +1003,18 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   createGameUI();
-  loadGameData();
+  setupArchiveChrome();
+
+  if (ARCHIVE_MODE) {
+    // Land on yesterday's puzzles
+    fetch(`${API_BASE_URL}/today`)
+      .then(r => r.json())
+      .then(t => {
+        realToday = t.date;
+        loadGameData(pastDates()[0]);
+      })
+      .catch(() => loadGameData());
+  } else {
+    loadGameData();
+  }
 });
