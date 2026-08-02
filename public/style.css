@@ -853,3 +853,14 @@ svg {
     width: 20px !important;
     margin-bottom: 0 !important;
 }
+
+/* Let the BMC button shrink-wrap its content (widget forces min-width: 210px) */
+#support-footer .bmc-btn {
+    min-width: 0 !important;
+    width: auto !important;
+}
+
+#support-footer .bmc-btn-text {
+    font-size: 15px !important;
+    line-height: 38px !important;
+}
