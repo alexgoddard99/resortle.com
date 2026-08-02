@@ -58,8 +58,8 @@ function calculateSimilarity(distance, isCorrect) {
 // index (daysSinceEpoch + g*stride) % len, which for game 1 (g=0) is the
 // original single-game formula — so deploying this never changes the
 // puzzle existing players see mid-day.
-function getDailyResorts(targetResorts, schedule) {
-  const today = new Date().toISOString().split('T')[0];
+function getDailyResorts(targetResorts, schedule, dateStr) {
+  const today = dateStr || new Date().toISOString().split('T')[0];
   const gamesPerDay = Math.max(1, schedule.games_per_day || 1);
   const resorts = targetResorts.resorts;
   const seq = schedule.fallback_sequence || [];
@@ -157,16 +157,35 @@ router.get('/api/daily-target', async (request, env) => {
   }
 });
 
-// GET /api/daily-targets — all of today's games
+// How many past days stay playable in the archive
+const ARCHIVE_DAYS = 3;
+
+// GET /api/daily-targets — today's games, or a recent past day via
+// ?date=YYYY-MM-DD. Only today and the last ARCHIVE_DAYS days are served,
+// so future puzzles can never be fetched early.
 router.get('/api/daily-targets', async (request, env) => {
   try {
+    const today = new Date().toISOString().split('T')[0];
+    const url = new URL(request.url);
+    let date = url.searchParams.get('date') || today;
+
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) {
+      return jsonResponse({ error: 'Invalid date' }, 400);
+    }
+    const diffDays = (new Date(today).getTime() - new Date(date).getTime()) / 86400000;
+    if (diffDays < 0 || diffDays > ARCHIVE_DAYS || Number.isNaN(diffDays)) {
+      return jsonResponse({ error: 'Date out of range' }, 400);
+    }
+
     const targetResorts = await getJsonFromR2(env, 'target-resorts.json');
     const schedule = await getJsonFromR2(env, 'daily-schedule.json');
 
-    const dailyResorts = getDailyResorts(targetResorts, schedule);
+    const dailyResorts = getDailyResorts(targetResorts, schedule, date);
 
     return jsonResponse({
-      date: new Date().toISOString().split('T')[0],
+      date,
+      today,
+      archiveDays: ARCHIVE_DAYS,
       gamesPerDay: dailyResorts.length,
       games: dailyResorts.map((r, i) => ({ game: i + 1, id: r.id, code: r.code }))
     });

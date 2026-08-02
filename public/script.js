@@ -3,7 +3,12 @@ let games = {};
 let gamesPerDay = 1;
 let currentGame = 1;
 const MAX_ATTEMPTS = 6;
+// todaysDate is the date whose puzzles are loaded (may be an archive day);
+// realToday is the actual current UTC date.
 let todaysDate = '';
+let realToday = '';
+let archiveDays = 3;
+let staticDataLoaded = false;
 
 // Bump when served map images change (e.g. after name-scrubbing) — maps are
 // cached immutable for a year, so this is the only way returning players get
@@ -182,16 +187,19 @@ async function nativeShare() {
 
 // ==================== Loading game data ====================
 
-async function loadGameData() {
-  console.log("Loading game data from server...");
+async function loadGameData(dateStr) {
+  console.log("Loading game data from server...", dateStr || 'today');
   try {
-    // Fetch today's games (falls back to the single-game endpoint if the
-    // worker hasn't been updated yet)
+    // Fetch the requested day's games (falls back to the single-game
+    // endpoint if the worker hasn't been updated yet)
     let dailyGames;
-    const targetsResponse = await fetch(`${API_BASE_URL}/daily-targets`);
+    const dateParam = dateStr ? `?date=${dateStr}` : '';
+    const targetsResponse = await fetch(`${API_BASE_URL}/daily-targets${dateParam}`);
     if (targetsResponse.ok) {
       const data = await targetsResponse.json();
       todaysDate = data.date;
+      realToday = data.today || data.date;
+      if (data.archiveDays !== undefined) archiveDays = data.archiveDays;
       gamesPerDay = data.gamesPerDay;
       dailyGames = data.games;
     } else {
@@ -201,26 +209,33 @@ async function loadGameData() {
       }
       const single = await singleResponse.json();
       todaysDate = single.date;
+      realToday = single.date;
       gamesPerDay = 1;
       dailyGames = [{ game: 1, id: single.id, code: single.code }];
     }
 
-    const availableResortsResponse = await fetch(`${API_BASE_URL}/available-resorts`);
-    if (!availableResortsResponse.ok) {
-      throw new Error(`HTTP error! Status: ${availableResortsResponse.status}`);
-    }
-    const availableResortsData = await availableResortsResponse.json();
-    window.availableResorts = availableResortsData.resorts;
+    if (!staticDataLoaded) {
+      const availableResortsResponse = await fetch(`${API_BASE_URL}/available-resorts`);
+      if (!availableResortsResponse.ok) {
+        throw new Error(`HTTP error! Status: ${availableResortsResponse.status}`);
+      }
+      const availableResortsData = await availableResortsResponse.json();
+      window.availableResorts = availableResortsData.resorts;
 
-    const codeMapResponse = await fetch(`${API_BASE_URL}/resort-codes`);
-    if (!codeMapResponse.ok) {
-      throw new Error(`HTTP error! Status: ${codeMapResponse.status}`);
+      const codeMapResponse = await fetch(`${API_BASE_URL}/resort-codes`);
+      if (!codeMapResponse.ok) {
+        throw new Error(`HTTP error! Status: ${codeMapResponse.status}`);
+      }
+      const codeMapData = await codeMapResponse.json();
+      window.resortCodeMapping = codeMapData.mapping;
+      staticDataLoaded = true;
     }
-    const codeMapData = await codeMapResponse.json();
-    window.resortCodeMapping = codeMapData.mapping;
 
-    migrateLegacyResult();
+    if (todaysDate === realToday) {
+      migrateLegacyResult();
+    }
     hydrateGames(dailyGames);
+    renderDayTabs();
 
     // Open the first unfinished game, or the last game if everything is done
     const firstUnfinished = Object.values(games).find(g => !g.over);
@@ -229,6 +244,44 @@ async function loadGameData() {
     console.error('Error loading game data:', error);
     alert('Failed to load game data. Please refresh the page.');
   }
+}
+
+// ==================== Day tabs (today + recent days) ====================
+
+function shortDayLabel(dateStr) {
+  return new Date(dateStr + 'T00:00:00Z')
+    .toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+}
+
+function pastDates() {
+  const dates = [];
+  for (let i = 1; i <= archiveDays; i++) {
+    const d = new Date(realToday + 'T00:00:00Z');
+    d.setUTCDate(d.getUTCDate() - i);
+    dates.push(d.toISOString().split('T')[0]);
+  }
+  return dates;
+}
+
+function renderDayTabs() {
+  const container = document.getElementById('day-tabs');
+  if (!container || !realToday) return;
+  container.style.display = 'flex';
+  container.innerHTML = '';
+
+  const days = [{ date: realToday, label: 'Today' }]
+    .concat(pastDates().map(d => ({ date: d, label: shortDayLabel(d) })));
+
+  days.forEach(({ date, label }) => {
+    const tab = document.createElement('button');
+    tab.className = 'day-tab';
+    if (date === todaysDate) tab.classList.add('active');
+    tab.textContent = label;
+    tab.addEventListener('click', () => {
+      if (date !== todaysDate) loadGameData(date === realToday ? undefined : date);
+    });
+    container.appendChild(tab);
+  });
 }
 
 function hydrateGames(dailyGames) {
@@ -581,7 +634,7 @@ async function endGame(game, correctResortName) {
   }));
   localStorage.removeItem(progressKey(game.game));
 
-  if (allGamesComplete()) {
+  if (allGamesComplete() && todaysDate === realToday) {
     // Kept for any stale-cached old frontend that still reads this key
     localStorage.setItem('resortle_last_played', todaysDate);
   }
@@ -650,8 +703,14 @@ async function showGameOverPanel(game) {
   }
 
   const nextGame = Object.values(games).find(g => !g.over);
+  const isArchiveDay = todaysDate !== realToday;
   if (nextGame) {
     gameOverHTML += `<button id="next-game-btn" class="next-game-button">Next Puzzle →</button>`;
+  } else if (isArchiveDay) {
+    gameOverHTML += `
+      <p class="all-done-line">That's all ${gamesPerDay} puzzles from ${shortDayLabel(todaysDate)}!</p>
+      <button id="back-to-today-btn" class="next-game-button">Play today's puzzles →</button>
+    `;
   } else if (gamesPerDay > 1) {
     gameOverHTML += `
       <p class="all-done-line">That's all ${gamesPerDay} games for today!</p>
@@ -674,7 +733,12 @@ async function showGameOverPanel(game) {
     nextBtn.addEventListener('click', () => selectGame(nextGame.game));
   }
 
-  if (!nextGame) {
+  const backBtn = document.getElementById('back-to-today-btn');
+  if (backBtn) {
+    backBtn.addEventListener('click', () => loadGameData());
+  }
+
+  if (!nextGame && !isArchiveDay) {
     startCountdownTimer();
   }
 }

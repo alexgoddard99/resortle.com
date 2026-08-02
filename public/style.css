@@ -790,3 +790,41 @@ svg {
     white-space: nowrap;
     padding-left: 10px;
 }
+
+/* Day tabs: today + the last few days of puzzles */
+#day-tabs {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.day-tab {
+    padding: 6px 14px;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    background-color: white;
+    color: #555;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.day-tab:hover {
+    border-color: #3498db;
+    background-color: white;
+    color: #3498db;
+}
+
+.day-tab.active {
+    border-color: #3498db;
+    background-color: #3498db;
+    color: white;
+}
+
+/* Buy me a coffee footer */
+#support-footer {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto 30px;
+}
