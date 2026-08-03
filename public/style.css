@@ -864,3 +864,9 @@ svg {
     font-size: 15px !important;
     line-height: 38px !important;
 }
+
+/* Image logo in navbar */
+.navbar-logo .logo-img {
+    height: 40px;
+    display: block;
+}
