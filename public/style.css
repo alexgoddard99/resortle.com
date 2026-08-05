@@ -966,3 +966,169 @@ svg {
 .auth-menu-signout:hover {
     background-color: #f8f9fa;
 }
+
+/* Stats page */
+.auth-menu-link {
+    display: block;
+    text-align: center;
+    padding: 6px 0;
+    margin-bottom: 8px;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    color: #333;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.auth-menu-link:hover {
+    background-color: #f0f7ff;
+    border-color: #3498db;
+}
+
+#stats-signin-hint,
+#stats-empty {
+    background-color: #f0f7ff;
+    border: 1px solid #cce4ff;
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+.stats-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+    margin: 20px 0 30px;
+}
+
+.stats-card {
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px 10px;
+    text-align: center;
+}
+
+.stats-num {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.stats-label {
+    font-size: 13px;
+    color: #666;
+    margin-top: 4px;
+}
+
+.stats-note {
+    font-size: 13px;
+    color: #666;
+    margin: 4px 0 12px;
+}
+
+.dist-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.dist-bucket {
+    width: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.dist-bar-track {
+    flex: 1;
+}
+
+.dist-bar {
+    background-color: #6aaa64;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: right;
+    padding: 3px 8px;
+    border-radius: 4px;
+    min-width: 24px;
+    box-sizing: border-box;
+}
+
+.dist-bar-loss {
+    background-color: #e74c3c;
+}
+
+.dist-bar-zero {
+    background-color: #d3d6da;
+    color: #666;
+    display: inline-block;
+    width: auto;
+}
+
+.day-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 4px;
+    border-bottom: 1px solid #eee;
+}
+
+.day-date {
+    width: 130px;
+    font-size: 14px;
+    color: #2c3e50;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.day-today {
+    font-size: 11px;
+    color: #3498db;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.day-chips {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.day-chip {
+    font-size: 13px;
+    font-weight: bold;
+    padding: 3px 9px;
+    border-radius: 12px;
+    white-space: nowrap;
+}
+
+.day-chip-win {
+    background-color: #e7f4e4;
+    color: #2d6a4f;
+}
+
+.day-chip-loss {
+    background-color: #fdecea;
+    color: #c0392b;
+}
+
+.day-count {
+    font-size: 13px;
+    color: #999;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .day-date {
+        width: 90px;
+    }
+    .day-count {
+        display: none;
+    }
+}

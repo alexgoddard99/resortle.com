@@ -110,6 +110,9 @@
   }
 
   function renderUser(user) {
+    // stats.html shows a "sign in to sync" hint while signed out
+    const statsHint = document.getElementById('stats-signin-hint');
+    if (statsHint) statsHint.style.display = user ? 'none' : 'block';
     if (user) {
       signinBtn.style.display = 'none';
       userBox.style.display = 'flex';
@@ -119,6 +122,7 @@
       menu.innerHTML = `
         <div class="auth-menu-name">${user.displayName || user.email || ''}</div>
         <div class="auth-menu-stats">Today ${stats.today} · All-time ${stats.played} played, ${stats.won} won</div>
+        <a href="stats.html" class="auth-menu-link">My stats</a>
         <button id="auth-signout" class="auth-menu-signout">Sign out</button>`;
       menu.querySelector('#auth-signout').addEventListener('click', async () => {
         menu.classList.remove('open');
