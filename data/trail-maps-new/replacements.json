@@ -1,0 +1,625 @@
+{
+ "note": "Replacement winter trail maps for the 20 sheets in the reverted skimap batch that were not winter piste maps. Every map ID was chosen by reading the skimap.org area page and, where the file had a text layer, the map file itself.",
+ "confidence_key": {
+  "content-verified": "the map file was read and its text confirms a full winter piste map",
+  "tag-only": "file is a raster image/PDF with no text layer; classification rests on skimap.org category tag + artist credit. EYEBALL THESE AFTER DOWNLOAD."
+ },
+ "count": 20,
+ "resorts": [
+  {
+   "slug": "arapahoe-basin",
+   "name": "Arapahoe Basin",
+   "areaId": "513",
+   "areaUrl": "https://skimap.org/skiareas/view/513",
+   "primary": {
+    "mapId": "34841",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "25408",
+    "year": "2023"
+   },
+   "confidence": "tag-only",
+   "why": "raster PDF, no text layer; site tag 'downhill' + VistaMap credit. Fallback 25408 IS text-verified ('ARAPAHOE BASIN ZUMA BOWL WINTER TRAIL MAP') — consider swapping.",
+   "replaces_bad_map": "2025 MDP Figure 8: Snowmaking Upgrade Plan",
+   "latitude": 39.642,
+   "longitude": -105.872,
+   "region": "Colorado",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Expert",
+   "vertical_drop_m": 502,
+   "num_runs": 147,
+   "giveaway_names": [
+    "Legend",
+    "Montezuma",
+    "Dillon"
+   ],
+   "description": "Arapahoe Basin, \"The Legend\", is a high-alpine Colorado area famous for one of the longest ski seasons in North America."
+  },
+  {
+   "slug": "keystone",
+   "name": "Keystone",
+   "areaId": "519",
+   "areaUrl": "https://skimap.org/skiareas/view/519",
+   "primary": {
+    "mapId": "35939",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "28819",
+    "year": "2024"
+   },
+   "confidence": "tag-only",
+   "why": "raster PDF; same artist (Rad Smith) as text-verified 28819 (140 trails / 3,149 acres / 21 lifts).",
+   "replaces_bad_map": "Summer 2025 bike-park brochure",
+   "latitude": 39.58,
+   "longitude": -105.943,
+   "region": "Colorado",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Intermediate",
+   "vertical_drop_m": 939,
+   "num_runs": 128,
+   "giveaway_names": [
+    "Dercum",
+    "River Run",
+    "Outback"
+   ],
+   "description": "Keystone stretches across three peaks in Colorado’s Summit County and offers some of the state’s largest night-skiing terrain."
+  },
+  {
+   "slug": "palisades-tahoe",
+   "name": "Palisades Tahoe",
+   "areaId": "538",
+   "areaUrl": "https://skimap.org/skiareas/view/538",
+   "primary": {
+    "mapId": "36307",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "26664",
+    "year": "2023"
+   },
+   "confidence": "tag-only",
+   "why": "raster PDF; only non-summer 2025 entry, tagged 'downhill'. NOTE: Alpine Meadows is a separate area (522).",
+   "replaces_bad_map": "regional Lake Tahoe locator showing Reno / Carson City",
+   "latitude": 39.197,
+   "longitude": -120.236,
+   "region": "California",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Advanced",
+   "vertical_drop_m": 869,
+   "num_runs": 170,
+   "giveaway_names": [
+    "Olympic Valley",
+    "Squaw Valley",
+    "Alpine Meadows",
+    "Tahoe"
+   ],
+   "description": "Palisades Tahoe hosted the 1960 Winter Olympics and is famed for its steep granite terrain above Lake Tahoe."
+  },
+  {
+   "slug": "snowbasin",
+   "name": "Snowbasin",
+   "areaId": "219",
+   "areaUrl": "https://skimap.org/skiareas/view/219",
+   "primary": {
+    "mapId": "34864",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "25453",
+    "year": "2023"
+   },
+   "confidence": "content-verified",
+   "why": "PDF text: Littlecat, Coyote Bowl, John Paul Face, Allen Peak Tram; Niehues.",
+   "replaces_bad_map": "summer hiking / biking map",
+   "latitude": 41.216,
+   "longitude": -111.857,
+   "region": "Utah",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Advanced",
+   "vertical_drop_m": 900,
+   "num_runs": 107,
+   "giveaway_names": [
+    "Huntsville",
+    "Ogden",
+    "Needles"
+   ],
+   "description": "Snowbasin hosted the 2002 Olympic downhills and pairs huge Utah terrain with famously luxurious day lodges."
+  },
+  {
+   "slug": "sun-valley",
+   "name": "Sun Valley",
+   "areaId": "480",
+   "areaUrl": "https://skimap.org/skiareas/view/480",
+   "primary": {
+    "mapId": "35129",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "29475",
+    "year": "2024"
+   },
+   "confidence": "tag-only",
+   "why": "raster; only 2025 entry not tagged summer/biking/racing.",
+   "replaces_bad_map": "Bald Mountain Hiking & Biking Trails",
+   "latitude": 43.681,
+   "longitude": -114.354,
+   "region": "Idaho",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Advanced",
+   "vertical_drop_m": 1036,
+   "num_runs": 121,
+   "giveaway_names": [
+    "Ketchum",
+    "Bald Mountain",
+    "Dollar Mountain",
+    "Warm Springs"
+   ],
+   "description": "Sun Valley in Idaho was America’s first destination ski resort and home of the world’s first chairlift."
+  },
+  {
+   "slug": "taos-ski-valley",
+   "name": "Taos Ski Valley",
+   "areaId": "338",
+   "areaUrl": "https://skimap.org/skiareas/view/338",
+   "primary": {
+    "mapId": "30120",
+    "year": "2024"
+   },
+   "fallback": {
+    "mapId": "24775",
+    "year": "2023"
+   },
+   "confidence": "tag-only",
+   "why": "JPEG not PDF; tagged 'downhill', Niehues. 2025 entry is a bike map so 2024 is newest winter.",
+   "replaces_bad_map": "Summer 25 Bike Park Map",
+   "latitude": 36.596,
+   "longitude": -105.454,
+   "region": "New Mexico",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Expert",
+   "vertical_drop_m": 975,
+   "num_runs": 110,
+   "giveaway_names": [
+    "Kachina",
+    "Taos"
+   ],
+   "description": "Taos Ski Valley brings European alpine character and serious steeps to the high desert mountains of northern New Mexico."
+  },
+  {
+   "slug": "whiteface",
+   "name": "Whiteface",
+   "areaId": "295",
+   "areaUrl": "https://skimap.org/skiareas/view/295",
+   "primary": {
+    "mapId": "37629",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "24748",
+    "year": "2023"
+   },
+   "confidence": "content-verified",
+   "why": "PDF text: Cloudsplitter Gondola, Hoyt's High, Summit 4,867ft.",
+   "replaces_bad_map": "Hike Smart NY summer hiking map",
+   "latitude": 44.366,
+   "longitude": -73.902,
+   "region": "New York",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Advanced",
+   "vertical_drop_m": 1045,
+   "num_runs": 94,
+   "giveaway_names": [
+    "Lake Placid",
+    "Wilmington",
+    "Adirondack"
+   ],
+   "description": "Whiteface, the two-time Olympic mountain near Lake Placid, has the greatest vertical drop in the eastern United States."
+  },
+  {
+   "slug": "okemo",
+   "name": "Okemo",
+   "areaId": "204",
+   "areaUrl": "https://skimap.org/skiareas/view/204",
+   "primary": {
+    "mapId": "36372",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "30593",
+    "year": "2024"
+   },
+   "confidence": "content-verified",
+   "why": "PDF title block literally reads 'Winter Trail Map 2025-26'.",
+   "replaces_bad_map": "Activities Map Summer & Fall 2025",
+   "latitude": 43.402,
+   "longitude": -72.717,
+   "region": "Vermont",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Intermediate",
+   "vertical_drop_m": 655,
+   "num_runs": 121,
+   "giveaway_names": [
+    "Ludlow",
+    "Jackson Gore"
+   ],
+   "description": "Okemo is a southern Vermont favorite built on impeccable grooming and family-friendly cruising above the town of Ludlow."
+  },
+  {
+   "slug": "loon-mountain",
+   "name": "Loon Mountain",
+   "areaId": "352",
+   "areaUrl": "https://skimap.org/skiareas/view/352",
+   "primary": {
+    "mapId": "42529",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "35826",
+    "year": "2025"
+   },
+   "confidence": "tag-only",
+   "why": "raster; tagged downhill+village/base+parking. Third option 30403 (2024 VistaMap) is unambiguous. All three 2026 uploads are green-season.",
+   "replaces_bad_map": "summer map with bike park and disc golf",
+   "latitude": 44.046,
+   "longitude": -71.621,
+   "region": "New Hampshire",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Intermediate",
+   "vertical_drop_m": 645,
+   "num_runs": 61,
+   "giveaway_names": [
+    "Lincoln",
+    "Kancamagus"
+   ],
+   "description": "Loon Mountain rises over Lincoln, New Hampshire, one of New England’s most popular and accessible big hills."
+  },
+  {
+   "slug": "mt-bachelor",
+   "name": "Mt. Bachelor",
+   "areaId": "270",
+   "areaUrl": "https://skimap.org/skiareas/view/270",
+   "primary": {
+    "mapId": "36382",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "30420",
+    "year": "2024"
+   },
+   "confidence": "content-verified",
+   "why": "PDF text: The West Bowls, Summit Backside, Alpenglow, patrol notice.",
+   "replaces_bad_map": "Sunrise Base Area parking-lot diagram",
+   "latitude": 43.979,
+   "longitude": -121.688,
+   "region": "Oregon",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Intermediate",
+   "vertical_drop_m": 1010,
+   "num_runs": 101,
+   "giveaway_names": [
+    "Bend",
+    "Cascade"
+   ],
+   "description": "Mt. Bachelor lets skiers descend 360 degrees off the summit of a dormant Cascade volcano in central Oregon."
+  },
+  {
+   "slug": "big-white",
+   "name": "Big White",
+   "areaId": "57",
+   "areaUrl": "https://skimap.org/skiareas/view/57",
+   "primary": {
+    "mapId": "36692",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "21204",
+    "year": "2021"
+   },
+   "confidence": "tag-only",
+   "why": "raster; Big White's own official PDF is likewise text-less. 2026 entry is a master plan.",
+   "replaces_bad_map": "Big White Disc Golf on a satellite photo",
+   "latitude": 49.716,
+   "longitude": -118.936,
+   "region": "British Columbia",
+   "country": "Canada",
+   "country_code": "CA",
+   "difficulty": "Intermediate",
+   "vertical_drop_m": 777,
+   "num_runs": 119,
+   "giveaway_names": [
+    "Kelowna",
+    "Okanagan"
+   ],
+   "description": "Big White near Kelowna is famous for its \"snow ghosts\" — trees entombed in rime — and reliable Okanagan powder."
+  },
+  {
+   "slug": "fernie",
+   "name": "Fernie",
+   "areaId": "30",
+   "areaUrl": "https://skimap.org/skiareas/view/30",
+   "primary": {
+    "mapId": "41906",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "30088",
+    "year": "2024"
+   },
+   "confidence": "content-verified",
+   "why": "PDF text: Polar Peak, Wimp Chutes, 13/30/32/21/4% difficulty split.",
+   "replaces_bad_map": "base-village map with ATM / Bars / Daycare legend",
+   "latitude": 49.463,
+   "longitude": -115.087,
+   "region": "British Columbia",
+   "country": "Canada",
+   "country_code": "CA",
+   "difficulty": "Advanced",
+   "vertical_drop_m": 1082,
+   "num_runs": 145,
+   "giveaway_names": [
+    "Lizard Range",
+    "Elk Valley"
+   ],
+   "description": "Fernie’s five alpine bowls in BC’s Lizard Range routinely collect some of Canada’s deepest resort snowfall."
+  },
+  {
+   "slug": "red-mountain",
+   "name": "Red Mountain",
+   "areaId": "41",
+   "areaUrl": "https://skimap.org/skiareas/view/41",
+   "primary": {
+    "mapId": "36741",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "30096",
+    "year": "2024"
+   },
+   "confidence": "content-verified",
+   "why": "PDF headings read 'TRAIL MAP 2025/26' + LEGEND; Niehues. Artwork rasterised so run names unreadable.",
+   "replaces_bad_map": "village overview with accommodations list",
+   "latitude": 49.104,
+   "longitude": -117.817,
+   "region": "British Columbia",
+   "country": "Canada",
+   "country_code": "CA",
+   "difficulty": "Expert",
+   "vertical_drop_m": 890,
+   "num_runs": 119,
+   "giveaway_names": [
+    "Rossland",
+    "Granite"
+   ],
+   "description": "Red Mountain in Rossland, BC is a freeskiing cult classic where you can ski 360 degrees around Granite Mountain."
+  },
+  {
+   "slug": "bridger-bowl",
+   "name": "Bridger Bowl",
+   "areaId": "375",
+   "areaUrl": "https://skimap.org/skiareas/view/375",
+   "primary": {
+    "mapId": "37947",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "28787",
+    "year": "2023"
+   },
+   "confidence": "content-verified",
+   "why": "PDF text: Summit 8,800ft, Sacajawea, Avalanche Gulch, Ridge transceiver warning.",
+   "replaces_bad_map": "master plan: Planned Lift / Existing SUP Boundary",
+   "latitude": 45.817,
+   "longitude": -110.897,
+   "region": "Montana",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Advanced",
+   "vertical_drop_m": 610,
+   "num_runs": 75,
+   "giveaway_names": [
+    "Bozeman",
+    "Ridge"
+   ],
+   "description": "Bridger Bowl is Bozeman’s nonprofit locals’ mountain, famous for its hike-to Ridge terrain and cold Montana powder."
+  },
+  {
+   "slug": "powder-mountain",
+   "name": "Powder Mountain",
+   "areaId": "228",
+   "areaUrl": "https://skimap.org/skiareas/view/228",
+   "primary": {
+    "mapId": "42540",
+    "year": "2026"
+   },
+   "fallback": {
+    "mapId": "36420",
+    "year": "2025"
+   },
+   "confidence": "content-verified",
+   "why": "PDF text: Hidden Lake Express, Cloud Kicker, Vern's Bowl, Ski Responsibility Code.",
+   "replaces_bad_map": "Salt Lake Tribune newspaper graphic about proposed lifts",
+   "latitude": 41.379,
+   "longitude": -111.781,
+   "region": "Utah",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Intermediate",
+   "vertical_drop_m": 623,
+   "num_runs": 154,
+   "giveaway_names": [
+    "Eden",
+    "Lightning Ridge"
+   ],
+   "description": "Powder Mountain in Utah caps daily ticket sales across one of the largest skiable acreages in North America."
+  },
+  {
+   "slug": "grindelwald",
+   "name": "Grindelwald",
+   "areaId": "1001",
+   "areaUrl": "https://skimap.org/skiareas/view/1001",
+   "primary": {
+    "mapId": "36394",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "32002",
+    "year": "2024"
+   },
+   "confidence": "content-verified",
+   "why": "PDF: Jungfrau piste map season 25/26, Lauberhorn piste 45, Leicht/Mittelschwer/Schwer legend.",
+   "replaces_bad_map": "green summer map with no snow",
+   "latitude": 46.624,
+   "longitude": 8.041,
+   "region": "Bernese Oberland",
+   "country": "Switzerland",
+   "country_code": "CH",
+   "difficulty": "Intermediate",
+   "vertical_drop_m": 1570,
+   "num_runs": 100,
+   "giveaway_names": [
+    "Wengen",
+    "Jungfrau",
+    "Kleine Scheidegg",
+    "Männlichen",
+    "Eiger"
+   ],
+   "description": "Grindelwald skis beneath the Eiger’s north face in the Jungfrau region, linked to Wengen over Kleine Scheidegg."
+  },
+  {
+   "slug": "cortina-d-ampezzo",
+   "name": "Cortina d’Ampezzo",
+   "areaId": "2065",
+   "areaUrl": "https://skimap.org/skiareas/view/2065",
+   "primary": {
+    "mapId": "30158",
+    "year": "2024"
+   },
+   "fallback": {
+    "mapId": "27197",
+    "year": "2023"
+   },
+   "confidence": "content-verified",
+   "why": "PDF: '120 KM OF SLOPES | 35 LIFTS', all six sectors incl. Tofana and Faloria-Cristallo.",
+   "replaces_bad_map": "downhill race-course profile (Women's DH gates)",
+   "latitude": 46.538,
+   "longitude": 12.136,
+   "region": "Veneto",
+   "country": "Italy",
+   "country_code": "IT",
+   "difficulty": "Intermediate",
+   "vertical_drop_m": 1224,
+   "num_runs": 70,
+   "giveaway_names": [
+    "Tofana",
+    "Faloria",
+    "Dolomiti",
+    "Ampezzo"
+   ],
+   "description": "Cortina d’Ampezzo, queen of the Dolomites and 2026 Olympic host, skis beneath the pink-hued Tofane cliffs."
+  },
+  {
+   "slug": "val-d-isere",
+   "name": "Val d’Isère",
+   "areaId": "790",
+   "areaUrl": "https://skimap.org/skiareas/view/790",
+   "primary": {
+    "mapId": "40949",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "30849",
+    "year": "2024"
+   },
+   "confidence": "content-verified",
+   "why": "PDF: full Espace Killy, 300 km pistes, 71 lifts, 23 green/67 blue/41 red/30 black.",
+   "replaces_bad_map": "La Grande Motte single-glacier diagram (Tignes side)",
+   "latitude": 45.449,
+   "longitude": 6.98,
+   "region": "Savoie",
+   "country": "France",
+   "country_code": "FR",
+   "difficulty": "Advanced",
+   "vertical_drop_m": 1900,
+   "num_runs": 79,
+   "giveaway_names": [
+    "Tignes",
+    "Espace Killy",
+    "Bellevarde",
+    "La Daille"
+   ],
+   "description": "Val d’Isère shares the vast, snow-sure Espace Killy with Tignes and bred the legend of Jean-Claude Killy."
+  },
+  {
+   "slug": "brighton",
+   "name": "Brighton",
+   "areaId": "222",
+   "areaUrl": "https://skimap.org/skiareas/view/222",
+   "primary": {
+    "mapId": "36378",
+    "year": "2025"
+   },
+   "fallback": {
+    "mapId": "30374",
+    "year": "2024"
+   },
+   "confidence": "tag-only",
+   "why": "every Brighton map is an image and the two newest exceed 20MB; tagged 'downhill', Niehues. Check it shows Millicent/Evergreen/Great Western/Snake Creek, not just the 22 lit runs.",
+   "replaces_bad_map": "Night Trail Map (only the 22 lit runs)",
+   "latitude": 40.598,
+   "longitude": -111.584,
+   "region": "Utah",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Intermediate",
+   "vertical_drop_m": 533,
+   "num_runs": 66,
+   "giveaway_names": [
+    "Big Cottonwood",
+    "Milly"
+   ],
+   "description": "Brighton is a beloved Utah locals’ hill at the top of Big Cottonwood Canyon, and skis every acre under the lights at night."
+  },
+  {
+   "slug": "stevens-pass",
+   "name": "Stevens Pass",
+   "areaId": "190",
+   "areaUrl": "https://skimap.org/skiareas/view/190",
+   "primary": {
+    "mapId": "30425",
+    "year": "2024"
+   },
+   "fallback": {
+    "mapId": "23744",
+    "year": "2022"
+   },
+   "confidence": "content-verified",
+   "why": "PDF: front side + Mill Valley, 52 runs, 11/54/35% split, Brooks/Skyline/Jupiter Express.",
+   "replaces_bad_map": "Terrain Parks overlay sheet",
+   "latitude": 47.745,
+   "longitude": -121.089,
+   "region": "Washington",
+   "country": "United States",
+   "country_code": "US",
+   "difficulty": "Advanced",
+   "vertical_drop_m": 580,
+   "num_runs": 52,
+   "giveaway_names": [
+    "Skykomish",
+    "Cowboy Mountain"
+   ],
+   "description": "Stevens Pass straddles the Cascade crest east of Seattle, soaking up some of Washington’s heaviest snowfall."
+  }
+ ]
+}

@@ -1,0 +1,924 @@
+{
+  "generated_for": "resortle.com",
+  "source": "skimap.org",
+  "count": 25,
+  "resorts": [
+    {
+      "slug": "solitude",
+      "name": "Solitude",
+      "areaId": "225",
+      "areaUrl": "https://skimap.org/skiareas/view/225",
+      "primary": {
+        "mapId": "36379",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "30561",
+        "year": "2024",
+        "title": ""
+      },
+      "rejected": [
+        "33509 New 2025 Trails (biking summer)",
+        "30562 Village map",
+        "27962 Bike Park",
+        "28571 Disc golf",
+        "14770 Nordic",
+        "14771 Summer"
+      ],
+      "notes": "Typed 'downhill', James Niehues, 2025.",
+      "latitude": 40.62,
+      "longitude": -111.592,
+      "region": "Utah",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Advanced",
+      "vertical_drop_m": 634,
+      "num_runs": 82,
+      "giveaway_names": [
+        "Big Cottonwood",
+        "Honeycomb"
+      ],
+      "description": "Solitude delivers Utah’s famous powder without the crowds, tucked into Big Cottonwood Canyon near Salt Lake City."
+    },
+    {
+      "slug": "grand-targhee",
+      "name": "Grand Targhee",
+      "areaId": "150",
+      "areaUrl": "https://skimap.org/skiareas/view/150",
+      "primary": {
+        "mapId": "35938",
+        "year": "2025",
+        "title": "No more terrain park under dreamcatcher"
+      },
+      "fallback": {
+        "mapId": "29327",
+        "year": "2024",
+        "title": ""
+      },
+      "rejected": [
+        "33922 Summer",
+        "30540 Nordic",
+        "25585 Nordic",
+        "27744 Disc golf",
+        "16542 Master plan"
+      ],
+      "notes": "PDF-verified full winter mountain map (Dreamcatcher, Sacajawea, Shoshone).",
+      "latitude": 43.788,
+      "longitude": -110.958,
+      "region": "Wyoming",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 683,
+      "num_runs": 95,
+      "giveaway_names": [
+        "Driggs",
+        "Teton"
+      ],
+      "description": "Grand Targhee sits on the quiet western side of the Tetons and is renowned for enormous, reliable powder totals."
+    },
+    {
+      "slug": "mt-baker",
+      "name": "Mt. Baker",
+      "areaId": "191",
+      "areaUrl": "https://skimap.org/skiareas/view/191",
+      "primary": {
+        "mapId": "37854",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "30424",
+        "year": "2024",
+        "title": "Color changes"
+      },
+      "rejected": [
+        "40939 2019 village/base"
+      ],
+      "notes": "Nearly all Niehues full-mountain downhill maps. Third option 24787 (2023).",
+      "latitude": 48.857,
+      "longitude": -121.68,
+      "region": "Washington",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Advanced",
+      "vertical_drop_m": 455,
+      "num_runs": 38,
+      "giveaway_names": [
+        "Glacier",
+        "Shuksan"
+      ],
+      "description": "Mt. Baker holds the world-record single-season snowfall and is a freeride mecca in Washington’s North Cascades."
+    },
+    {
+      "slug": "sugar-bowl",
+      "name": "Sugar Bowl",
+      "areaId": "543",
+      "areaUrl": "https://skimap.org/skiareas/view/543",
+      "primary": {
+        "mapId": "42049",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "30583",
+        "year": "2024",
+        "title": ""
+      },
+      "rejected": [
+        "40614 village/base",
+        "27856 Village",
+        "40607 village/base/parking",
+        "40605 village/base/parking"
+      ],
+      "notes": "PDF-verified: Mt. Lincoln, Mt. Disney, Mt. Judah, Crow's Nest.",
+      "latitude": 39.301,
+      "longitude": -120.334,
+      "region": "California",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Advanced",
+      "vertical_drop_m": 457,
+      "num_runs": 103,
+      "giveaway_names": [
+        "Norden",
+        "Donner",
+        "Judah",
+        "Disney"
+      ],
+      "description": "Sugar Bowl is one of California’s oldest resorts, catching huge Sierra storms on Donner Summit."
+    },
+    {
+      "slug": "northstar-california",
+      "name": "Northstar California",
+      "areaId": "531",
+      "areaUrl": "https://skimap.org/skiareas/view/531",
+      "primary": {
+        "mapId": "36907",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "30582",
+        "year": "2024",
+        "title": ""
+      },
+      "rejected": [
+        "33558 Summer",
+        "30140 Village Directory",
+        "30021 Summer",
+        "29702 Lake Tahoe regional",
+        "27843 XC",
+        "16592 Master plan"
+      ],
+      "notes": "Typed 'downhill', Alex Tait, 2025.",
+      "latitude": 39.275,
+      "longitude": -120.121,
+      "region": "California",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 683,
+      "num_runs": 100,
+      "giveaway_names": [
+        "Truckee",
+        "Northstar"
+      ],
+      "description": "Northstar California is Tahoe’s polished family resort, known for immaculate corduroy and tree-lined cruisers near Truckee."
+    },
+    {
+      "slug": "kirkwood",
+      "name": "Kirkwood",
+      "areaId": "537",
+      "areaUrl": "https://skimap.org/skiareas/view/537",
+      "primary": {
+        "mapId": "38415",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "25526",
+        "year": "2023",
+        "title": "23-24 map"
+      },
+      "rejected": [
+        "27840 XC/snowshoe",
+        "29358 Summer",
+        "29702 Lake Tahoe regional",
+        "27839 Disc golf",
+        "7989 Master plan"
+      ],
+      "notes": "Untitled 2025 Niehues downhill map. All 2024 entries non-winter.",
+      "latitude": 38.685,
+      "longitude": -120.065,
+      "region": "California",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Expert",
+      "vertical_drop_m": 610,
+      "num_runs": 86,
+      "giveaway_names": [
+        "Carson Pass"
+      ],
+      "description": "Kirkwood sits high on Carson Pass south of Lake Tahoe, prized for deep snow and serious expert terrain."
+    },
+    {
+      "slug": "sierra-at-tahoe",
+      "name": "Sierra-at-Tahoe",
+      "areaId": "525",
+      "areaUrl": "https://skimap.org/skiareas/view/525",
+      "primary": {
+        "mapId": "36233",
+        "year": "2025",
+        "title": "new pika and skipper trails"
+      },
+      "fallback": {
+        "mapId": "36749",
+        "year": "2025",
+        "title": ""
+      },
+      "rejected": [
+        "29702 Lake Tahoe regional",
+        "27846 Base area",
+        "23770 Caldor fire overlay"
+      ],
+      "notes": "Search needs 'Sierra at Tahoe' (no hyphens). Both 2025 maps by Senan Gorman.",
+      "latitude": 38.804,
+      "longitude": -120.08,
+      "region": "California",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 664,
+      "num_runs": 46,
+      "giveaway_names": [
+        "Twin Bridges",
+        "Tahoe",
+        "Huckleberry"
+      ],
+      "description": "Sierra-at-Tahoe is a laid-back South Lake Tahoe favorite with famed tree skiing and terrain parks."
+    },
+    {
+      "slug": "mount-snow",
+      "name": "Mount Snow",
+      "areaId": "210",
+      "areaUrl": "https://skimap.org/skiareas/view/210",
+      "primary": {
+        "mapId": "36371",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "29713",
+        "year": "2024",
+        "title": "Winter map"
+      },
+      "rejected": [
+        "33887 Summer",
+        "36693 Uphill access",
+        "28012 Summer",
+        "26942 Sunbrook inset",
+        "26941 Carinthia inset",
+        "23837 base area"
+      ],
+      "notes": "VistaMap full-mountain. Area titled 'Mount Snow (Carinthia)' but is the main listing.",
+      "latitude": 42.96,
+      "longitude": -72.921,
+      "region": "Vermont",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 518,
+      "num_runs": 86,
+      "giveaway_names": [
+        "West Dover",
+        "Carinthia"
+      ],
+      "description": "Mount Snow anchors southern Vermont skiing and devotes an entire mountain face, Carinthia, to terrain parks."
+    },
+    {
+      "slug": "bretton-woods",
+      "name": "Bretton Woods",
+      "areaId": "346",
+      "areaUrl": "https://skimap.org/skiareas/view/346",
+      "primary": {
+        "mapId": "35488",
+        "year": "2025",
+        "title": "Bethlehem Express Quad replaced with BEQII; new glade 'Mom Said No'"
+      },
+      "fallback": {
+        "mapId": "30398",
+        "year": "2024",
+        "title": "Small differences"
+      },
+      "rejected": [
+        "28117 Nordic",
+        "28119 Base",
+        "28118 Hiking",
+        "6798 Expansion"
+      ],
+      "notes": "Long caption is a change note, not a different map type.",
+      "latitude": 44.254,
+      "longitude": -71.438,
+      "region": "New Hampshire",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 464,
+      "num_runs": 63,
+      "giveaway_names": [
+        "Mount Washington",
+        "Presidential"
+      ],
+      "description": "Bretton Woods is New Hampshire’s largest ski area, with gentle glades facing the Mount Washington Hotel."
+    },
+    {
+      "slug": "hunter-mountain",
+      "name": "Hunter Mountain",
+      "areaId": "315",
+      "areaUrl": "https://skimap.org/skiareas/view/315",
+      "primary": {
+        "mapId": "36859",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "29901",
+        "year": "2024",
+        "title": ""
+      },
+      "rejected": [
+        "33694 Hiking",
+        "28585 Hiking",
+        "42782 Land Use Plan"
+      ],
+      "notes": "Untitled VistaMap downhill maps.",
+      "latitude": 42.203,
+      "longitude": -74.23,
+      "region": "New York",
+      "country": "United States",
+      "country_code": "US",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 490,
+      "num_runs": 67,
+      "giveaway_names": [
+        "Catskills"
+      ],
+      "description": "Hunter Mountain is the snowmaking pioneer of New York’s Catskills and a longtime weekend escape for New York City skiers."
+    },
+    {
+      "slug": "sun-peaks",
+      "name": "Sun Peaks",
+      "areaId": "36",
+      "areaUrl": "https://skimap.org/skiareas/view/36",
+      "primary": {
+        "mapId": "36376",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "27909",
+        "year": "2024",
+        "title": ""
+      },
+      "rejected": [
+        "36377 West Bowl sector",
+        "29596 West Bowl Express",
+        "33956 Bike",
+        "33957 Hiking",
+        "29680 Nordic",
+        "29681 Village",
+        "29685 Snowshoe",
+        "38825 Master Plan"
+      ],
+      "notes": "Verified: 'Winter Season Nov 22 2025 - Apr 6 2026', 4,440 acres / 144 trails / 13 lifts.",
+      "latitude": 50.884,
+      "longitude": -119.886,
+      "region": "British Columbia",
+      "country": "Canada",
+      "country_code": "CA",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 882,
+      "num_runs": 138,
+      "giveaway_names": [
+        "Kamloops",
+        "Tod Mountain"
+      ],
+      "description": "Sun Peaks is Canada’s second-largest ski area, spreading across three mountains around a ski-through village in British Columbia."
+    },
+    {
+      "slug": "silverstar",
+      "name": "SilverStar",
+      "areaId": "44",
+      "areaUrl": "https://skimap.org/skiareas/view/44",
+      "primary": {
+        "mapId": "36748",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "30060",
+        "year": "2024",
+        "title": ""
+      },
+      "rejected": [
+        "33953 Summer village",
+        "33955 Bike",
+        "33954 Hiking",
+        "28220 Nordic",
+        "28224 Village",
+        "16537 Master plan"
+      ],
+      "notes": "Verified: 'Welcome to SilverStar', Eight Pack Gondola.",
+      "latitude": 50.36,
+      "longitude": -119.061,
+      "region": "British Columbia",
+      "country": "Canada",
+      "country_code": "CA",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 760,
+      "num_runs": 132,
+      "giveaway_names": [
+        "Vernon",
+        "Okanagan"
+      ],
+      "description": "SilverStar’s brightly painted Victorian village sits mid-mountain in British Columbia’s Okanagan, ringed by powder-filled glades."
+    },
+    {
+      "slug": "kicking-horse",
+      "name": "Kicking Horse",
+      "areaId": "40",
+      "areaUrl": "https://skimap.org/skiareas/view/40",
+      "primary": {
+        "mapId": "37138",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "26794",
+        "year": "2023",
+        "title": ""
+      },
+      "rejected": [
+        "28178 Bike park",
+        "28182 Summer village",
+        "28180 Winter village",
+        "28179 Hiking",
+        "28183 Disc golf",
+        "15240 Base area",
+        "17902 Master plan"
+      ],
+      "notes": "Verified: 'WINTER TRAIL MAP', 5 bowls / 120+ trails / 3,486 acres.",
+      "latitude": 51.298,
+      "longitude": -117.048,
+      "region": "British Columbia",
+      "country": "Canada",
+      "country_code": "CA",
+      "difficulty": "Expert",
+      "vertical_drop_m": 1260,
+      "num_runs": 129,
+      "giveaway_names": [
+        "Golden",
+        "Dogtooth"
+      ],
+      "description": "Kicking Horse in Golden, BC serves champagne powder and one of Canada’s biggest verticals from a single giant gondola."
+    },
+    {
+      "slug": "panorama",
+      "name": "Panorama",
+      "areaId": "46",
+      "areaUrl": "https://skimap.org/skiareas/view/46",
+      "primary": {
+        "mapId": "29614",
+        "year": "2024",
+        "title": "New map, but no new trails or lifts"
+      },
+      "fallback": {
+        "mapId": "27471",
+        "year": "2023",
+        "title": "New whitebark pine plantations"
+      },
+      "rejected": [
+        "37899 2025 Nordic-only (newest but not downhill)",
+        "28209 Bike",
+        "28212 Winter village",
+        "19892 Master Plan",
+        "14478 Vradal Panorama NORWAY",
+        "12570 Karpatka Panorama POLAND"
+      ],
+      "notes": "Newest 2025 entry is nordic-only, so 2024 is the newest winter downhill map. Beware same-named areas in Norway/Poland/Japan/Germany.",
+      "latitude": 50.46,
+      "longitude": -116.238,
+      "region": "British Columbia",
+      "country": "Canada",
+      "country_code": "CA",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 1300,
+      "num_runs": 135,
+      "giveaway_names": [
+        "Invermere",
+        "Taynton"
+      ],
+      "description": "Panorama stacks 1,300 metres of top-to-bottom cruising above the Columbia Valley in British Columbia."
+    },
+    {
+      "slug": "mont-sainte-anne",
+      "name": "Mont-Sainte-Anne",
+      "areaId": "87",
+      "areaUrl": "https://skimap.org/skiareas/view/87",
+      "primary": {
+        "mapId": "28195",
+        "year": "2023",
+        "title": "L'Archipel now a blue run, small changes"
+      },
+      "fallback": {
+        "mapId": "20714",
+        "year": "2020",
+        "title": "South (PARTIAL - south face only)"
+      },
+      "rejected": [
+        "41767 2026 lift-replacement plan (proposal)",
+        "28197 Mountain biking",
+        "28198 Hiking",
+        "28196 Nordic",
+        "28201 Base area",
+        "28202 Campground"
+      ],
+      "notes": "Search 'Mont Sainte Anne' not 'Sainte-Anne'. Fallback is a PARTIAL south-face sheet - avoid if possible.",
+      "latitude": 47.076,
+      "longitude": -70.905,
+      "region": "Quebec",
+      "country": "Canada",
+      "country_code": "CA",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 625,
+      "num_runs": 71,
+      "giveaway_names": [
+        "Beaupré",
+        "Québec"
+      ],
+      "description": "Mont-Sainte-Anne’s runs drop toward the St. Lawrence River just east of Québec City, with big night-skiing vertical."
+    },
+    {
+      "slug": "st-moritz",
+      "name": "St. Moritz",
+      "areaId": "1011",
+      "areaUrl": "https://skimap.org/skiareas/view/1011",
+      "primary": {
+        "mapId": "37130",
+        "year": "2025",
+        "title": "Saison 2025/2026"
+      },
+      "fallback": {
+        "mapId": "32172",
+        "year": "2024",
+        "title": "Saison 2024/2025"
+      },
+      "rejected": [
+        "42769 Sommerpanoramakarte",
+        "12811 Corvatsch (different mountain)"
+      ],
+      "notes": "No combined 'St. Moritz' area exists; Corviglia (1011) is St. Moritz's home mountain. Engadin is split into Corviglia / Corvatsch / Diavolezza.",
+      "latitude": 46.498,
+      "longitude": 9.838,
+      "region": "Graubünden",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 1547,
+      "num_runs": 87,
+      "giveaway_names": [
+        "Corviglia",
+        "Engadin",
+        "Corvatsch"
+      ],
+      "description": "St. Moritz, twice an Olympic host, invented winter tourism and still glitters above Switzerland’s sunny Engadin valley."
+    },
+    {
+      "slug": "val-thorens",
+      "name": "Val Thorens",
+      "areaId": "1079",
+      "areaUrl": "https://skimap.org/skiareas/view/1079",
+      "primary": {
+        "mapId": "34993",
+        "year": "2025",
+        "title": "Val Thorens"
+      },
+      "fallback": {
+        "mapId": "29293",
+        "year": "2024",
+        "title": "Val Thorens"
+      },
+      "rejected": [
+        "29295 Biking",
+        "29306 Walking",
+        "29310 Winter footmap",
+        "11242 abandoned piste proposal",
+        "10364 summer skiing"
+      ],
+      "notes": "No standalone area; lives inside Les 3 Vallees (1079). Resort-specific sheet chosen over the whole-domain 34989 so Val Thorens and Courchevel aren't the same image.",
+      "latitude": 45.298,
+      "longitude": 6.58,
+      "region": "Savoie",
+      "country": "France",
+      "country_code": "FR",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 1430,
+      "num_runs": 80,
+      "giveaway_names": [
+        "Trois Vallées",
+        "Orelle",
+        "Caron"
+      ],
+      "description": "Val Thorens is Europe’s highest resort at 2,300 metres, capping the enormous Trois Vallées."
+    },
+    {
+      "slug": "courchevel",
+      "name": "Courchevel",
+      "areaId": "1079",
+      "areaUrl": "https://skimap.org/skiareas/view/1079",
+      "primary": {
+        "mapId": "34990",
+        "year": "2025",
+        "title": "Courchevel"
+      },
+      "fallback": {
+        "mapId": "29290",
+        "year": "2024",
+        "title": "Courchevel"
+      },
+      "rejected": [
+        "29296 Biking at Courchevel",
+        "29307 Hiking in Courchevel",
+        "19963 test"
+      ],
+      "notes": "Same Les 3 Vallees area page as Val Thorens; resort-specific sector sheet.",
+      "latitude": 45.415,
+      "longitude": 6.634,
+      "region": "Savoie",
+      "country": "France",
+      "country_code": "FR",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 1445,
+      "num_runs": 102,
+      "giveaway_names": [
+        "Trois Vallées",
+        "La Tania",
+        "Saulire"
+      ],
+      "description": "Courchevel’s perfectly groomed valleys anchor the Trois Vallées, the largest linked ski area in the world."
+    },
+    {
+      "slug": "val-gardena",
+      "name": "Val Gardena",
+      "areaId": "2095",
+      "areaUrl": "https://skimap.org/skiareas/view/2095",
+      "primary": {
+        "mapId": "37723",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "30147",
+        "year": "2024",
+        "title": ""
+      },
+      "rejected": [
+        "21386 Alpe di Siusi (adjacent sector)",
+        "29707 Sellaronda circuit diagram"
+      ],
+      "notes": "Verified: 181 km slopes / 79 lifts, Saslong, Ciampinoi. Both entries carry a 2024-2025 season stamp - possibly the same map uploaded twice.",
+      "latitude": 46.556,
+      "longitude": 11.717,
+      "region": "South Tyrol",
+      "country": "Italy",
+      "country_code": "IT",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 1290,
+      "num_runs": 79,
+      "giveaway_names": [
+        "Sellaronda",
+        "Ortisei",
+        "Selva",
+        "Gröden",
+        "Ciampinoi"
+      ],
+      "description": "Val Gardena links into the Sellaronda circuit around the Sella massif, in the heart of the Dolomiti Superski."
+    },
+    {
+      "slug": "cervinia",
+      "name": "Cervinia",
+      "areaId": "987",
+      "areaUrl": "https://skimap.org/skiareas/view/987",
+      "primary": {
+        "mapId": "36046",
+        "year": "2025",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "24846",
+        "year": "2023",
+        "title": "Zermatt-Cervinia-Valtournenche"
+      },
+      "rejected": [
+        "36047 Zermatt WINTERWEGE hiking",
+        "31641 .kml geodata not an image",
+        "20912 Summer",
+        "18075 Summer glacier",
+        "30850 mixed Winter & Summer"
+      ],
+      "notes": "WARNING: no Cervinia-only page exists - this is the combined Matterhorn map covering Zermatt too, and Zermatt (code 1104) is already in the game. Review before shipping.",
+      "latitude": 45.936,
+      "longitude": 7.63,
+      "region": "Aosta Valley",
+      "country": "Italy",
+      "country_code": "IT",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 1350,
+      "num_runs": 72,
+      "giveaway_names": [
+        "Breuil",
+        "Plateau Rosa",
+        "Valtournenche"
+      ],
+      "description": "Cervinia’s broad, high-altitude pistes run beneath the Italian face of the Matterhorn, linked over the border to Zermatt."
+    },
+    {
+      "slug": "livigno",
+      "name": "Livigno",
+      "areaId": "2070",
+      "areaUrl": "https://skimap.org/skiareas/view/2070",
+      "primary": {
+        "mapId": "36040",
+        "year": "2024",
+        "title": "added by Silas"
+      },
+      "fallback": {
+        "mapId": "23325",
+        "year": "2022",
+        "title": ""
+      },
+      "rejected": [
+        "21158 combined downhill+nordic (older)"
+      ],
+      "notes": "Area page 403s on the plain URL; use ?page=1. Verified: '115 km lunghezza totale piste'.",
+      "latitude": 46.539,
+      "longitude": 10.137,
+      "region": "Lombardy",
+      "country": "Italy",
+      "country_code": "IT",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 1085,
+      "num_runs": 78,
+      "giveaway_names": [
+        "Mottolino",
+        "Carosello"
+      ],
+      "description": "Livigno is a duty-free village deep in the Italian Alps, prized for its snow record and freestyle parks."
+    },
+    {
+      "slug": "happo-one",
+      "name": "Happo-One",
+      "areaId": "1601",
+      "areaUrl": "https://skimap.org/skiareas/view/1601",
+      "primary": {
+        "mapId": "39722",
+        "year": "2025",
+        "title": "English legend"
+      },
+      "fallback": {
+        "mapId": "41145",
+        "year": "2025",
+        "title": "Japanese version"
+      },
+      "rejected": [
+        "11875 multi-resort overview",
+        "22528 multi-resort overview"
+      ],
+      "notes": "SWAPPED from the agent's pick: 39722 has the English legend (Extreme Terrain / Most Difficult, runs 1-1..4-5) so the English OCR scrubber can actually find the names. 41145 is the Japanese sheet.",
+      "latitude": 36.698,
+      "longitude": 137.832,
+      "region": "Nagano",
+      "country": "Japan",
+      "country_code": "JP",
+      "difficulty": "Advanced",
+      "vertical_drop_m": 1071,
+      "num_runs": 52,
+      "giveaway_names": [
+        "Hakuba",
+        "Happo"
+      ],
+      "description": "Happo-One is the flagship of Japan’s Hakuba Valley and hosted the downhill races of the 1998 Nagano Olympics."
+    },
+    {
+      "slug": "thredbo",
+      "name": "Thredbo",
+      "areaId": "1121",
+      "areaUrl": "https://skimap.org/skiareas/view/1121",
+      "primary": {
+        "mapId": "42368",
+        "year": "2026",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "33373",
+        "year": "2025",
+        "title": "Plenty of name changes"
+      },
+      "rejected": [
+        "36607 Summer MTB",
+        "43005 Walks & Hikes",
+        "27717 Village",
+        "27716 Friday Flat beginner sector",
+        "32645 Ski Touring",
+        "29357 Niehues village map"
+      ],
+      "notes": "Verified: Supertrail, World Cup, Cruiser Traverse.",
+      "latitude": -36.504,
+      "longitude": 148.304,
+      "region": "New South Wales",
+      "country": "Australia",
+      "country_code": "AU",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 672,
+      "num_runs": 53,
+      "giveaway_names": [
+        "Kosciuszko",
+        "Jindabyne",
+        "Crackenback"
+      ],
+      "description": "Thredbo has Australia’s longest runs and greatest vertical, tucked under Mount Kosciuszko in the Snowy Mountains."
+    },
+    {
+      "slug": "mt-buller",
+      "name": "Mt Buller",
+      "areaId": "1168",
+      "areaUrl": "https://skimap.org/skiareas/view/1168",
+      "primary": {
+        "mapId": "42489",
+        "year": "2026",
+        "title": "James Niehues"
+      },
+      "fallback": {
+        "mapId": "34264",
+        "year": "2025",
+        "title": "Extremely minor color changes"
+      },
+      "rejected": [
+        "42490 Village Map",
+        "32673 Bike",
+        "32672 Hiking",
+        "29317 Summer village",
+        "40298 Northern Slopes sector",
+        "40296 Southern Slopes sector"
+      ],
+      "notes": "Verified: ELEVATION 1805 M, ABOM Express / Bourke St Express.",
+      "latitude": -37.146,
+      "longitude": 146.438,
+      "region": "Victoria",
+      "country": "Australia",
+      "country_code": "AU",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 400,
+      "num_runs": 80,
+      "giveaway_names": [
+        "Mansfield"
+      ],
+      "description": "Mt Buller is Melbourne’s closest major snow resort, wrapping lifts all the way around its summit cone."
+    },
+    {
+      "slug": "mt-hutt",
+      "name": "Mt Hutt",
+      "areaId": "1107",
+      "areaUrl": "https://skimap.org/skiareas/view/1107",
+      "primary": {
+        "mapId": "42501",
+        "year": "2026",
+        "title": ""
+      },
+      "fallback": {
+        "mapId": "34268",
+        "year": "2025",
+        "title": ""
+      },
+      "rejected": [
+        "25229 1985 brochure scan"
+      ],
+      "notes": "'village / base' in the caption are skimap.org type tags, not the subject - PDF confirms full-mountain map (International Express, Morning Glory, Highway 72).",
+      "latitude": -43.474,
+      "longitude": 171.53,
+      "region": "Canterbury",
+      "country": "New Zealand",
+      "country_code": "NZ",
+      "difficulty": "Intermediate",
+      "vertical_drop_m": 683,
+      "num_runs": 40,
+      "giveaway_names": [
+        "Methven",
+        "Canterbury"
+      ],
+      "description": "Mt Hutt rises starkly from the Canterbury Plains and is regularly voted New Zealand’s best ski resort."
+    }
+  ]
+}

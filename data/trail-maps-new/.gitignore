@@ -1,0 +1,9 @@
+# Downloaded + derived map images: large, and copyrighted artwork.
+# Same policy as data/skimap/ and data/trail-maps/originals/.
+raw/
+originals/
+scrubbed/
+previews/
+fetch-report.json
+prepare-report.json
+leaks.json

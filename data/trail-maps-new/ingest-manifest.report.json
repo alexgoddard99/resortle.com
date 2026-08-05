@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Baqueira Beret",
+    "id": 134,
+    "code": 1134,
+    "image": "1134.jpeg",
+    "bytes": 375180
+  },
+  {
+    "name": "Cardrona",
+    "id": 135,
+    "code": 1135,
+    "image": "1135.jpeg",
+    "bytes": 519370
+  },
+  {
+    "name": "Engelberg",
+    "id": 136,
+    "code": 1136,
+    "image": "1136.jpeg",
+    "bytes": 641129
+  },
+  {
+    "name": "Ischgl",
+    "id": 137,
+    "code": 1137,
+    "image": "1137.jpeg",
+    "bytes": 501055
+  },
+  {
+    "name": "Kitzbühel",
+    "id": 138,
+    "code": 1138,
+    "image": "1138.jpeg",
+    "bytes": 773975
+  },
+  {
+    "name": "Laax",
+    "id": 139,
+    "code": 1139,
+    "image": "1139.jpeg",
+    "bytes": 523427
+  },
+  {
+    "name": "Portillo",
+    "id": 140,
+    "code": 1140,
+    "image": "1140.jpeg",
+    "bytes": 330047
+  },
+  {
+    "name": "Saalbach",
+    "id": 141,
+    "code": 1141,
+    "image": "1141.jpeg",
+    "bytes": 681251
+  },
+  {
+    "name": "The Remarkables",
+    "id": 142,
+    "code": 1142,
+    "image": "1142.jpeg",
+    "bytes": 287878
+  },
+  {
+    "name": "Treble Cone",
+    "id": 143,
+    "code": 1143,
+    "image": "1143.jpeg",
+    "bytes": 381115
+  },
+  {
+    "name": "Verbier",
+    "id": 144,
+    "code": 1144,
+    "image": "1144.jpeg",
+    "bytes": 430396
+  }
+]
