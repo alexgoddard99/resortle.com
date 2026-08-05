@@ -101,9 +101,12 @@
   wrap.style.display = 'flex';
 
   function localStats() {
-    const results = Object.values(localResults());
+    const all = localResults();
+    const results = Object.values(all);
     const won = results.filter((r) => r.won).length;
-    return { played: results.length, won };
+    const utcToday = new Date().toISOString().slice(0, 10);
+    const today = Object.keys(all).filter((id) => id.startsWith(utcToday)).length;
+    return { played: results.length, won, today };
   }
 
   function renderUser(user) {
@@ -115,7 +118,7 @@
       const stats = localStats();
       menu.innerHTML = `
         <div class="auth-menu-name">${user.displayName || user.email || ''}</div>
-        <div class="auth-menu-stats">Played ${stats.played} · Won ${stats.won}</div>
+        <div class="auth-menu-stats">Today ${stats.today} · All-time ${stats.played} played, ${stats.won} won</div>
         <button id="auth-signout" class="auth-menu-signout">Sign out</button>`;
       menu.querySelector('#auth-signout').addEventListener('click', async () => {
         menu.classList.remove('open');
