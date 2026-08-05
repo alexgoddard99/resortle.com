@@ -79,12 +79,13 @@
     const count = dist[bucket];
     const row = document.createElement('div');
     row.className = 'dist-row';
-    const pct = Math.max((count / maxCount) * 100, count > 0 ? 10 : 0);
+    // Zero rows keep a stub bar on the shared track so the chart stays aligned
+    const pct = Math.max((count / maxCount) * 100, 9);
+    const cls = count === 0 ? ' dist-bar-zero' : (bucket === 'X' ? ' dist-bar-loss' : '');
     row.innerHTML = `
       <div class="dist-bucket">${bucket}</div>
       <div class="dist-bar-track">
-        <div class="dist-bar${bucket === 'X' ? ' dist-bar-loss' : ''}${count === 0 ? ' dist-bar-zero' : ''}"
-             style="width: ${count === 0 ? 'auto' : pct + '%'}">${count}</div>
+        <div class="dist-bar${cls}" style="width: ${count === 0 ? '32px' : pct + '%'}">${count}</div>
       </div>`;
     distEl.appendChild(row);
   }

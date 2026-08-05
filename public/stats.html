@@ -36,28 +36,34 @@
         </div>
     </nav>
     <div class="container">
-        <h1>Your Stats</h1>
-        <div id="stats-signin-hint" style="display: none;">
-            These stats live in this browser. <strong>Sign in</strong> (top right) to
-            sync them to your account and see them on any device.
-        </div>
-        <div id="stats-empty" style="display: none;">
-            No finished games yet — <a href="index.html">play today's puzzles</a> and
-            check back!
-        </div>
-        <div id="stats-body" style="display: none;">
-            <div class="stats-cards">
-                <div class="stats-card"><div class="stats-num" id="stat-streak">0</div><div class="stats-label">Day streak</div></div>
-                <div class="stats-card"><div class="stats-num" id="stat-max-streak">0</div><div class="stats-label">Best streak</div></div>
-                <div class="stats-card"><div class="stats-num" id="stat-played">0</div><div class="stats-label">Games played</div></div>
-                <div class="stats-card"><div class="stats-num" id="stat-winpct">0%</div><div class="stats-label">Win rate</div></div>
+        <div class="stats-wrap">
+            <h1 class="stats-title">Your Stats</h1>
+            <div id="stats-signin-hint" style="display: none;">
+                These stats live in this browser. <strong>Sign in</strong> (top right) to
+                sync them to your account and see them on any device.
             </div>
-            <h2>Guess distribution</h2>
-            <p class="stats-note">How many guesses your wins took (X = not solved).</p>
-            <div id="guess-dist"></div>
-            <h2>By day</h2>
-            <p class="stats-note">Days are UTC — one set of puzzles per day. ✓ shows guesses used.</p>
-            <div id="day-list"></div>
+            <div id="stats-empty" style="display: none;">
+                No finished games yet — <a href="index.html">play today's puzzles</a> and
+                check back!
+            </div>
+            <div id="stats-body" style="display: none;">
+                <div class="stats-cards">
+                    <div class="stats-card"><div class="stats-num" id="stat-streak">0</div><div class="stats-label">Day streak</div></div>
+                    <div class="stats-card"><div class="stats-num" id="stat-max-streak">0</div><div class="stats-label">Best streak</div></div>
+                    <div class="stats-card"><div class="stats-num" id="stat-played">0</div><div class="stats-label">Played</div></div>
+                    <div class="stats-card"><div class="stats-num" id="stat-winpct">0%</div><div class="stats-label">Win rate</div></div>
+                </div>
+                <div class="stats-section">
+                    <h2 class="stats-section-title">Guess Distribution</h2>
+                    <p class="stats-note">How many guesses your wins took · X = not solved</p>
+                    <div id="guess-dist"></div>
+                </div>
+                <div class="stats-section">
+                    <h2 class="stats-section-title">By Day</h2>
+                    <p class="stats-note">Days roll over at midnight UTC, same as the puzzles · ✓ shows guesses used</p>
+                    <div id="day-list"></div>
+                </div>
+            </div>
         </div>
     </div>
     <script src="stats.js"></script>
