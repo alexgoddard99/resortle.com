@@ -870,3 +870,99 @@ svg {
     height: 40px;
     display: block;
 }
+
+/* Account (Google sign-in) in navbar */
+#navbar-auth {
+    display: flex;
+    align-items: center;
+    margin-left: 5px;
+}
+
+.auth-btn {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 14px;
+    border: 1px solid #dadce0;
+    border-radius: 20px;
+    background-color: white;
+    color: #333;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.auth-btn:hover {
+    background-color: #f8f9fa;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+#auth-user {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+#auth-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid #dadce0;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+#auth-avatar:hover {
+    border-color: #3498db;
+}
+
+#auth-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    min-width: 200px;
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 12px;
+    z-index: 100;
+}
+
+#auth-menu.open {
+    display: block;
+}
+
+.auth-menu-name {
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.auth-menu-stats {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.auth-menu-signout {
+    width: 100%;
+    padding: 6px 0;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    background-color: white;
+    color: #333;
+    font-size: 13px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.auth-menu-signout:hover {
+    background-color: #f8f9fa;
+}

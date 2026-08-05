@@ -640,7 +640,7 @@ async function endGame(game, correctResortName) {
   }
 
   // Persist the result (legacy-compatible shape plus full guesses for re-rendering)
-  localStorage.setItem(resultKey(game.game), JSON.stringify({
+  const finishedResult = {
     date: todaysDate,
     game: game.game,
     attempts: game.attempts.length,
@@ -649,8 +649,12 @@ async function endGame(game, correctResortName) {
     targetResortName: game.targetName,
     targetCountryCode: game.targetCountryCode,
     guesses: game.attempts
-  }));
+  };
+  localStorage.setItem(resultKey(game.game), JSON.stringify(finishedResult));
   localStorage.removeItem(progressKey(game.game));
+  // Mirror to the signed-in user's cloud results (no-op when signed out or
+  // Firebase isn't configured)
+  window.resortleCloud?.saveResult(todaysDate, game.game, finishedResult);
 
   if (allGamesComplete() && todaysDate === realToday) {
     // Kept for any stale-cached old frontend that still reads this key
