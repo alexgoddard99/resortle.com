@@ -93,7 +93,10 @@
   // ---------- navbar UI ----------
 
   const wrap = document.getElementById('navbar-auth');
+  const signinWrap = document.getElementById('signin-wrap');
   const signinBtn = document.getElementById('auth-signin');
+  const signinMenu = document.getElementById('signin-menu');
+  const googleBtn = document.getElementById('auth-google');
   const userBox = document.getElementById('auth-user');
   const avatar = document.getElementById('auth-avatar');
   const menu = document.getElementById('auth-menu');
@@ -114,7 +117,7 @@
     const statsHint = document.getElementById('stats-signin-hint');
     if (statsHint) statsHint.style.display = user ? 'none' : 'block';
     if (user) {
-      signinBtn.style.display = 'none';
+      signinWrap.style.display = 'none';
       userBox.style.display = 'flex';
       avatar.src = user.photoURL || 'images/snowflake.svg';
       avatar.referrerPolicy = 'no-referrer';
@@ -129,13 +132,21 @@
         await signOut(auth);
       });
     } else {
-      signinBtn.style.display = 'flex';
+      signinWrap.style.display = 'block';
       userBox.style.display = 'none';
       menu.classList.remove('open');
     }
   }
 
-  signinBtn.addEventListener('click', async () => {
+  // Desktop reveals the provider menu on hover (CSS); this click toggle is
+  // for touch devices, where hover doesn't exist.
+  signinBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    signinMenu.classList.toggle('open');
+  });
+
+  googleBtn.addEventListener('click', async () => {
+    signinMenu.classList.remove('open');
     try {
       await signInWithPopup(auth, new GoogleAuthProvider());
     } catch (e) {
@@ -149,7 +160,10 @@
     e.stopPropagation();
     menu.classList.toggle('open');
   });
-  document.addEventListener('click', () => menu.classList.remove('open'));
+  document.addEventListener('click', () => {
+    menu.classList.remove('open');
+    signinMenu.classList.remove('open');
+  });
 
   onAuthStateChanged(auth, async (user) => {
     renderUser(user);
