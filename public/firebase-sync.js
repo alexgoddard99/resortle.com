@@ -149,6 +149,9 @@
     signinMenu.classList.remove('open');
     try {
       await signInWithPopup(auth, new GoogleAuthProvider());
+      if (typeof gtag === 'function') {
+        gtag('event', 'login', { method: 'google' });
+      }
     } catch (e) {
       if (e.code !== 'auth/popup-closed-by-user' && e.code !== 'auth/cancelled-popup-request') {
         console.error('[resortle] sign-in failed:', e);
@@ -166,6 +169,11 @@
   });
 
   onAuthStateChanged(auth, async (user) => {
+    // Lets GA4 segment every event by signed-in status (register `signed_in`
+    // as a user-scoped custom dimension in GA4 admin to use it in reports)
+    if (typeof gtag === 'function') {
+      gtag('set', 'user_properties', { signed_in: user ? 'yes' : 'no' });
+    }
     renderUser(user);
     if (!user) return;
     try {
