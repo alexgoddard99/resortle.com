@@ -1,0 +1,9 @@
+# Never needed by the Vercel deployment (frontend is static, API/images are
+# served by the Cloudflare worker + R2). Without these exclusions the legacy
+# api/index.js function bundle exceeds Vercel's 250MB limit.
+data/trail-maps/originals
+data/trail-maps-new
+data/skimap
+scripts
+cloudflare
+.claude
