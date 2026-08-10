@@ -1357,3 +1357,78 @@ svg {
         display: none;
     }
 }
+
+/* Privacy policy page + discreet site footer */
+#site-footer {
+    text-align: center;
+    padding: 20px 0 26px;
+    font-size: 12px;
+}
+
+#site-footer a {
+    color: #a6aeb6;
+    text-decoration: none;
+}
+
+#site-footer a:hover {
+    color: #6b7681;
+    text-decoration: underline;
+}
+
+.policy-wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 6px 0 14px;
+    line-height: 1.65;
+    color: #333;
+}
+
+.policy-wrap h1 {
+    text-align: center;
+    font-size: 26px;
+    color: #2c3e50;
+    margin: 12px 0 2px;
+}
+
+.policy-updated {
+    text-align: center;
+    font-size: 13px;
+    color: #8a94a0;
+    margin-bottom: 26px;
+}
+
+.policy-wrap h2 {
+    font-size: 18px;
+    color: #2c3e50;
+    margin: 30px 0 8px;
+}
+
+.policy-wrap h3 {
+    font-size: 15px;
+    color: #2c3e50;
+    margin: 18px 0 6px;
+}
+
+.policy-wrap p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.policy-wrap ul {
+    font-size: 14px;
+    padding-left: 22px;
+    margin-bottom: 10px;
+}
+
+.policy-wrap li {
+    margin-bottom: 6px;
+}
+
+.policy-wrap a {
+    color: #3498db;
+}
+
+.policy-contact {
+    font-weight: bold;
+    color: #c0392b;
+}
