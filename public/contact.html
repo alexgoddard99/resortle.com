@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Resortle</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="images/snowflake.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H9N3QT770N"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-H9N3QT770N');
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <a href="index.html"><img src="images/logo.png" alt="Resortle" class="logo-img"></a>
+        </div>
+        <div class="navbar-links">
+            <a href="index.html" id="nav-play">Play</a>
+            <a href="index.html?archive=1" id="nav-archive">Archive</a>
+            <a href="how-to-play.html">How to Play</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="contact-wrap">
+            <h1>Contact</h1>
+            <p class="contact-sub">Questions, feedback, or a privacy request — send us a note.</p>
+            <form id="contact-form">
+                <label for="cf-name">Name</label>
+                <input type="text" id="cf-name" name="name" required maxlength="100" autocomplete="name">
+                <label for="cf-email">Email</label>
+                <input type="email" id="cf-email" name="email" required maxlength="200" autocomplete="email">
+                <label for="cf-topic">Topic</label>
+                <select id="cf-topic" name="topic">
+                    <option>General question</option>
+                    <option>Feedback / bug report</option>
+                    <option>Data access request</option>
+                    <option>Data deletion request</option>
+                </select>
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" required maxlength="4000" rows="6"></textarea>
+                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                <button type="submit" id="cf-submit">Send</button>
+            </form>
+            <div id="cf-status" role="status"></div>
+        </div>
+    </div>
+    <div id="site-footer">
+        <a href="privacy.html">Privacy Policy</a>
+        <span class="footer-sep">&middot;</span>
+        <a href="contact.html">Contact</a>
+    </div>
+    <script>
+    (function () {
+      const form = document.getElementById('contact-form');
+      const status = document.getElementById('cf-status');
+      const submitBtn = document.getElementById('cf-submit');
+      // Relay endpoint (FormSubmit) — address assembled at runtime to keep it
+      // out of the static HTML that email scrapers crawl.
+      const relay = 'https://formsubmit.co/ajax/' + atob('YWdvZGRhcmQyNTZAZ21haWwuY29t');
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (form._honey.value) return; // bot filled the honeypot
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+        status.textContent = '';
+        try {
+          const res = await fetch(relay, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+              name: form.name.value,
+              email: form.email.value,
+              topic: form.topic.value,
+              message: form.message.value,
+              _subject: 'Resortle contact: ' + form.topic.value,
+              _template: 'table',
+            }),
+          });
+          if (!res.ok) throw new Error('relay error ' + res.status);
+          form.style.display = 'none';
+          status.className = 'ok';
+          status.textContent = 'Thanks — your message has been sent.';
+        } catch (err) {
+          console.error('contact form error:', err);
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send';
+          status.className = 'err';
+          status.textContent = 'Something went wrong sending your message. Please try again in a minute.';
+        }
+      });
+    })();
+    </script>
+</body>
+</html>
