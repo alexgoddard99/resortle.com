@@ -1533,3 +1533,34 @@ svg {
     color: #c8cdd2;
     margin: 0 6px;
 }
+
+/* Sidebar ad rail: real >=300px-wide element for Journey's sidebar units
+   (their config targets #sidebar-right). Hidden below 1200px so mobile and
+   tablet layouts are untouched; the rail stretches to the game column's
+   height so their sticky sidebar_btf unit has room to travel. */
+#page-layout {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 24px;
+}
+
+#page-layout #game {
+    margin-left: 0;
+    margin-right: 0;
+    flex: 0 1 800px;
+    min-width: 0;
+}
+
+#sidebar-right {
+    display: none;
+}
+
+@media (min-width: 1200px) {
+    #sidebar-right {
+        display: block;
+        width: 336px;
+        flex-shrink: 0;
+        margin: 20px 0;
+    }
+}
