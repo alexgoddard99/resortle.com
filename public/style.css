@@ -1558,12 +1558,19 @@ svg {
     display: none;
 }
 
-/* 800px game + 2x300px rails + gaps = 1448px minimum */
-@media (min-width: 1460px) {
+/* Journey requires the sidebar visible by 1280px, so on mid-size screens
+   the game column cedes width (down to ~630px, still comfortably playable)
+   to keep 300px rails on both sides with the game dead-center. */
+@media (min-width: 1280px) {
     .side-rail {
         display: block;
-        flex: 1 1 0;
+        flex: 1 1 300px;
+        min-width: 300px;
         max-width: 336px;
         margin: 20px 0;
+    }
+    #page-layout #game {
+        flex: 1 1 800px;
+        max-width: 800px;
     }
 }
