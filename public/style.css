@@ -1534,10 +1534,12 @@ svg {
     margin: 0 6px;
 }
 
-/* Sidebar ad rail: real >=300px-wide element for Journey's sidebar units
-   (their config targets #sidebar-right). Hidden below 1200px so mobile and
-   tablet layouts are untouched; the rail stretches to the game column's
-   height so their sticky sidebar_btf unit has room to travel. */
+/* Sidebar ad rail for Journey's sidebar units (their config targets
+   #sidebar-right). Symmetric side columns keep the game dead-center at
+   every width; the rails only render when BOTH sides have >=300px of
+   real room (Journey's minimum sidebar width), so laptops and mobile
+   keep the plain centered layout. The right rail stretches to the game
+   column's height so their sticky sidebar_btf unit has room to travel. */
 #page-layout {
     display: flex;
     justify-content: center;
@@ -1552,15 +1554,16 @@ svg {
     min-width: 0;
 }
 
-#sidebar-right {
+.side-rail {
     display: none;
 }
 
-@media (min-width: 1200px) {
-    #sidebar-right {
+/* 800px game + 2x300px rails + gaps = 1448px minimum */
+@media (min-width: 1460px) {
+    .side-rail {
         display: block;
-        width: 336px;
-        flex-shrink: 0;
+        flex: 1 1 0;
+        max-width: 336px;
         margin: 20px 0;
     }
 }
