@@ -777,10 +777,49 @@ svg {
 }
 
 /* Search hint below the guess bar */
+#tip-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: -4px 0 10px 0;
+}
+
 #search-tip {
     font-size: 12px;
     color: #999;
-    margin: -4px 0 10px 2px;
+    margin-left: 2px;
+}
+
+/* km / mi switch for the distance column */
+#unit-toggle {
+    display: flex;
+    flex-shrink: 0;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: white;
+}
+
+#unit-toggle .unit-option {
+    appearance: none;
+    border: none;
+    background: none;
+    padding: 3px 11px;
+    font-size: 12px;
+    color: #777;
+    cursor: pointer;
+    line-height: 1.6;
+    transition: all 0.15s ease;
+}
+
+#unit-toggle .unit-option:hover {
+    color: #3498db;
+}
+
+#unit-toggle .unit-option.active {
+    background-color: #3498db;
+    color: white;
 }
 
 /* Muted region/country context in guess dropdown */

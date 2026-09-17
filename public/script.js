@@ -52,6 +52,39 @@ function migrateLegacyResult() {
   }
 }
 
+// ==================== Distance units ====================
+
+// Distances come back from the API in whole km; the player can flip the whole
+// board to miles. Preference is per-browser and persists across days.
+const UNITS_KEY = 'resortle_units';
+let distanceUnit = localStorage.getItem(UNITS_KEY) === 'mi' ? 'mi' : 'km';
+
+function formatDistance(km) {
+  const value = Number(km) || 0;
+  return distanceUnit === 'mi'
+    ? `${Math.round(value * 0.621371)} mi`
+    : `${value} km`;
+}
+
+// Re-label every distance already on the board (guesses keep their km in
+// data-km so switching units never needs a re-fetch).
+function refreshDistanceLabels() {
+  document.querySelectorAll('.distance[data-km]').forEach(el => {
+    el.textContent = formatDistance(el.dataset.km);
+  });
+}
+
+function setDistanceUnit(unit) {
+  distanceUnit = unit === 'mi' ? 'mi' : 'km';
+  localStorage.setItem(UNITS_KEY, distanceUnit);
+  document.querySelectorAll('#unit-toggle .unit-option').forEach(btn => {
+    const active = btn.dataset.unit === distanceUnit;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+  refreshDistanceLabels();
+}
+
 // ==================== GA4 Tracking ====================
 
 function trackGameStart(targetCode, gameNum) {
@@ -516,7 +549,7 @@ function addGuessToUI(attempt, index, animate = true) {
       <span>${attempt.resort.name}</span>
     </div>
     <div class="guess-info">
-      <span class="distance">${attempt.correct ? '0' : attempt.distance} km</span>
+      <span class="distance" data-km="${attempt.correct ? 0 : attempt.distance}">${formatDistance(attempt.correct ? 0 : attempt.distance)}</span>
       <div class="direction">${getDirectionArrow(attempt.direction)}</div>
       <div class="similarity">
         <div class="similarity-grid">
@@ -924,10 +957,21 @@ function createGameUI() {
 
   if (gameElement && guessesElement) {
     gameElement.insertBefore(guessForm, guessesElement);
-    const searchTip = document.createElement('div');
-    searchTip.id = 'search-tip';
-    searchTip.textContent = 'Tip: type a country or state — like “Switzerland” or “Colorado” — to see every resort there.';
-    gameElement.insertBefore(searchTip, guessesElement);
+    const tipRow = document.createElement('div');
+    tipRow.id = 'tip-row';
+    tipRow.innerHTML = `
+      <div id="search-tip">Tip: type a country or state — like “Switzerland” or “Colorado” — to see every resort there.</div>
+      <div id="unit-toggle" role="group" aria-label="Distance units">
+        <button type="button" class="unit-option" data-unit="km">km</button>
+        <button type="button" class="unit-option" data-unit="mi">mi</button>
+      </div>
+    `;
+    gameElement.insertBefore(tipRow, guessesElement);
+
+    tipRow.querySelectorAll('.unit-option').forEach(btn => {
+      btn.addEventListener('click', () => setDistanceUnit(btn.dataset.unit));
+    });
+    setDistanceUnit(distanceUnit);
   } else {
     console.error("Required elements not found");
   }
