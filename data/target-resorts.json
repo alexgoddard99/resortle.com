@@ -1066,6 +1066,104 @@
         "Suisse",
         "Martigny"
       ]
+    },
+    {
+      "id": 145,
+      "name": "Courchevel",
+      "code": 1145,
+      "latitude": 45.415,
+      "longitude": 6.634,
+      "difficulty": "Intermediate",
+      "region": "Savoie",
+      "country_code": "FR",
+      "country": "France",
+      "vertical_drop_m": 1445,
+      "num_runs": 102,
+      "description": "Courchevel’s perfectly groomed valleys anchor the Trois Vallées, the largest linked ski area in the world.",
+      "giveaway_names": [
+        "Trois Vallées",
+        "La Tania",
+        "Saulire"
+      ]
+    },
+    {
+      "id": 146,
+      "name": "Val Gardena",
+      "code": 1146,
+      "latitude": 46.556,
+      "longitude": 11.717,
+      "difficulty": "Intermediate",
+      "region": "South Tyrol",
+      "country_code": "IT",
+      "country": "Italy",
+      "vertical_drop_m": 1290,
+      "num_runs": 79,
+      "description": "Val Gardena links into the Sellaronda circuit around the Sella massif, in the heart of the Dolomiti Superski.",
+      "giveaway_names": [
+        "Sellaronda",
+        "Ortisei",
+        "Selva",
+        "Gröden",
+        "Ciampinoi"
+      ]
+    },
+    {
+      "id": 147,
+      "name": "Le Massif",
+      "code": 1147,
+      "latitude": 47.283,
+      "longitude": -70.572,
+      "difficulty": "Intermediate",
+      "region": "Quebec",
+      "country_code": "CA",
+      "country": "Canada",
+      "vertical_drop_m": 770,
+      "num_runs": 53,
+      "description": "Le Massif drops toward the frozen St. Lawrence in Quebec's Charlevoix region, with the biggest vertical east of the Rockies.",
+      "giveaway_names": [
+        "Le Massif",
+        "Massif",
+        "Charlevoix",
+        "Petite-Rivière",
+        "Petite Riviere",
+        "Baie-Saint-Paul",
+        "Club Med",
+        "Québec",
+        "Saint-Laurent",
+        "Brise-Glace",
+        "Grande Pointe",
+        "Batture"
+      ]
+    },
+    {
+      "id": 148,
+      "name": "Powder Mountain",
+      "code": 1148,
+      "latitude": 41.379,
+      "longitude": -111.771,
+      "difficulty": "Advanced",
+      "region": "Utah",
+      "country_code": "US",
+      "country": "United States",
+      "vertical_drop_m": 672,
+      "num_runs": 167,
+      "description": "Powder Mountain sprawls across more skiable acreage than any other US resort, keeping Utah powder untracked for days above the Ogden Valley.",
+      "giveaway_names": [
+        "Powder Mountain",
+        "Pow Mow",
+        "Eden",
+        "Ogden Valley",
+        "James Peak",
+        "Cobabe Peak",
+        "Lightning Ridge",
+        "Hidden Lake",
+        "Sundown",
+        "Timberline",
+        "Paradise",
+        "Davenport",
+        "Raintree",
+        "Wolf Creek"
+      ]
     }
   ]
 }
