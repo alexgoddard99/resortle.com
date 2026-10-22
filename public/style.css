@@ -334,6 +334,11 @@ button:hover {
         flex-direction: column;
         gap: 10px;
     }
+    .navbar-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px 10px;
+    }
 }
 
 .flag-icon {
