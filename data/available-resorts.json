@@ -127,15 +127,6 @@
       "country": "France"
     },
     {
-      "name": "Banff Sunshine",
-      "latitude": 51.1152,
-      "longitude": -115.7631,
-      "difficulty": "Medium",
-      "region": "Alberta",
-      "country_code": "CA",
-      "country": "Canada"
-    },
-    {
       "name": "Bansko",
       "latitude": 41.8376,
       "longitude": 23.4858,
@@ -946,7 +937,7 @@
       "country": "France"
     },
     {
-      "name": "Méribel",
+      "name": "Meribel",
       "latitude": 45.4,
       "longitude": 6.57,
       "difficulty": "Intermediate",
@@ -1180,7 +1171,7 @@
       "country": "United States"
     },
     {
-      "name": "Northstar California",
+      "name": "Northstar",
       "latitude": 39.275,
       "longitude": -120.121,
       "difficulty": "Intermediate",
@@ -1675,15 +1666,6 @@
       "country": "United States"
     },
     {
-      "name": "Taos",
-      "latitude": 36.5972,
-      "longitude": -105.4545,
-      "difficulty": "Hard",
-      "region": "New Mexico",
-      "country_code": "US",
-      "country": "United States"
-    },
-    {
       "name": "Taos Ski Valley",
       "latitude": 36.596,
       "longitude": -105.454,
@@ -1907,6 +1889,591 @@
       "region": "Valais",
       "country_code": "CH",
       "country": "Switzerland"
+    },
+    {
+      "name": "Seven Springs",
+      "latitude": 40.022,
+      "longitude": -79.297,
+      "difficulty": "Intermediate",
+      "region": "Pennsylvania",
+      "country_code": "US",
+      "country": "United States"
+    },
+    {
+      "name": "Les Menuires",
+      "latitude": 45.324,
+      "longitude": 6.538,
+      "difficulty": "Intermediate",
+      "region": "Savoie",
+      "country_code": "FR",
+      "country": "France"
+    },
+    {
+      "name": "Serre Chevalier",
+      "latitude": 44.94,
+      "longitude": 6.556,
+      "difficulty": "Intermediate",
+      "region": "Hautes-Alpes",
+      "country_code": "FR",
+      "country": "France"
+    },
+    {
+      "name": "Montgenevre",
+      "latitude": 44.932,
+      "longitude": 6.726,
+      "difficulty": "Intermediate",
+      "region": "Hautes-Alpes",
+      "country_code": "FR",
+      "country": "France"
+    },
+    {
+      "name": "Valmorel",
+      "latitude": 45.464,
+      "longitude": 6.442,
+      "difficulty": "Intermediate",
+      "region": "Savoie",
+      "country_code": "FR",
+      "country": "France"
+    },
+    {
+      "name": "Les 7 Laux",
+      "latitude": 45.251,
+      "longitude": 5.97,
+      "difficulty": "Intermediate",
+      "region": "Isère",
+      "country_code": "FR",
+      "country": "France"
+    },
+    {
+      "name": "Trysil",
+      "latitude": 61.317,
+      "longitude": 12.262,
+      "difficulty": "Intermediate",
+      "region": "Innlandet",
+      "country_code": "NO",
+      "country": "Norway"
+    },
+    {
+      "name": "Hemsedal",
+      "latitude": 60.8511,
+      "longitude": 8.4899,
+      "difficulty": "Intermediate",
+      "region": "Buskerud",
+      "country_code": "NO",
+      "country": "Norway"
+    },
+    {
+      "name": "Salen",
+      "latitude": 61.1545,
+      "longitude": 13.1866,
+      "difficulty": "Intermediate",
+      "region": "Dalarna",
+      "country_code": "SE",
+      "country": "Sweden"
+    },
+    {
+      "name": "Vemdalen",
+      "latitude": 62.42,
+      "longitude": 13.95,
+      "difficulty": "Intermediate",
+      "region": "Jämtland",
+      "country_code": "SE",
+      "country": "Sweden"
+    },
+    {
+      "name": "Mt Hotham",
+      "latitude": -36.976,
+      "longitude": 147.136,
+      "difficulty": "Advanced",
+      "region": "Victoria",
+      "country_code": "AU",
+      "country": "Australia"
+    },
+    {
+      "name": "Falls Creek",
+      "latitude": -36.865,
+      "longitude": 147.279,
+      "difficulty": "Intermediate",
+      "region": "Victoria",
+      "country_code": "AU",
+      "country": "Australia"
+    },
+    {
+      "name": "Whitewater",
+      "latitude": 49.4411,
+      "longitude": -117.1629,
+      "difficulty": "Advanced",
+      "region": "British Columbia",
+      "country_code": "CA",
+      "country": "Canada"
+    },
+    {
+      "name": "Shiga Kogen",
+      "latitude": 36.716,
+      "longitude": 138.518,
+      "difficulty": "Intermediate",
+      "region": "Nagano",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "Kiroro",
+      "latitude": 43.072,
+      "longitude": 140.996,
+      "difficulty": "Intermediate",
+      "region": "Hokkaido",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "Tomamu",
+      "latitude": 43.062,
+      "longitude": 142.629,
+      "difficulty": "Intermediate",
+      "region": "Hokkaido",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "Naeba",
+      "latitude": 36.789,
+      "longitude": 138.795,
+      "difficulty": "Intermediate",
+      "region": "Niigata",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "Kagura",
+      "latitude": 36.838,
+      "longitude": 138.773,
+      "difficulty": "Intermediate",
+      "region": "Niigata",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "Shizukuishi",
+      "latitude": 39.7844,
+      "longitude": 140.9203,
+      "difficulty": "Intermediate",
+      "region": "Iwate",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "Myoko Suginohara",
+      "latitude": 36.854,
+      "longitude": 138.154,
+      "difficulty": "Intermediate",
+      "region": "Niigata",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "Liberty Mountain",
+      "latitude": 39.764,
+      "longitude": -77.377,
+      "difficulty": "Intermediate",
+      "region": "Pennsylvania",
+      "country_code": "US",
+      "country": "United States"
+    },
+    {
+      "name": "Roundtop Mountain",
+      "latitude": 40.104,
+      "longitude": -76.936,
+      "difficulty": "Intermediate",
+      "region": "Pennsylvania",
+      "country_code": "US",
+      "country": "United States"
+    },
+    {
+      "name": "Whitetail",
+      "latitude": 39.742,
+      "longitude": -77.934,
+      "difficulty": "Intermediate",
+      "region": "Pennsylvania",
+      "country_code": "US",
+      "country": "United States"
+    },
+    {
+      "name": "Hakkaisan",
+      "latitude": 37.115,
+      "longitude": 138.964,
+      "difficulty": "Advanced",
+      "region": "Niigata",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "Karuizawa",
+      "latitude": 36.333,
+      "longitude": 138.647,
+      "difficulty": "Intermediate",
+      "region": "Nagano",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "Manza Onsen",
+      "latitude": 36.635,
+      "longitude": 138.508,
+      "difficulty": "Intermediate",
+      "region": "Gunma",
+      "country_code": "JP",
+      "country": "Japan"
+    },
+    {
+      "name": "SkiWelt",
+      "latitude": 47.505,
+      "longitude": 12.19,
+      "difficulty": "Intermediate",
+      "region": "Tyrol",
+      "country_code": "AT",
+      "country": "Austria"
+    },
+    {
+      "name": "Arosa Lenzerheide",
+      "latitude": 46.78,
+      "longitude": 9.68,
+      "difficulty": "Intermediate",
+      "region": "Graubünden",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Whakapapa",
+      "latitude": -39.233,
+      "longitude": 175.549,
+      "difficulty": "Intermediate",
+      "region": "Manawatū-Whanganui",
+      "country_code": "NZ",
+      "country": "New Zealand"
+    },
+    {
+      "name": "Serfaus-Fiss-Ladis",
+      "latitude": 47.04,
+      "longitude": 10.603,
+      "difficulty": "Intermediate",
+      "region": "Tyrol",
+      "country_code": "AT",
+      "country": "Austria"
+    },
+    {
+      "name": "Obertauern",
+      "latitude": 47.252,
+      "longitude": 13.559,
+      "difficulty": "Intermediate",
+      "region": "Salzburg",
+      "country_code": "AT",
+      "country": "Austria"
+    },
+    {
+      "name": "Silvretta Montafon",
+      "latitude": 47.02,
+      "longitude": 9.97,
+      "difficulty": "Intermediate",
+      "region": "Vorarlberg",
+      "country_code": "AT",
+      "country": "Austria"
+    },
+    {
+      "name": "Nassfeld",
+      "latitude": 46.559,
+      "longitude": 13.28,
+      "difficulty": "Intermediate",
+      "region": "Carinthia",
+      "country_code": "AT",
+      "country": "Austria"
+    },
+    {
+      "name": "Bad Kleinkirchheim",
+      "latitude": 46.815,
+      "longitude": 13.779,
+      "difficulty": "Intermediate",
+      "region": "Carinthia",
+      "country_code": "AT",
+      "country": "Austria"
+    },
+    {
+      "name": "Katschberg",
+      "latitude": 47.054,
+      "longitude": 13.615,
+      "difficulty": "Intermediate",
+      "region": "Carinthia",
+      "country_code": "AT",
+      "country": "Austria"
+    },
+    {
+      "name": "Alpbachtal",
+      "latitude": 47.399,
+      "longitude": 11.941,
+      "difficulty": "Intermediate",
+      "region": "Tyrol",
+      "country_code": "AT",
+      "country": "Austria"
+    },
+    {
+      "name": "Nevados de Chillan",
+      "latitude": -36.906,
+      "longitude": -71.408,
+      "difficulty": "Intermediate",
+      "region": "Ñuble",
+      "country_code": "CL",
+      "country": "Chile"
+    },
+    {
+      "name": "Formigal",
+      "latitude": 42.776,
+      "longitude": -0.376,
+      "difficulty": "Intermediate",
+      "region": "Aragon",
+      "country_code": "ES",
+      "country": "Spain"
+    },
+    {
+      "name": "Pal Arinsal",
+      "latitude": 42.572,
+      "longitude": 1.485,
+      "difficulty": "Intermediate",
+      "region": "La Massana",
+      "country_code": "AD",
+      "country": "Andorra"
+    },
+    {
+      "name": "El Colorado",
+      "latitude": -33.35,
+      "longitude": -70.29,
+      "difficulty": "Intermediate",
+      "region": "Santiago Metropolitan",
+      "country_code": "CL",
+      "country": "Chile"
+    },
+    {
+      "name": "Adelboden-Lenk",
+      "latitude": 46.492,
+      "longitude": 7.56,
+      "difficulty": "Intermediate",
+      "region": "Bern",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Flumserberg",
+      "latitude": 47.09,
+      "longitude": 9.28,
+      "difficulty": "Intermediate",
+      "region": "St. Gallen",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Grimentz-Zinal",
+      "latitude": 46.18,
+      "longitude": 7.575,
+      "difficulty": "Intermediate",
+      "region": "Valais",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Stoos",
+      "latitude": 46.978,
+      "longitude": 8.668,
+      "difficulty": "Intermediate",
+      "region": "Schwyz",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Garmisch-Classic",
+      "latitude": 47.492,
+      "longitude": 11.074,
+      "difficulty": "Intermediate",
+      "region": "Bavaria",
+      "country_code": "DE",
+      "country": "Germany"
+    },
+    {
+      "name": "Kranjska Gora",
+      "latitude": 46.485,
+      "longitude": 13.785,
+      "difficulty": "Intermediate",
+      "region": "Upper Carniola",
+      "country_code": "SI",
+      "country": "Slovenia"
+    },
+    {
+      "name": "Krvavec",
+      "latitude": 46.297,
+      "longitude": 14.533,
+      "difficulty": "Intermediate",
+      "region": "Upper Carniola",
+      "country_code": "SI",
+      "country": "Slovenia"
+    },
+    {
+      "name": "Vogel",
+      "latitude": 46.263,
+      "longitude": 13.84,
+      "difficulty": "Intermediate",
+      "region": "Upper Carniola",
+      "country_code": "SI",
+      "country": "Slovenia"
+    },
+    {
+      "name": "Cerkno",
+      "latitude": 46.1654,
+      "longitude": 14.0579,
+      "difficulty": "Intermediate",
+      "region": "Littoral",
+      "country_code": "SI",
+      "country": "Slovenia"
+    },
+    {
+      "name": "La Thuile",
+      "latitude": 45.715,
+      "longitude": 6.948,
+      "difficulty": "Intermediate",
+      "region": "Aosta Valley",
+      "country_code": "IT",
+      "country": "Italy"
+    },
+    {
+      "name": "Pila",
+      "latitude": 45.688,
+      "longitude": 7.31,
+      "difficulty": "Intermediate",
+      "region": "Aosta Valley",
+      "country_code": "IT",
+      "country": "Italy"
+    },
+    {
+      "name": "Bardonecchia",
+      "latitude": 45.078,
+      "longitude": 6.703,
+      "difficulty": "Intermediate",
+      "region": "Piedmont",
+      "country_code": "IT",
+      "country": "Italy"
+    },
+    {
+      "name": "Cerro Castor",
+      "latitude": -54.717,
+      "longitude": -68.028,
+      "difficulty": "Intermediate",
+      "region": "Tierra del Fuego",
+      "country_code": "AR",
+      "country": "Argentina"
+    },
+    {
+      "name": "Airolo",
+      "latitude": 46.528,
+      "longitude": 8.606,
+      "difficulty": "Intermediate",
+      "region": "Ticino",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Anzere",
+      "latitude": 46.301,
+      "longitude": 7.399,
+      "difficulty": "Intermediate",
+      "region": "Valais",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Arolla",
+      "latitude": 46.029,
+      "longitude": 7.483,
+      "difficulty": "Intermediate",
+      "region": "Valais",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Belalp",
+      "latitude": 46.376,
+      "longitude": 7.978,
+      "difficulty": "Intermediate",
+      "region": "Valais",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Bellwald",
+      "latitude": 46.426,
+      "longitude": 8.157,
+      "difficulty": "Intermediate",
+      "region": "Valais",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Bivio",
+      "latitude": 46.468,
+      "longitude": 9.648,
+      "difficulty": "Intermediate",
+      "region": "Graubünden",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Brigels",
+      "latitude": 46.769,
+      "longitude": 9.06,
+      "difficulty": "Intermediate",
+      "region": "Graubünden",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Glacier 3000",
+      "latitude": 46.36,
+      "longitude": 7.206,
+      "difficulty": "Advanced",
+      "region": "Vaud",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Grachen",
+      "latitude": 46.195,
+      "longitude": 7.836,
+      "difficulty": "Intermediate",
+      "region": "Valais",
+      "country_code": "CH",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Balderschwang",
+      "latitude": 47.464,
+      "longitude": 10.1,
+      "difficulty": "Intermediate",
+      "region": "Bavaria",
+      "country_code": "DE",
+      "country": "Germany"
+    },
+    {
+      "name": "Nesselwang",
+      "latitude": 47.622,
+      "longitude": 10.504,
+      "difficulty": "Intermediate",
+      "region": "Bavaria",
+      "country_code": "DE",
+      "country": "Germany"
+    },
+    {
+      "name": "Golte",
+      "latitude": 46.374,
+      "longitude": 14.948,
+      "difficulty": "Intermediate",
+      "region": "Savinja",
+      "country_code": "SI",
+      "country": "Slovenia"
     }
   ]
 }
