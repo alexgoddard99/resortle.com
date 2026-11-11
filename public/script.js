@@ -776,12 +776,21 @@ async function showGameOverPanel(game) {
   }
 
   gameOverHTML += createShareWidget();
-  gameOverHTML += `<a href="resort.html?id=${game.id}" class="resort-details-link">View Resort Details</a>`;
+  // Resort details live on powdermaps.com; resorts it doesn't have keep resort.html
+  const pmSlug = window.POWDERMAPS_SLUGS?.[game.id];
+  gameOverHTML += pmSlug
+    ? `<a href="https://www.powdermaps.com/resort/${pmSlug}" target="_blank" rel="noopener" class="resort-details-link" id="resort-details-link">View Resort Details</a>`
+    : `<a href="resort.html?id=${game.id}" class="resort-details-link" id="resort-details-link">View Resort Details</a>`;
 
   gameOverElem.innerHTML = gameOverHTML;
   document.getElementById('game').appendChild(gameOverElem);
 
   attachShareListeners();
+  document.getElementById('resort-details-link')?.addEventListener('click', () => {
+    if (typeof gtag === 'function') {
+      gtag('event', 'resort_details_click', { destination: pmSlug ? 'powdermaps' : 'resortle', game_number: game.game });
+    }
+  });
 
   const nextBtn = document.getElementById('next-game-btn');
   if (nextBtn && nextGame) {
