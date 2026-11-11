@@ -51,6 +51,67 @@ body {
     color: white;
 }
 
+/* "Other Games" dropdown: opens on hover, keyboard focus, or tap */
+.nav-dropdown {
+    position: relative;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+.navbar-links .nav-dropdown-toggle {
+    background: none;
+    border: none;
+    color: #333;
+    font: inherit;
+    font-size: 16px;
+    padding: 5px 10px;
+    margin: 0;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: none;
+    transition: background-color 0.2s;
+}
+.navbar-links .nav-dropdown-toggle:hover,
+.nav-dropdown:hover .nav-dropdown-toggle,
+.nav-dropdown.open .nav-dropdown-toggle {
+    background-color: #f0f2f5;
+    color: #333;
+}
+.nav-caret {
+    font-size: 11px;
+    margin-left: 2px;
+}
+.nav-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 1000;
+    min-width: 190px;
+    padding: 6px;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+/* invisible bridge so the menu stays open while the pointer crosses the gap */
+.nav-dropdown-menu::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -8px;
+    height: 8px;
+}
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu,
+.nav-dropdown.open .nav-dropdown-menu {
+    display: block;
+}
+.nav-dropdown-menu a {
+    display: block;
+    white-space: nowrap;
+}
+
 /* Game Styles */
 #game {
     max-width: 800px;

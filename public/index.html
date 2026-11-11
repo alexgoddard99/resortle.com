@@ -31,7 +31,13 @@
             <a href="index.html" id="nav-play" class="active">Play</a>
             <a href="index.html?archive=1" id="nav-archive">Archive</a>
             <a href="how-to-play.html">How to Play</a>
-            <a href="https://politicaltrivia.com" target="_blank" rel="noopener" id="nav-other-games">Other Games</a>
+            <div class="nav-dropdown" id="nav-other-games">
+                <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" onclick="this.parentNode.classList.toggle('open')">Other Games <span class="nav-caret" aria-hidden="true">&#9662;</span></button>
+                <div class="nav-dropdown-menu">
+                    <a href="/trailguessr/">TrailGuessr</a>
+                    <a href="https://politicaltrivia.com" target="_blank" rel="noopener">PoliticalTrivia.com</a>
+                </div>
+            </div>
             <!-- <a href="https://www.powdermaps.com" target="_blank">Powdermaps</a> -->
             <div id="navbar-auth" style="display: none;">
                 <div id="signin-wrap">

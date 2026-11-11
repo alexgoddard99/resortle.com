@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrailGuessr: every playable trail</title>
+<meta name="description" content="Every trail TrailGuessr can drop you on, by country, with the panoramas and AllTrails pages behind them.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TrailGuessr">
+<meta property="og:title" content="Every trail in TrailGuessr">
+<meta property="og:description" content="238 hiking trails in 33 countries, all real 360° photos from hikers.">
+<meta property="og:image" content="https://www.resortle.com/trailguessr/images/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.resortle.com/trailguessr/images/card.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='white'/><rect y='33' width='100' height='34' fill='%23d5281b'/></svg>">
+<style>
+  html, body { height: auto; overflow: auto; }
+  body { padding: 0 calc(var(--rail) + 1.5rem) 4rem; }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  .page-title { font-family: "Libre Caslon Text", Georgia, serif; font-weight: 400; font-size: 2rem; margin: 1.6rem 0 0.4rem; color: var(--green); }
+  .summary { color: var(--grey-text); margin-bottom: 1.2rem; line-height: 1.55; max-width: 70ch; }
+  .tools { display: flex; flex-wrap: wrap; gap: 0.8rem 1.4rem; align-items: center; margin-bottom: 1rem; }
+  .tools input { flex: 1; min-width: 220px; font: inherit; font-size: 1rem; padding: 0.65em 0.9em; border: 1px solid var(--rule); background: #fff; color: var(--ink); }
+  .tools input:focus { outline: none; border-color: var(--ink); }
+  .tools label { display: flex; align-items: center; gap: 0.45em; font-weight: 500; }
+  h2 { font-family: "Libre Caslon Text", Georgia, serif; font-weight: 400; font-size: 1.35rem; margin: 2rem 0 0.4rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; align-items: baseline; color: var(--green); }
+  h2 small { font-family: "Montserrat", sans-serif; font-weight: 500; color: var(--grey-text); font-size: 0.85rem; }
+  .trail { display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 1rem; align-items: baseline; padding: 0.7rem 0; border-bottom: 1px solid var(--rule-light); }
+  .trail .name { font-weight: 600; }
+  .trail .where { color: var(--grey-text); font-size: 0.92rem; }
+  .trail .links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; font-size: 0.88rem; }
+  .trail .links a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
+  .trail .links a:hover { color: var(--ink); }
+  .badge { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.25em 0.6em; white-space: nowrap; }
+  .badge.walk { background: var(--green); color: #fff; }
+  .badge.still { background: var(--grey-bg); color: var(--grey-text); }
+  .hidden { display: none; }
+</style>
+
+<!-- Google tag (gtag.js): Resortle's GA4 property -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H9N3QT770N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-H9N3QT770N');
+</script>
+</head>
+<body class="no-ads">
+<div id="sidebar-left" class="side-rail" aria-hidden="true"><div class="ad-slot ad-300x600"></div></div>
+<aside id="sidebar" class="side-rail" role="complementary" aria-label="Sponsored content"><div class="ad-slot ad-300x600"></div></aside>
+<div class="wrap">
+  <header class="site-head">
+    <a class="wordmark" href="./">TrailGuessr</a>
+    <nav class="site-nav"><a href="./">Play</a><a href="trails.html" class="current">All trails</a></nav>
+  </header>
+  <div id="ad-top" class="ad-slot ad-leaderboard"></div>
+  <h1 class="page-title">Every trail in the game</h1>
+  <p class="summary" id="summary"></p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Filter by trail, region or country" autocomplete="off">
+    <label><input type="checkbox" id="walk-only"> Walkable only</label>
+  </div>
+  <div id="list"></div>
+</div>
+
+<script src="spots.js"></script>
+<script>
+(function () {
+  var WALKABLE = 10;
+  var byKey = new Map();
+  TG_SPOTS.forEach(function (s) {
+    var k = s.n + "|" + s.r, t = byKey.get(k);
+    if (!t) { t = { n: s.n, r: s.r, c: s.c, at: s.at, atn: s.atn, panos: [], walk: false }; byKey.set(k, t); }
+    t.panos.push(s);
+    if ((s.f || 1) >= WALKABLE) t.walk = true;
+    if (s.at && !t.at) { t.at = s.at; t.atn = s.atn; }
+  });
+  var trails = Array.from(byKey.values());
+  var countries = {};
+  trails.forEach(function (t) { (countries[t.c] = countries[t.c] || []).push(t); });
+  var names = Object.keys(countries).sort(function (a, b) { return countries[b].length - countries[a].length || a.localeCompare(b); });
+
+  document.getElementById("summary").textContent =
+    trails.length + " trails in " + names.length + " countries, " + TG_SPOTS.length + " panoramas. " +
+    trails.filter(function (t) { return t.walk; }).length + " trails have a capture you can walk around in. " +
+    trails.filter(function (t) { return t.at; }).length + " have an AllTrails page.";
+
+  var list = document.getElementById("list");
+  names.forEach(function (c) {
+    var h = document.createElement("h2");
+    h.innerHTML = "<span></span><small></small>";
+    h.firstChild.textContent = c;
+    h.lastChild.textContent = countries[c].length + (countries[c].length === 1 ? " trail" : " trails");
+    h.dataset.country = c;
+    if (names.indexOf(c) && names.indexOf(c) % 3 === 0) {
+      var ad = document.createElement("div"); ad.className = "ad-slot ad-300x250"; list.appendChild(ad);
+    }
+    list.appendChild(h);
+    countries[c].sort(function (a, b) { return a.n.localeCompare(b.n); }).forEach(function (t) {
+      var d = document.createElement("div");
+      d.className = "trail";
+      d.dataset.text = (t.n + " " + t.r + " " + t.c).toLowerCase();
+      d.dataset.walk = t.walk ? "1" : "";
+      d.dataset.country = c;
+      var name = document.createElement("div"); name.className = "name"; name.textContent = t.n;
+      var badge = document.createElement("span");
+      badge.className = "badge " + (t.walk ? "walk" : "still");
+      badge.textContent = t.walk ? "Walkable" : "Single view";
+      var where = document.createElement("div"); where.className = "where"; where.textContent = t.r;
+      var links = document.createElement("div"); links.className = "links";
+      t.panos.forEach(function (p, i) {
+        var a = document.createElement("a");
+        a.href = "https://www.mapillary.com/app/?pKey=" + p.id;
+        a.target = "_blank"; a.rel = "noopener";
+        a.textContent = "Panorama " + (i + 1) + (p.f > 1 ? " (" + p.f + " frames)" : "") + (p.by ? ", by " + p.by : "");
+        links.appendChild(a);
+      });
+      if (t.at) {
+        var at = document.createElement("a");
+        at.href = t.at; at.target = "_blank"; at.rel = "noopener";
+        at.textContent = (t.atn || t.n) + " on AllTrails";
+        links.appendChild(at);
+      }
+      d.append(name, badge, where, links);
+      list.appendChild(d);
+    });
+  });
+
+  function filter() {
+    var q = document.getElementById("q").value.trim().toLowerCase();
+    var walkOnly = document.getElementById("walk-only").checked;
+    var shown = {};
+    list.querySelectorAll(".trail").forEach(function (d) {
+      var ok = (!q || d.dataset.text.indexOf(q) !== -1) && (!walkOnly || d.dataset.walk);
+      d.classList.toggle("hidden", !ok);
+      if (ok) shown[d.dataset.country] = (shown[d.dataset.country] || 0) + 1;
+    });
+    list.querySelectorAll("h2").forEach(function (h) {
+      var n = shown[h.dataset.country] || 0;
+      h.classList.toggle("hidden", !n);
+      h.lastChild.textContent = n + (n === 1 ? " trail" : " trails");
+    });
+  }
+  document.getElementById("q").addEventListener("input", filter);
+  document.getElementById("walk-only").addEventListener("change", filter);
+})();
+</script>
+</body>
+</html>

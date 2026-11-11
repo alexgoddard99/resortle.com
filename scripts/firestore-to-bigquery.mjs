@@ -3,9 +3,10 @@
 //
 //   users/{uid}                -> <project>.<dataset>.users
 //   users/{uid}/results/{id}   -> <project>.<dataset>.results
+//   users/{uid}/trailguessr/{id} -> <project>.<dataset>.trailguessr
 //
 // Every row keeps the full document as a JSON column (`data`) plus a few
-// promoted columns for convenient filtering. Each run fully replaces both
+// promoted columns for convenient filtering. Each run fully replaces all
 // tables, so re-run it whenever you want a fresh snapshot:
 //
 //   node scripts/firestore-to-bigquery.mjs
@@ -155,14 +156,52 @@ const TABLES = {
       };
     },
   },
+  trailguessr: {
+    schema: [
+      { name: 'uid', type: 'STRING' },
+      { name: 'result_id', type: 'STRING', description: '{date} for daily, p_{epoch ms} for practice' },
+      { name: 'mode', type: 'STRING', description: 'daily or practice' },
+      { name: 'date', type: 'DATE', description: "Player's local date" },
+      { name: 'total', type: 'INT64', description: 'Score out of 25,000' },
+      { name: 'synced_at', type: 'TIMESTAMP' },
+      { name: 'rounds', type: 'JSON', description: 'Array of {pts, km, n (trail), c (country), at, atn}' },
+      { name: 'data', type: 'JSON', description: 'Full Firestore document' },
+      { name: 'doc_path', type: 'STRING' },
+      { name: 'create_time', type: 'TIMESTAMP' },
+      { name: 'update_time', type: 'TIMESTAMP' },
+      { name: 'snapshot_time', type: 'TIMESTAMP' },
+    ],
+    row(doc) {
+      const f = fromFields(doc.fields);
+      const path = relPath(doc.name);
+      const [, uid, , resultId] = path.split('/');
+      return {
+        uid,
+        result_id: resultId,
+        mode: orNull(f.mode),
+        date: /^\d{4}-\d{2}-\d{2}$/.test(f.date) ? f.date : null,
+        total: orNull(f.total),
+        synced_at: orNull(f.syncedAt),
+        rounds: orNull(f.rounds),
+        data: f,
+        doc_path: path,
+        create_time: doc.createTime,
+        update_time: doc.updateTime,
+        snapshot_time: snapshotTime,
+      };
+    },
+  },
 };
 
 mkdirSync(OUT, { recursive: true });
-const [userDocs, resultDocs] = await Promise.all([fetchAll('users', false), fetchAll('results', true)]);
-console.log(`fetched ${userDocs.length} users, ${resultDocs.length} results from ${PROJECT}`);
+const [userDocs, resultDocs, tgDocs] = await Promise.all([
+  fetchAll('users', false), fetchAll('results', true), fetchAll('trailguessr', true),
+]);
+console.log(`fetched ${userDocs.length} users, ${resultDocs.length} results, ${tgDocs.length} trailguessr games from ${PROJECT}`);
+const DOCS = { users: userDocs, results: resultDocs, trailguessr: tgDocs };
 
 for (const [table, { schema, row }] of Object.entries(TABLES)) {
-  const docs = table === 'users' ? userDocs : resultDocs;
+  const docs = DOCS[table];
   const dataPath = join(OUT, `${table}.ndjson`);
   const schemaPath = join(OUT, `${table}.schema.json`);
   writeFileSync(dataPath, docs.map((d) => JSON.stringify(row(d))).join('\n') + '\n');
