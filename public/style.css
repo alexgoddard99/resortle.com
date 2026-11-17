@@ -813,6 +813,39 @@ svg {
     font-size: 13px;
     color: #888;
     letter-spacing: 0.03em;
+    vertical-align: middle;
+}
+
+/* Puzzle difficulty, shown as ski trail ratings */
+.difficulty-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+    vertical-align: middle;
+}
+
+.trail-symbol {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+}
+
+.difficulty-easy .trail-symbol {
+    background-color: #2e9d4f;
+    border-radius: 50%;
+}
+
+.difficulty-medium .trail-symbol {
+    background-color: #1f6fd1;
+}
+
+.difficulty-hard .trail-symbol {
+    background-color: #111;
+    transform: rotate(45deg) scale(0.85);
 }
 
 .next-game-button {

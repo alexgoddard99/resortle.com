@@ -90,6 +90,18 @@ function getDailyResorts(targetResorts, schedule, dateStr) {
   return ids.map(id => resorts.find(r => r.id === id));
 }
 
+// Difficulty label per game (e.g. Easy/Medium/Hard), or null. Only for dates
+// on or after the schedule's tiered_from, and only when every game came
+// straight from that date's entry (fallback fill-ins aren't tiered).
+function getGameLabels(schedule, dateStr, dailyResorts) {
+  const labels = schedule.game_labels;
+  if (!Array.isArray(labels) || !schedule.tiered_from || dateStr < schedule.tiered_from) return null;
+  const entry = schedule.schedule[dateStr];
+  if (!Array.isArray(entry)) return null;
+  const fromEntry = dailyResorts.every((r, i) => r && r.id === entry[i] && labels[i]);
+  return fromEntry ? labels.slice(0, dailyResorts.length) : null;
+}
+
 // Helper to fetch JSON from R2. DATA_PREFIX lets the dev worker read a
 // separate copy of the data files (dev-data/) from the same bucket;
 // production has no DATA_PREFIX var and keeps reading data/.
@@ -181,13 +193,19 @@ router.get('/api/daily-targets', async (request, env) => {
     const schedule = await getJsonFromR2(env, 'daily-schedule.json');
 
     const dailyResorts = getDailyResorts(targetResorts, schedule, date);
+    const labels = getGameLabels(schedule, date, dailyResorts);
 
     return jsonResponse({
       date,
       today,
       archiveDays: ARCHIVE_DAYS,
       gamesPerDay: dailyResorts.length,
-      games: dailyResorts.map((r, i) => ({ game: i + 1, id: r.id, code: r.code }))
+      games: dailyResorts.map((r, i) => ({
+        game: i + 1,
+        id: r.id,
+        code: r.code,
+        ...(labels ? { label: labels[i] } : {})
+      }))
     });
   } catch (error) {
     return jsonResponse({ error: error.message }, 500);

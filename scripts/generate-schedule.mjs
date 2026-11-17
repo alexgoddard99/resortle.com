@@ -8,7 +8,16 @@
 //    formula against the CURRENT (pre-expansion) fallback_sequence, so pushing
 //    the regenerated file never changes the puzzle players already see today.
 //
-// Usage: node scripts/generate-schedule.js [--days 90] [--games 3] [--dry-run]
+// Tiered mode (--tiered, then sticky via the schedule's tiered_from field):
+// from tiered_from on, puzzle 1 is an Easy resort, 2 Medium, 3 Hard, using the
+// tiers in data/resort-difficulty.json (run scripts/rank-resorts.mjs first).
+// Within a tier, the least recently shown resort goes next, so each tier
+// cycles through all its resorts before repeating. Turning it on rewrites
+// every entry from tiered_from (default: tomorrow UTC) onward. The file
+// records generated_on; upload it the same UTC day so today stays untouched.
+//
+// Usage: node scripts/generate-schedule.mjs [--days 90] [--games 3] [--dry-run]
+//          [--tiered [--tiered-from YYYY-MM-DD]] [--untiered] [--rewrite-future]
 
 import fs from 'fs';
 import path from 'path';
@@ -17,6 +26,8 @@ import { fileURLToPath } from 'url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SCHEDULE_PATH = path.join(ROOT, 'data', 'daily-schedule.json');
 const TARGETS_PATH = path.join(ROOT, 'data', 'target-resorts.json');
+const DIFFICULTY_PATH = path.join(ROOT, 'data', 'resort-difficulty.json');
+const TIER_LABELS = ['Easy', 'Medium', 'Hard'];
 
 const MAX_REPEAT_WINDOW_DAYS = 14;
 
@@ -75,16 +86,53 @@ const REPEAT_WINDOW_DAYS = Math.min(
 const today = dateStr(new Date());
 const oldSeq = schedule.fallback_sequence;
 
+// ---------- tiered mode setup ----------
+const UNTIERED = process.argv.includes('--untiered');
+const TIERED = !UNTIERED && (process.argv.includes('--tiered') || Boolean(schedule.tiered_from));
+const tierOf = new Map();
+const countryOf = new Map(targets.resorts.map(r => [r.id, r.country_code]));
+const lastUsed = new Map(); // id -> last date it was a puzzle (YYYY-MM-DD)
+let tieredFrom = null;
+let enablingTiers = false;
+if (TIERED) {
+  if (GAMES_PER_DAY !== TIER_LABELS.length) {
+    throw new Error(`Tiered mode needs --games ${TIER_LABELS.length}`);
+  }
+  if (!fs.existsSync(DIFFICULTY_PATH)) {
+    throw new Error('Missing data/resort-difficulty.json: run node scripts/rank-resorts.mjs first');
+  }
+  const difficulty = JSON.parse(fs.readFileSync(DIFFICULTY_PATH, 'utf8'));
+  for (const r of difficulty.resorts) {
+    tierOf.set(r.id, r.tier);
+    if (r.last_played) lastUsed.set(r.id, r.last_played);
+  }
+  const unranked = allIds.filter(id => !tierOf.has(id));
+  if (unranked.length) {
+    throw new Error(`Resorts missing from resort-difficulty.json (rerun rank-resorts): ${unranked.join(', ')}`);
+  }
+  for (const label of TIER_LABELS) {
+    if (!allIds.some(id => tierOf.get(id) === label)) throw new Error(`No resorts in tier ${label}`);
+  }
+  enablingTiers = !schedule.tiered_from;
+  tieredFrom = schedule.tiered_from || arg('tiered-from', dateStr(addDays(new Date(today), 1)));
+  if (enablingTiers && tieredFrom <= today) {
+    throw new Error(`--tiered-from must be after today (${today} UTC) so live puzzles don't change`);
+  }
+}
+
 // Pin today with the old v1 formula if it has no explicit entry
 if (schedule.schedule[today] === undefined) {
   const todaysV1Id = oldSeq[daysSinceEpoch(today) % oldSeq.length];
   schedule.schedule[today] = [todaysV1Id];
   console.log(`Pinned today (${today}) to id ${todaysV1Id} via old formula`);
+  if (TIERED && today >= tieredFrom) {
+    console.warn(`Warning: today (${today}) had no entry, so its puzzles aren't tiered but will still be labeled Easy/Medium/Hard.`);
+  }
 }
 
 // Normalize existing entries to arrays; drop unknown ids
 for (const [date, entry] of Object.entries(schedule.schedule)) {
-  if (REWRITE_FUTURE && date > today) {
+  if ((REWRITE_FUTURE && date > today) || (enablingTiers && date >= tieredFrom)) {
     delete schedule.schedule[date];
     continue;
   }
@@ -101,16 +149,50 @@ function pick(pool) {
 // Track ids used in the trailing repeat window while walking forward
 const usedByDate = new Map(Object.entries(schedule.schedule));
 
-function recentIds(fromDateStr) {
+function recentIds(fromDateStr, windowDays = REPEAT_WINDOW_DAYS) {
   const recent = new Set();
-  for (let i = 1; i <= REPEAT_WINDOW_DAYS; i++) {
+  for (let i = 1; i <= windowDays; i++) {
     const d = dateStr(addDays(new Date(fromDateStr), -i));
     for (const id of usedByDate.get(d) || []) recent.add(id);
   }
   return recent;
 }
 
+// Schedule history counts as "shown" too (on top of last_played from GA)
+for (const [date, ids] of usedByDate) {
+  for (const id of ids) {
+    if (!lastUsed.has(id) || lastUsed.get(id) < date) lastUsed.set(id, date);
+  }
+}
+
+// One resort per tier, in TIER_LABELS order. Least recently shown first
+// (never-shown resorts lead), seeded-random among ties; within the 5 stalest
+// candidates, prefer a country not already in today's puzzles.
+function fillTieredDay(dStr) {
+  const existing = usedByDate.get(dStr) || [];
+  if (existing.length === GAMES_PER_DAY) return;
+  const ids = [];
+  const countries = new Set();
+  for (const label of TIER_LABELS) {
+    const pool = allIds.filter(id => tierOf.get(id) === label && !ids.includes(id));
+    const recent = recentIds(dStr, Math.min(REPEAT_WINDOW_DAYS, pool.length - 1));
+    let candidates = pool.filter(id => !recent.has(id));
+    if (candidates.length === 0) candidates = pool;
+    const ranked = candidates
+      .map(id => ({ id, last: lastUsed.get(id) || '', tie: rand() }))
+      .sort((a, b) => (a.last < b.last ? -1 : a.last > b.last ? 1 : a.tie - b.tie));
+    const choice = ranked.slice(0, 5).find(c => !countries.has(countryOf.get(c.id))) || ranked[0];
+    ids.push(choice.id);
+    countries.add(countryOf.get(choice.id));
+    lastUsed.set(choice.id, dStr);
+  }
+  usedByDate.set(dStr, ids);
+  schedule.schedule[dStr] = ids;
+}
+
 function fillDay(dStr) {
+  // Today is never re-tiered: its puzzles may already be live
+  if (TIERED && dStr >= tieredFrom && dStr > today) return fillTieredDay(dStr);
   const existing = usedByDate.get(dStr) || [];
   const ids = [...existing];
   const recent = recentIds(dStr);
@@ -145,6 +227,9 @@ for (const id of allIds) {
 
 const out = {
   games_per_day: GAMES_PER_DAY,
+  generated_on: today,
+  // The worker labels puzzles with game_labels only on dates >= tiered_from
+  ...(TIERED ? { tiered_from: tieredFrom, game_labels: TIER_LABELS } : {}),
   schedule: Object.fromEntries(Object.entries(schedule.schedule).sort()),
   fallback_sequence: newSeq
 };
@@ -157,6 +242,6 @@ if (DRY_RUN) {
   fs.renameSync(tmp, SCHEDULE_PATH);
   console.log(`Wrote ${SCHEDULE_PATH}: ${Object.keys(out.schedule).length} dated entries, ` +
     `${GAMES_PER_DAY} games/day, fallback of ${newSeq.length} resorts`);
-  console.log('Remember to push to R2 (worker first!): see scripts/ingest/upload.js or:');
-  console.log('  cd cloudflare && npx wrangler r2 object put resortphotos/data/daily-schedule.json --remote --file ../data/daily-schedule.json');
+  console.log(`Push to R2 today (${today} UTC), worker first; upload.js refuses if today's live puzzles would change:`);
+  console.log('  node scripts/ingest/upload.js --data-only');
 }

@@ -87,11 +87,12 @@ function setDistanceUnit(unit) {
 
 // ==================== GA4 Tracking ====================
 
-function trackGameStart(targetCode, gameNum) {
+function trackGameStart(targetCode, gameNum, difficulty) {
   if (typeof gtag === 'function') {
     gtag('event', 'game_start', {
       'target_code': targetCode,
-      'game_number': gameNum
+      'game_number': gameNum,
+      'difficulty': difficulty || 'none'
     });
   }
 }
@@ -108,14 +109,15 @@ function trackGuess(guessedResortName, attemptNumber, distance, isCorrect, gameN
   }
 }
 
-function trackGameEnd(targetResortName, attemptsCount, isWin, gameNum, gamesCompletedToday) {
+function trackGameEnd(targetResortName, attemptsCount, isWin, gameNum, gamesCompletedToday, difficulty) {
   if (typeof gtag === 'function') {
     gtag('event', 'game_end', {
       'target_resort': targetResortName,
       'attempts_count': attemptsCount,
       'is_win': isWin,
       'game_number': gameNum,
-      'games_completed_today': gamesCompletedToday
+      'games_completed_today': gamesCompletedToday,
+      'difficulty': difficulty || 'none'
     });
   }
 }
@@ -142,6 +144,20 @@ function trackShare(shareMethod, gameNum) {
       'game_number': gameNum
     });
   }
+}
+
+// ==================== Difficulty (ski trail ratings) ====================
+
+// Labels come from the API; anything unknown is ignored
+const DIFFICULTY_SYMBOLS = { Easy: '🟢', Medium: '🟦', Hard: '◆' };
+
+function difficultyOf(game) {
+  return game && DIFFICULTY_SYMBOLS[game.label] ? game.label : null;
+}
+
+function difficultyBadge(label) {
+  return `<span class="difficulty-badge difficulty-${label.toLowerCase()}">` +
+    `<span class="trail-symbol" aria-hidden="true"></span>${label}</span>`;
 }
 
 // ==================== Share text ====================
@@ -175,7 +191,10 @@ function scoreFor(game) {
 function generateShareText(gameNum) {
   const game = games[gameNum];
   let shareText = `Resortle ${todaysDate}`;
-  if (gamesPerDay > 1) {
+  const difficulty = difficultyOf(game);
+  if (difficulty) {
+    shareText += ` · ${DIFFICULTY_SYMBOLS[difficulty]} ${difficulty}`;
+  } else if (gamesPerDay > 1) {
     shareText += ` · Game ${gameNum}`;
   }
   shareText += `\n${scoreFor(game)}\n\n`;
@@ -342,6 +361,7 @@ function hydrateGames(dailyGames) {
       game: g.game,
       id: g.id,
       code: g.code,
+      label: g.label || null,
       attempts: [],
       over: false,
       won: false,
@@ -395,7 +415,9 @@ function renderGameTabs() {
   }
 
   indicator.style.display = 'block';
-  indicator.innerHTML = `<span class="game-indicator">Puzzle ${currentGame} of ${gamesPerDay}</span>`;
+  const difficulty = difficultyOf(games[currentGame]);
+  indicator.innerHTML = (difficulty ? difficultyBadge(difficulty) : '') +
+    `<span class="game-indicator">Puzzle ${currentGame} of ${gamesPerDay}</span>`;
 }
 
 function selectGame(gameNum) {
@@ -416,7 +438,7 @@ function selectGame(gameNum) {
 
   if (!game.over && game.attempts.length === 0 && !game.startTracked) {
     game.startTracked = true;
-    trackGameStart(game.code, gameNum);
+    trackGameStart(game.code, gameNum, difficultyOf(game));
   }
 
   // Rebuild guess list for this game
@@ -681,7 +703,9 @@ async function endGame(game, correctResortName) {
     targetResortId: game.id,
     targetResortName: game.targetName,
     targetCountryCode: game.targetCountryCode,
-    guesses: game.attempts
+    guesses: game.attempts,
+    // Firestore rejects undefined fields, so only add it when there is one
+    ...(difficultyOf(game) ? { difficulty: difficultyOf(game) } : {})
   };
   localStorage.setItem(resultKey(game.game), JSON.stringify(finishedResult));
   localStorage.removeItem(progressKey(game.game));
@@ -695,7 +719,7 @@ async function endGame(game, correctResortName) {
   }
 
   const gamesCompletedToday = Object.values(games).filter(g => g.over).length;
-  trackGameEnd(game.targetName, game.attempts.length, game.won, game.game, gamesCompletedToday);
+  trackGameEnd(game.targetName, game.attempts.length, game.won, game.game, gamesCompletedToday, difficultyOf(game));
   if (allGamesComplete()) {
     trackAllGamesComplete();
   }
@@ -760,7 +784,8 @@ async function showGameOverPanel(game) {
   const nextGame = Object.values(games).find(g => !g.over);
   const isArchiveDay = todaysDate !== realToday;
   if (nextGame) {
-    gameOverHTML += `<button id="next-game-btn" class="next-game-button">Next Puzzle →</button>`;
+    const nextDifficulty = difficultyOf(nextGame);
+    gameOverHTML += `<button id="next-game-btn" class="next-game-button">Next Puzzle${nextDifficulty ? `: ${nextDifficulty}` : ''} →</button>`;
   } else if (isArchiveDay) {
     gameOverHTML += `
       <p class="all-done-line">That's all ${gamesPerDay} puzzles from ${shortDayLabel(todaysDate)}!</p>

@@ -1,0 +1,4 @@
+{
+  "_about": "Hand-set tiers that win over scripts/rank-resorts.mjs. Keys are resort ids, values Easy / Medium / Hard. Rerun rank-resorts (add --offline to skip BigQuery), then generate-schedule.",
+  "tiers": {}
+}

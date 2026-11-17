@@ -44,7 +44,42 @@ export async function uploadResort(code) {
   uploadDataFiles();
 }
 
+function getText(bucketKey) {
+  const base = ['wrangler', 'r2', 'object', 'get', `resortphotos/${bucketKey}`, '--pipe'];
+  const run = args => execFileSync('npx', args, { cwd: CF_DIR, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+  if (remoteFlagSupported !== false) {
+    try {
+      const out = run([...base, '--remote']);
+      remoteFlagSupported = true;
+      return out;
+    } catch (e) {
+      if (remoteFlagSupported === true || !String(e.stderr).includes('Unknown argument')) throw e;
+      remoteFlagSupported = false;
+    }
+  }
+  return run(base);
+}
+
+// Refuse to push a schedule that would change what players see today
+// (e.g. it was regenerated yesterday and the upload slipped past midnight UTC).
+export function assertTodayUnchanged() {
+  const today = new Date().toISOString().split('T')[0];
+  const local = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'daily-schedule.json'), 'utf8'));
+  const live = JSON.parse(getText('data/daily-schedule.json'));
+  const same = JSON.stringify(local.schedule[today]) === JSON.stringify(live.schedule[today]);
+  const labelsAppearToday = local.tiered_from && local.tiered_from <= today && live.tiered_from !== local.tiered_from;
+  if (!same || labelsAppearToday) {
+    throw new Error(`daily-schedule.json would change today's (${today}) live puzzles ` +
+      `(live ${JSON.stringify(live.schedule[today])}, local ${JSON.stringify(local.schedule[today])}` +
+      `${labelsAppearToday ? `, tiers starting ${local.tiered_from}` : ''}). ` +
+      'Start again from the live copy (in cloudflare/: npx wrangler r2 object get ' +
+      'resortphotos/data/daily-schedule.json --file ../data/daily-schedule.json), ' +
+      'then rerun generate-schedule.mjs (add --tiered if tiers are not live yet).');
+  }
+}
+
 export function uploadDataFiles() {
+  assertTodayUnchanged();
   console.log('Uploading data JSONs:');
   for (const f of DATA_FILES) {
     put(`data/${f}`, path.join(ROOT, 'data', f));

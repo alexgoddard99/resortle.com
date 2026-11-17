@@ -48,8 +48,16 @@ Then play one guess on the live site and check the GA4 events carry
 
 ## Ongoing
 
-- Regenerate the schedule before it runs out (it covers ~90 days):
-  `node scripts/generate-schedule.mjs && node scripts/ingest/upload.js --data-only`
+- Regenerate the schedule before it runs out (it covers ~90 days). Re-rank
+  first so the Easy/Medium/Hard tiers use the latest play data, and upload the
+  same UTC day you generate (upload.js refuses if today's live puzzles would change):
+  `node scripts/rank-resorts.mjs && node scripts/generate-schedule.mjs && node scripts/ingest/upload.js --data-only`
+- Difficulty tiers: puzzle 1 is Easy, 2 Medium, 3 Hard from the schedule's
+  `tiered_from` date on. Tiers live in `data/resort-difficulty.json` (written by
+  `scripts/rank-resorts.mjs`); pin a resort's tier by hand in
+  `data/difficulty-overrides.json`, then rerun `rank-resorts.mjs --offline` and
+  `generate-schedule.mjs --rewrite-future`. New resorts must be ranked before
+  the schedule can include them.
 - Add maps: see `scripts/ingest/README.md` (read the copyright note first).
 - Scrub names from maps: see `scripts/scrub-maps/README.md`. After re-scrubbing
   served images, bump `MAP_VERSION` in `public/script.js` and

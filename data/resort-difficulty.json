@@ -1,0 +1,4328 @@
+{
+ "generated": "2026-11-17",
+ "about": "Written by scripts/rank-resorts.mjs. score = expected guesses (loss = 7), real plays blended with a prior.",
+ "source": {
+  "ga_dataset": "resortle-2aceb.analytics_479610559",
+  "ga_from": "2026-10-20",
+  "firestore_before": "2026-10-20",
+  "reused_from": "2026-11-16"
+ },
+ "model": {
+  "features": [
+   "intercept",
+   "in_us_or_canada",
+   "log1p(guessable_resorts_within_100km)",
+   "log1p(num_runs)"
+  ],
+  "coef": [
+   6.197,
+   -1.437,
+   0.353,
+   -0.37
+  ],
+  "fit_resorts": 81,
+  "r2": 0.56,
+  "prior_weight_plays": 15
+ },
+ "split": "equal thirds",
+ "counts": {
+  "Easy": 53,
+  "Medium": 53,
+  "Hard": 53
+ },
+ "resorts": [
+  {
+   "id": 13,
+   "name": "Jackson Hole",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.02,
+   "observed": 1.54,
+   "prior": 3.34,
+   "plays": 41,
+   "win_rate": 0.98,
+   "last_played": "2026-10-16",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 41,
+     "wins": 40,
+     "guesses": 62,
+     "last_played": "2026-10-16"
+    }
+   }
+  },
+  {
+   "id": 159,
+   "name": "Whistler Blackcomb",
+   "country_code": "CA",
+   "tier": "Easy",
+   "score": 2.03,
+   "observed": 1.62,
+   "prior": 3.19,
+   "plays": 42,
+   "win_rate": 0.95,
+   "last_played": "2026-11-10",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 42,
+     "wins": 40,
+     "guesses": 66,
+     "last_played": "2026-11-10"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 10,
+   "name": "Big Sky",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.04,
+   "observed": 1.73,
+   "prior": 2.87,
+   "plays": 40,
+   "win_rate": 0.95,
+   "last_played": "2026-11-10",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 1,
+     "wins": 1,
+     "guesses": 1,
+     "last_played": "2026-11-10"
+    },
+    "firestore": {
+     "plays": 39,
+     "wins": 37,
+     "guesses": 66,
+     "last_played": "2026-10-15"
+    }
+   }
+  },
+  {
+   "id": 2,
+   "name": "Vail",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.2,
+   "observed": 1.56,
+   "prior": 3.74,
+   "plays": 36,
+   "win_rate": 0.94,
+   "last_played": "2026-10-08",
+   "guessable_within_100km": 13,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 36,
+     "wins": 34,
+     "guesses": 54,
+     "last_played": "2026-10-08"
+    }
+   }
+  },
+  {
+   "id": 3,
+   "name": "Park City",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.2,
+   "observed": 1.69,
+   "prior": 3.41,
+   "plays": 35,
+   "win_rate": 0.94,
+   "last_played": "2026-10-08",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 35,
+     "wins": 33,
+     "guesses": 57,
+     "last_played": "2026-10-08"
+    }
+   }
+  },
+  {
+   "id": 22,
+   "name": "Snowbird",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.35,
+   "observed": 1.92,
+   "prior": 3.74,
+   "plays": 48,
+   "win_rate": 0.94,
+   "last_played": "2026-10-14",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 48,
+     "wins": 45,
+     "guesses": 89,
+     "last_played": "2026-10-14"
+    }
+   }
+  },
+  {
+   "id": 20,
+   "name": "Revelstoke",
+   "country_code": "CA",
+   "tier": "Easy",
+   "score": 2.36,
+   "observed": 2.11,
+   "prior": 3.68,
+   "plays": 76,
+   "win_rate": 0.89,
+   "last_played": "2026-10-22",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 40,
+     "wins": 35,
+     "guesses": 88,
+     "last_played": "2026-10-22"
+    },
+    "firestore": {
+     "plays": 36,
+     "wins": 33,
+     "guesses": 64,
+     "last_played": "2026-10-05"
+    }
+   }
+  },
+  {
+   "id": 15,
+   "name": "Stowe",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.39,
+   "observed": 1.84,
+   "prior": 3.77,
+   "plays": 38,
+   "win_rate": 0.92,
+   "last_played": "2026-10-07",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 38,
+     "wins": 35,
+     "guesses": 67,
+     "last_played": "2026-10-07"
+    }
+   }
+  },
+  {
+   "id": 21,
+   "name": "Alta",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.39,
+   "observed": 1.91,
+   "prior": 3.81,
+   "plays": 44,
+   "win_rate": 0.95,
+   "last_played": "2026-11-10",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 1,
+     "wins": 1,
+     "guesses": 1,
+     "last_played": "2026-11-10"
+    },
+    "firestore": {
+     "plays": 43,
+     "wins": 41,
+     "guesses": 81,
+     "last_played": "2026-10-15"
+    }
+   }
+  },
+  {
+   "id": 5,
+   "name": "Mammoth Mountain",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.4,
+   "observed": 2.09,
+   "prior": 3.29,
+   "plays": 43,
+   "win_rate": 0.98,
+   "last_played": "2026-10-21",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 2,
+     "wins": 1,
+     "guesses": 7,
+     "last_played": "2026-10-21"
+    },
+    "firestore": {
+     "plays": 41,
+     "wins": 41,
+     "guesses": 82,
+     "last_played": "2026-10-19"
+    }
+   }
+  },
+  {
+   "id": 7,
+   "name": "Breckenridge",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.42,
+   "observed": 1.95,
+   "prior": 3.73,
+   "plays": 42,
+   "win_rate": 0.93,
+   "last_played": "2026-10-16",
+   "guessable_within_100km": 12,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 42,
+     "wins": 39,
+     "guesses": 79,
+     "last_played": "2026-10-16"
+    }
+   }
+  },
+  {
+   "id": 26,
+   "name": "Smugglers Notch",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.46,
+   "observed": 2.14,
+   "prior": 3.92,
+   "plays": 70,
+   "win_rate": 0.93,
+   "last_played": "2026-10-22",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 36,
+     "wins": 33,
+     "guesses": 76,
+     "last_played": "2026-10-22"
+    },
+    "firestore": {
+     "plays": 34,
+     "wins": 32,
+     "guesses": 69,
+     "last_played": "2026-09-26"
+    }
+   }
+  },
+  {
+   "id": 4,
+   "name": "Killington",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.46,
+   "observed": 1.87,
+   "prior": 3.67,
+   "plays": 31,
+   "win_rate": 1,
+   "last_played": "2026-10-17",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 31,
+     "wins": 31,
+     "guesses": 58,
+     "last_played": "2026-10-17"
+    }
+   }
+  },
+  {
+   "id": 113,
+   "name": "Valle Nevado",
+   "country_code": "CL",
+   "tier": "Easy",
+   "score": 2.51,
+   "observed": 1.54,
+   "prior": 5.17,
+   "plays": 41,
+   "win_rate": 0.98,
+   "last_played": "2026-10-16",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 41,
+     "wins": 40,
+     "guesses": 62,
+     "last_played": "2026-10-16"
+    }
+   }
+  },
+  {
+   "id": 14,
+   "name": "Heavenly",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.55,
+   "observed": 2.12,
+   "prior": 3.99,
+   "plays": 50,
+   "win_rate": 0.92,
+   "last_played": "2026-10-25",
+   "guessable_within_100km": 13,
+   "stats": {
+    "ga": {
+     "plays": 4,
+     "wins": 3,
+     "guesses": 18,
+     "last_played": "2026-10-25"
+    },
+    "firestore": {
+     "plays": 46,
+     "wins": 43,
+     "guesses": 84,
+     "last_played": "2026-10-13"
+    }
+   }
+  },
+  {
+   "id": 132,
+   "name": "Deer Valley",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.62,
+   "observed": 2.19,
+   "prior": 3.85,
+   "plays": 43,
+   "win_rate": 0.88,
+   "last_played": "2026-10-12",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 43,
+     "wins": 38,
+     "guesses": 89,
+     "last_played": "2026-10-12"
+    }
+   }
+  },
+  {
+   "id": 101,
+   "name": "Niseko",
+   "country_code": "JP",
+   "tier": "Easy",
+   "score": 2.63,
+   "observed": 2.19,
+   "prior": 5.06,
+   "plays": 81,
+   "win_rate": 0.96,
+   "last_played": "2026-10-23",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 45,
+     "wins": 42,
+     "guesses": 104,
+     "last_played": "2026-10-23"
+    },
+    "firestore": {
+     "plays": 36,
+     "wins": 36,
+     "guesses": 70,
+     "last_played": "2026-09-25"
+    }
+   }
+  },
+  {
+   "id": 39,
+   "name": "Jay Peak",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.66,
+   "observed": 2.45,
+   "prior": 3.82,
+   "plays": 83,
+   "win_rate": 0.9,
+   "last_played": "2026-10-22",
+   "guessable_within_100km": 6,
+   "stats": {
+    "ga": {
+     "plays": 42,
+     "wins": 39,
+     "guesses": 90,
+     "last_played": "2026-10-22"
+    },
+    "firestore": {
+     "plays": 41,
+     "wins": 36,
+     "guesses": 105,
+     "last_played": "2026-10-05"
+    }
+   }
+  },
+  {
+   "id": 140,
+   "name": "Portillo",
+   "country_code": "CL",
+   "tier": "Easy",
+   "score": 2.71,
+   "observed": 1.78,
+   "prior": 5.26,
+   "plays": 41,
+   "win_rate": 1,
+   "last_played": "2026-10-21",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 4,
+     "wins": 4,
+     "guesses": 7,
+     "last_played": "2026-10-21"
+    },
+    "firestore": {
+     "plays": 37,
+     "wins": 37,
+     "guesses": 66,
+     "last_played": "2026-10-19"
+    }
+   }
+  },
+  {
+   "id": 25,
+   "name": "Telluride",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.76,
+   "observed": 2.69,
+   "prior": 3.15,
+   "plays": 87,
+   "win_rate": 0.79,
+   "last_played": "2026-10-22",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 50,
+     "wins": 41,
+     "guesses": 116,
+     "last_played": "2026-10-22"
+    },
+    "firestore": {
+     "plays": 37,
+     "wins": 28,
+     "guesses": 100,
+     "last_played": "2026-10-02"
+    }
+   }
+  },
+  {
+   "id": 30,
+   "name": "Sugarloaf",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.81,
+   "observed": 2.69,
+   "prior": 3.12,
+   "plays": 39,
+   "win_rate": 0.82,
+   "last_played": "2026-10-08",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 39,
+     "wins": 32,
+     "guesses": 98,
+     "last_played": "2026-10-08"
+    }
+   }
+  },
+  {
+   "id": 117,
+   "name": "Åre",
+   "country_code": "SE",
+   "tier": "Easy",
+   "score": 2.84,
+   "observed": 2.03,
+   "prior": 4.52,
+   "plays": 31,
+   "win_rate": 0.94,
+   "last_played": "2026-10-12",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 31,
+     "wins": 29,
+     "guesses": 61,
+     "last_played": "2026-10-12"
+    }
+   }
+  },
+  {
+   "id": 114,
+   "name": "Cerro Catedral",
+   "country_code": "AR",
+   "tier": "Easy",
+   "score": 2.9,
+   "observed": 2.33,
+   "prior": 4.42,
+   "plays": 40,
+   "win_rate": 1,
+   "last_played": "2026-10-23",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 2,
+     "wins": 2,
+     "guesses": 4,
+     "last_played": "2026-10-23"
+    },
+    "firestore": {
+     "plays": 38,
+     "wins": 38,
+     "guesses": 89,
+     "last_played": "2026-10-07"
+    }
+   }
+  },
+  {
+   "id": 12,
+   "name": "Lake Louise",
+   "country_code": "CA",
+   "tier": "Easy",
+   "score": 2.95,
+   "observed": 2.79,
+   "prior": 3.3,
+   "plays": 34,
+   "win_rate": 0.91,
+   "last_played": "2026-10-25",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 4,
+     "wins": 3,
+     "guesses": 18,
+     "last_played": "2026-10-25"
+    },
+    "firestore": {
+     "plays": 30,
+     "wins": 28,
+     "guesses": 74,
+     "last_played": "2026-10-14"
+    }
+   }
+  },
+  {
+   "id": 38,
+   "name": "Crystal Mountain",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.96,
+   "observed": 2.66,
+   "prior": 3.83,
+   "plays": 44,
+   "win_rate": 0.89,
+   "last_played": "2026-10-11",
+   "guessable_within_100km": 4,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 44,
+     "wins": 39,
+     "guesses": 112,
+     "last_played": "2026-10-11"
+    }
+   }
+  },
+  {
+   "id": 27,
+   "name": "Winter Park",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 2.97,
+   "observed": 2.6,
+   "prior": 3.7,
+   "plays": 30,
+   "win_rate": 0.77,
+   "last_played": "2026-10-23",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 2,
+     "wins": 2,
+     "guesses": 2,
+     "last_played": "2026-10-23"
+    },
+    "firestore": {
+     "plays": 28,
+     "wins": 21,
+     "guesses": 69,
+     "last_played": "2026-10-06"
+    }
+   }
+  },
+  {
+   "id": 130,
+   "name": "Sugarbush",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3,
+   "observed": 2.84,
+   "prior": 3.86,
+   "plays": 81,
+   "win_rate": 0.83,
+   "last_played": "2026-10-22",
+   "guessable_within_100km": 10,
+   "stats": {
+    "ga": {
+     "plays": 46,
+     "wins": 41,
+     "guesses": 116,
+     "last_played": "2026-10-22"
+    },
+    "firestore": {
+     "plays": 35,
+     "wins": 26,
+     "guesses": 100,
+     "last_played": "2026-10-03"
+    }
+   }
+  },
+  {
+   "id": 8,
+   "name": "Mont Tremblant",
+   "country_code": "CA",
+   "tier": "Easy",
+   "score": 3.09,
+   "observed": 3.11,
+   "prior": 3.05,
+   "plays": 38,
+   "win_rate": 0.92,
+   "last_played": "2026-10-06",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 38,
+     "wins": 35,
+     "guesses": 115,
+     "last_played": "2026-10-06"
+    }
+   }
+  },
+  {
+   "id": 115,
+   "name": "Rusutsu",
+   "country_code": "JP",
+   "tier": "Easy",
+   "score": 3.1,
+   "observed": 2.62,
+   "prior": 5.19,
+   "plays": 66,
+   "win_rate": 0.97,
+   "last_played": "2026-10-22",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 35,
+     "wins": 34,
+     "guesses": 90,
+     "last_played": "2026-10-22"
+    },
+    "firestore": {
+     "plays": 31,
+     "wins": 30,
+     "guesses": 81,
+     "last_played": "2026-10-05"
+    }
+   }
+  },
+  {
+   "id": 133,
+   "name": "Las Leñas",
+   "country_code": "AR",
+   "tier": "Easy",
+   "score": 3.1,
+   "observed": 2.55,
+   "prior": 4.82,
+   "plays": 47,
+   "win_rate": 1,
+   "last_played": "2026-10-13",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 47,
+     "wins": 47,
+     "guesses": 120,
+     "last_played": "2026-10-13"
+    }
+   }
+  },
+  {
+   "id": 40,
+   "name": "Mount Hood Meadows",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.18,
+   "observed": 3.2,
+   "prior": 3.11,
+   "plays": 40,
+   "win_rate": 0.85,
+   "last_played": "2026-10-21",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 1,
+     "wins": 1,
+     "guesses": 1,
+     "last_played": "2026-10-21"
+    },
+    "firestore": {
+     "plays": 39,
+     "wins": 33,
+     "guesses": 121,
+     "last_played": "2026-10-18"
+    }
+   }
+  },
+  {
+   "id": 112,
+   "name": "Coronet Peak",
+   "country_code": "NZ",
+   "tier": "Easy",
+   "score": 3.18,
+   "observed": 2.31,
+   "prior": 5.28,
+   "plays": 36,
+   "win_rate": 0.94,
+   "last_played": "2026-10-12",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 36,
+     "wins": 34,
+     "guesses": 81,
+     "last_played": "2026-10-12"
+    }
+   }
+  },
+  {
+   "id": 155,
+   "name": "Hunter Mountain",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.2,
+   "observed": null,
+   "prior": 3.2,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 135,
+   "name": "Cardrona",
+   "country_code": "NZ",
+   "tier": "Easy",
+   "score": 3.2,
+   "observed": 2.07,
+   "prior": 5.31,
+   "plays": 28,
+   "win_rate": 1,
+   "last_played": "2026-10-04",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 28,
+     "wins": 28,
+     "guesses": 58,
+     "last_played": "2026-10-04"
+    }
+   }
+  },
+  {
+   "id": 9,
+   "name": "Steamboat",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.24,
+   "observed": 3.27,
+   "prior": 3.1,
+   "plays": 70,
+   "win_rate": 0.77,
+   "last_played": "2026-10-22",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 38,
+     "wins": 31,
+     "guesses": 108,
+     "last_played": "2026-10-22"
+    },
+    "firestore": {
+     "plays": 32,
+     "wins": 23,
+     "guesses": 105,
+     "last_played": "2026-09-28"
+    }
+   }
+  },
+  {
+   "id": 160,
+   "name": "Taos Ski Valley",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.27,
+   "observed": 3.17,
+   "prior": 3.51,
+   "plays": 36,
+   "win_rate": 0.81,
+   "last_played": "2026-11-09",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 36,
+     "wins": 29,
+     "guesses": 107,
+     "last_played": "2026-11-09"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 37,
+   "name": "Whitefish",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.28,
+   "observed": 3.36,
+   "prior": 3.03,
+   "plays": 45,
+   "win_rate": 0.67,
+   "last_played": "2026-10-09",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 45,
+     "wins": 30,
+     "guesses": 136,
+     "last_played": "2026-10-09"
+    }
+   }
+  },
+  {
+   "id": 119,
+   "name": "Gulmarg",
+   "country_code": "IN",
+   "tier": "Easy",
+   "score": 3.29,
+   "observed": 2.29,
+   "prior": 5.53,
+   "plays": 34,
+   "win_rate": 0.94,
+   "last_played": "2026-10-09",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 34,
+     "wins": 32,
+     "guesses": 76,
+     "last_played": "2026-10-09"
+    }
+   }
+  },
+  {
+   "id": 149,
+   "name": "Beaver Creek",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.3,
+   "observed": 3.13,
+   "prior": 3.86,
+   "plays": 47,
+   "win_rate": 0.85,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 14,
+   "stats": {
+    "ga": {
+     "plays": 47,
+     "wins": 40,
+     "guesses": 140,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 153,
+   "name": "Kirkwood",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.33,
+   "observed": 2.97,
+   "prior": 4.04,
+   "plays": 29,
+   "win_rate": 0.9,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 13,
+   "stats": {
+    "ga": {
+     "plays": 29,
+     "wins": 26,
+     "guesses": 83,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 191,
+   "name": "Kicking Horse",
+   "country_code": "CA",
+   "tier": "Easy",
+   "score": 3.35,
+   "observed": 3.31,
+   "prior": 3.45,
+   "plays": 36,
+   "win_rate": 0.81,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 36,
+     "wins": 29,
+     "guesses": 112,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 32,
+   "name": "Stratton",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.4,
+   "observed": 3.31,
+   "prior": 3.62,
+   "plays": 36,
+   "win_rate": 0.75,
+   "last_played": "2026-10-13",
+   "guessable_within_100km": 4,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 36,
+     "wins": 27,
+     "guesses": 110,
+     "last_played": "2026-10-13"
+    }
+   }
+  },
+  {
+   "id": 125,
+   "name": "La Grave",
+   "country_code": "FR",
+   "tier": "Easy",
+   "score": 3.4,
+   "observed": 2.12,
+   "prior": 7,
+   "plays": 42,
+   "win_rate": 0.9,
+   "last_played": "2026-10-21",
+   "guessable_within_100km": 20,
+   "stats": {
+    "ga": {
+     "plays": 1,
+     "wins": 1,
+     "guesses": 1,
+     "last_played": "2026-10-21"
+    },
+    "firestore": {
+     "plays": 41,
+     "wins": 37,
+     "guesses": 84,
+     "last_played": "2026-10-18"
+    }
+   }
+  },
+  {
+   "id": 131,
+   "name": "Sunday River",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.44,
+   "observed": 3.3,
+   "prior": 3.72,
+   "plays": 30,
+   "win_rate": 0.73,
+   "last_played": "2026-09-29",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 30,
+     "wins": 22,
+     "guesses": 91,
+     "last_played": "2026-09-29"
+    }
+   }
+  },
+  {
+   "id": 116,
+   "name": "Bansko",
+   "country_code": "BG",
+   "tier": "Easy",
+   "score": 3.45,
+   "observed": 2.82,
+   "prior": 5.07,
+   "plays": 38,
+   "win_rate": 0.79,
+   "last_played": "2026-10-10",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 38,
+     "wins": 30,
+     "guesses": 99,
+     "last_played": "2026-10-10"
+    }
+   }
+  },
+  {
+   "id": 158,
+   "name": "Seven Springs",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.46,
+   "observed": null,
+   "prior": 3.46,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 216,
+   "name": "Schweitzer",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.5,
+   "observed": 3.38,
+   "prior": 3.57,
+   "plays": 8,
+   "win_rate": 0.75,
+   "last_played": "2026-11-15",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 8,
+     "wins": 6,
+     "guesses": 25,
+     "last_played": "2026-11-15"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 150,
+   "name": "Keystone",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.51,
+   "observed": 3.36,
+   "prior": 3.86,
+   "plays": 36,
+   "win_rate": 0.75,
+   "last_played": "2026-10-26",
+   "guessable_within_100km": 12,
+   "stats": {
+    "ga": {
+     "plays": 36,
+     "wins": 27,
+     "guesses": 112,
+     "last_played": "2026-10-26"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 142,
+   "name": "The Remarkables",
+   "country_code": "NZ",
+   "tier": "Easy",
+   "score": 3.51,
+   "observed": 2.94,
+   "prior": 5.31,
+   "plays": 47,
+   "win_rate": 0.94,
+   "last_played": "2026-10-15",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 47,
+     "wins": 44,
+     "guesses": 135,
+     "last_played": "2026-10-15"
+    }
+   }
+  },
+  {
+   "id": 163,
+   "name": "Solitude",
+   "country_code": "US",
+   "tier": "Easy",
+   "score": 3.54,
+   "observed": 3.41,
+   "prior": 3.94,
+   "plays": 44,
+   "win_rate": 0.82,
+   "last_played": "2026-11-12",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 44,
+     "wins": 36,
+     "guesses": 142,
+     "last_played": "2026-11-12"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 104,
+   "name": "Zermatt",
+   "country_code": "CH",
+   "tier": "Easy",
+   "score": 3.57,
+   "observed": 2.71,
+   "prior": 5.55,
+   "plays": 35,
+   "win_rate": 0.77,
+   "last_played": "2026-10-10",
+   "guessable_within_100km": 29,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 35,
+     "wins": 27,
+     "guesses": 87,
+     "last_played": "2026-10-10"
+    }
+   }
+  },
+  {
+   "id": 118,
+   "name": "Grandvalira",
+   "country_code": "AD",
+   "tier": "Easy",
+   "score": 3.6,
+   "observed": 3.14,
+   "prior": 4.76,
+   "plays": 37,
+   "win_rate": 0.81,
+   "last_played": "2026-10-17",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 37,
+     "wins": 30,
+     "guesses": 109,
+     "last_played": "2026-10-17"
+    }
+   }
+  },
+  {
+   "id": 134,
+   "name": "Baqueira Beret",
+   "country_code": "ES",
+   "tier": "Easy",
+   "score": 3.64,
+   "observed": 3.03,
+   "prior": 4.86,
+   "plays": 30,
+   "win_rate": 0.93,
+   "last_played": "2026-10-09",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 30,
+     "wins": 28,
+     "guesses": 89,
+     "last_played": "2026-10-09"
+    }
+   }
+  },
+  {
+   "id": 147,
+   "name": "Le Massif",
+   "country_code": "CA",
+   "tier": "Medium",
+   "score": 3.67,
+   "observed": null,
+   "prior": 3.67,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 148,
+   "name": "Powder Mountain",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 3.68,
+   "observed": null,
+   "prior": 3.68,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 126,
+   "name": "Les Arcs",
+   "country_code": "FR",
+   "tier": "Medium",
+   "score": 3.74,
+   "observed": 3,
+   "prior": 5.71,
+   "plays": 40,
+   "win_rate": 0.8,
+   "last_played": "2026-10-11",
+   "guessable_within_100km": 33,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 40,
+     "wins": 32,
+     "guesses": 112,
+     "last_played": "2026-10-11"
+    }
+   }
+  },
+  {
+   "id": 103,
+   "name": "Chamonix",
+   "country_code": "FR",
+   "tier": "Medium",
+   "score": 3.74,
+   "observed": 2.77,
+   "prior": 5.68,
+   "plays": 30,
+   "win_rate": 0.77,
+   "last_played": "2026-10-10",
+   "guessable_within_100km": 31,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 30,
+     "wins": 23,
+     "guesses": 76,
+     "last_played": "2026-10-10"
+    }
+   }
+  },
+  {
+   "id": 120,
+   "name": "Alpe d'Huez",
+   "country_code": "FR",
+   "tier": "Medium",
+   "score": 3.75,
+   "observed": 3.22,
+   "prior": 5.21,
+   "plays": 41,
+   "win_rate": 0.78,
+   "last_played": "2026-10-06",
+   "guessable_within_100km": 19,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 41,
+     "wins": 32,
+     "guesses": 123,
+     "last_played": "2026-10-06"
+    }
+   }
+  },
+  {
+   "id": 151,
+   "name": "Crested Butte",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 3.79,
+   "observed": null,
+   "prior": 3.79,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 183,
+   "name": "Sunshine Village",
+   "country_code": "CA",
+   "tier": "Medium",
+   "score": 3.8,
+   "observed": 3.93,
+   "prior": 3.43,
+   "plays": 42,
+   "win_rate": 0.69,
+   "last_played": "2026-11-12",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 42,
+     "wins": 29,
+     "guesses": 152,
+     "last_played": "2026-11-12"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 143,
+   "name": "Treble Cone",
+   "country_code": "NZ",
+   "tier": "Medium",
+   "score": 3.87,
+   "observed": 3.22,
+   "prior": 5.27,
+   "plays": 32,
+   "win_rate": 0.97,
+   "last_played": "2026-10-11",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 32,
+     "wins": 31,
+     "guesses": 102,
+     "last_played": "2026-10-11"
+    }
+   }
+  },
+  {
+   "id": 152,
+   "name": "Northstar",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 3.96,
+   "observed": null,
+   "prior": 3.96,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 12,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 201,
+   "name": "Whitetail",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 3.97,
+   "observed": null,
+   "prior": 3.97,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 181,
+   "name": "Levi",
+   "country_code": "FI",
+   "tier": "Medium",
+   "score": 3.98,
+   "observed": 3.57,
+   "prior": 4.8,
+   "plays": 30,
+   "win_rate": 0.9,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 30,
+     "wins": 27,
+     "guesses": 104,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 165,
+   "name": "Brighton",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 3.99,
+   "observed": 3.98,
+   "prior": 4.02,
+   "plays": 43,
+   "win_rate": 0.72,
+   "last_played": "2026-10-30",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 43,
+     "wins": 31,
+     "guesses": 159,
+     "last_played": "2026-10-30"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 199,
+   "name": "Liberty Mountain",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 4.01,
+   "observed": 3.95,
+   "prior": 4.1,
+   "plays": 20,
+   "win_rate": 0.85,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 20,
+     "wins": 17,
+     "guesses": 76,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 162,
+   "name": "Snowbasin",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 4.04,
+   "observed": 4.11,
+   "prior": 3.87,
+   "plays": 38,
+   "win_rate": 0.68,
+   "last_played": "2026-11-06",
+   "guessable_within_100km": 10,
+   "stats": {
+    "ga": {
+     "plays": 38,
+     "wins": 26,
+     "guesses": 144,
+     "last_played": "2026-11-06"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 156,
+   "name": "Attitash",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 4.08,
+   "observed": 4.16,
+   "prior": 3.93,
+   "plays": 32,
+   "win_rate": 0.66,
+   "last_played": "2026-10-29",
+   "guessable_within_100km": 7,
+   "stats": {
+    "ga": {
+     "plays": 32,
+     "wins": 21,
+     "guesses": 122,
+     "last_played": "2026-10-29"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 161,
+   "name": "Monarch Mountain",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 4.1,
+   "observed": 4.21,
+   "prior": 3.89,
+   "plays": 28,
+   "win_rate": 0.75,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 6,
+   "stats": {
+    "ga": {
+     "plays": 28,
+     "wins": 21,
+     "guesses": 111,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 200,
+   "name": "Roundtop Mountain",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 4.1,
+   "observed": 4.14,
+   "prior": 4.02,
+   "plays": 28,
+   "win_rate": 0.86,
+   "last_played": "2026-10-30",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 28,
+     "wins": 24,
+     "guesses": 112,
+     "last_played": "2026-10-30"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 138,
+   "name": "Kitzbühel",
+   "country_code": "AT",
+   "tier": "Medium",
+   "score": 4.11,
+   "observed": 3.59,
+   "prior": 5.3,
+   "plays": 34,
+   "win_rate": 0.68,
+   "last_played": "2026-10-17",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 34,
+     "wins": 23,
+     "guesses": 111,
+     "last_played": "2026-10-17"
+    }
+   }
+  },
+  {
+   "id": 137,
+   "name": "Ischgl",
+   "country_code": "AT",
+   "tier": "Medium",
+   "score": 4.21,
+   "observed": 3.42,
+   "prior": 5.57,
+   "plays": 26,
+   "win_rate": 0.77,
+   "last_played": "2026-10-07",
+   "guessable_within_100km": 18,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 26,
+     "wins": 20,
+     "guesses": 83,
+     "last_played": "2026-10-07"
+    }
+   }
+  },
+  {
+   "id": 105,
+   "name": "St. Anton",
+   "country_code": "AT",
+   "tier": "Medium",
+   "score": 4.26,
+   "observed": 3.75,
+   "prior": 5.36,
+   "plays": 32,
+   "win_rate": 0.69,
+   "last_played": "2026-10-02",
+   "guessable_within_100km": 16,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 32,
+     "wins": 22,
+     "guesses": 110,
+     "last_played": "2026-10-02"
+    }
+   }
+  },
+  {
+   "id": 208,
+   "name": "Whakapapa",
+   "country_code": "NZ",
+   "tier": "Medium",
+   "score": 4.28,
+   "observed": 4.13,
+   "prior": 4.68,
+   "plays": 40,
+   "win_rate": 0.78,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 40,
+     "wins": 31,
+     "guesses": 156,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 221,
+   "name": "El Colorado",
+   "country_code": "CL",
+   "tier": "Medium",
+   "score": 4.31,
+   "observed": 4,
+   "prior": 4.88,
+   "plays": 28,
+   "win_rate": 0.89,
+   "last_played": "2026-11-10",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 28,
+     "wins": 25,
+     "guesses": 109,
+     "last_played": "2026-11-10"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 157,
+   "name": "Mount Sunapee",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 4.31,
+   "observed": 4.44,
+   "prior": 3.97,
+   "plays": 36,
+   "win_rate": 0.56,
+   "last_played": "2026-11-10",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 36,
+     "wins": 20,
+     "guesses": 144,
+     "last_played": "2026-11-10"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 154,
+   "name": "Stevens Pass",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 4.33,
+   "observed": 4.55,
+   "prior": 3.78,
+   "plays": 38,
+   "win_rate": 0.63,
+   "last_played": "2026-10-26",
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 38,
+     "wins": 24,
+     "guesses": 159,
+     "last_played": "2026-10-26"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 186,
+   "name": "Perisher",
+   "country_code": "AU",
+   "tier": "Medium",
+   "score": 4.39,
+   "observed": 4.29,
+   "prior": 4.7,
+   "plays": 42,
+   "win_rate": 0.88,
+   "last_played": "2026-10-29",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 42,
+     "wins": 37,
+     "guesses": 175,
+     "last_played": "2026-10-29"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 182,
+   "name": "Sun Peaks",
+   "country_code": "CA",
+   "tier": "Medium",
+   "score": 4.44,
+   "observed": 4.89,
+   "prior": 3.32,
+   "plays": 37,
+   "win_rate": 0.54,
+   "last_played": "2026-10-26",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 37,
+     "wins": 20,
+     "guesses": 164,
+     "last_played": "2026-10-26"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 179,
+   "name": "Vemdalen",
+   "country_code": "SE",
+   "tier": "Medium",
+   "score": 4.47,
+   "observed": 4.32,
+   "prior": 4.71,
+   "plays": 25,
+   "win_rate": 0.88,
+   "last_played": "2026-11-10",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 25,
+     "wins": 22,
+     "guesses": 105,
+     "last_played": "2026-11-10"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 127,
+   "name": "La Plagne",
+   "country_code": "FR",
+   "tier": "Medium",
+   "score": 4.47,
+   "observed": 4.03,
+   "prior": 5.59,
+   "plays": 38,
+   "win_rate": 0.63,
+   "last_played": "2026-10-14",
+   "guessable_within_100km": 28,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 38,
+     "wins": 24,
+     "guesses": 139,
+     "last_played": "2026-10-14"
+    }
+   }
+  },
+  {
+   "id": 220,
+   "name": "Sierra Nevada",
+   "country_code": "ES",
+   "tier": "Medium",
+   "score": 4.47,
+   "observed": 4.49,
+   "prior": 4.41,
+   "plays": 43,
+   "win_rate": 0.81,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 43,
+     "wins": 35,
+     "guesses": 185,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 164,
+   "name": "Sundance",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 4.56,
+   "observed": 4.88,
+   "prior": 4.04,
+   "plays": 25,
+   "win_rate": 0.64,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 7,
+   "stats": {
+    "ga": {
+     "plays": 25,
+     "wins": 16,
+     "guesses": 113,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 141,
+   "name": "Saalbach",
+   "country_code": "AT",
+   "tier": "Medium",
+   "score": 4.59,
+   "observed": 4.4,
+   "prior": 5.14,
+   "plays": 45,
+   "win_rate": 0.67,
+   "last_played": "2026-10-21",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 1,
+     "wins": 0,
+     "guesses": 6,
+     "last_played": "2026-10-21"
+    },
+    "firestore": {
+     "plays": 44,
+     "wins": 30,
+     "guesses": 177,
+     "last_played": "2026-10-18"
+    }
+   }
+  },
+  {
+   "id": 187,
+   "name": "Mt Hotham",
+   "country_code": "AU",
+   "tier": "Medium",
+   "score": 4.59,
+   "observed": 4.24,
+   "prior": 5.26,
+   "plays": 29,
+   "win_rate": 0.86,
+   "last_played": "2026-11-08",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 29,
+     "wins": 25,
+     "guesses": 119,
+     "last_played": "2026-11-08"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 190,
+   "name": "Fernie",
+   "country_code": "CA",
+   "tier": "Medium",
+   "score": 4.64,
+   "observed": 5.27,
+   "prior": 2.92,
+   "plays": 41,
+   "win_rate": 0.39,
+   "last_played": "2026-11-07",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 41,
+     "wins": 16,
+     "guesses": 191,
+     "last_played": "2026-11-07"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 236,
+   "name": "Cerro Castor",
+   "country_code": "AR",
+   "tier": "Medium",
+   "score": 4.66,
+   "observed": 4.6,
+   "prior": 4.88,
+   "plays": 57,
+   "win_rate": 0.74,
+   "last_played": "2026-10-29",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 57,
+     "wins": 42,
+     "guesses": 247,
+     "last_played": "2026-10-29"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 185,
+   "name": "Furano",
+   "country_code": "JP",
+   "tier": "Medium",
+   "score": 4.66,
+   "observed": 4.45,
+   "prior": 5.2,
+   "plays": 38,
+   "win_rate": 0.68,
+   "last_played": "2026-10-26",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 38,
+     "wins": 26,
+     "guesses": 157,
+     "last_played": "2026-10-26"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 166,
+   "name": "Ski Apache",
+   "country_code": "US",
+   "tier": "Medium",
+   "score": 4.68,
+   "observed": 5.34,
+   "prior": 3.27,
+   "plays": 32,
+   "win_rate": 0.59,
+   "last_played": "2026-11-12",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 32,
+     "wins": 19,
+     "guesses": 158,
+     "last_played": "2026-11-12"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 178,
+   "name": "Salen",
+   "country_code": "SE",
+   "tier": "Medium",
+   "score": 4.71,
+   "observed": 4.7,
+   "prior": 4.73,
+   "plays": 20,
+   "win_rate": 0.8,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 20,
+     "wins": 16,
+     "guesses": 90,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 139,
+   "name": "Laax",
+   "country_code": "CH",
+   "tier": "Medium",
+   "score": 4.81,
+   "observed": 4.31,
+   "prior": 5.68,
+   "plays": 26,
+   "win_rate": 0.54,
+   "last_played": "2026-10-04",
+   "guessable_within_100km": 19,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 26,
+     "wins": 14,
+     "guesses": 100,
+     "last_played": "2026-10-04"
+    }
+   }
+  },
+  {
+   "id": 177,
+   "name": "Hemsedal",
+   "country_code": "NO",
+   "tier": "Medium",
+   "score": 4.88,
+   "observed": 4.97,
+   "prior": 4.72,
+   "plays": 30,
+   "win_rate": 0.73,
+   "last_played": "2026-11-08",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 30,
+     "wins": 22,
+     "guesses": 141,
+     "last_played": "2026-11-08"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 217,
+   "name": "Nevados de Chillan",
+   "country_code": "CL",
+   "tier": "Medium",
+   "score": 4.9,
+   "observed": null,
+   "prior": 4.9,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 189,
+   "name": "Whitewater",
+   "country_code": "CA",
+   "tier": "Medium",
+   "score": 4.91,
+   "observed": 5.59,
+   "prior": 3.37,
+   "plays": 34,
+   "win_rate": 0.35,
+   "last_played": "2026-11-06",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 34,
+     "wins": 12,
+     "guesses": 168,
+     "last_played": "2026-11-06"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 136,
+   "name": "Engelberg",
+   "country_code": "CH",
+   "tier": "Medium",
+   "score": 4.95,
+   "observed": 4.77,
+   "prior": 5.85,
+   "plays": 73,
+   "win_rate": 0.52,
+   "last_played": "2026-10-25",
+   "guessable_within_100km": 19,
+   "stats": {
+    "ga": {
+     "plays": 43,
+     "wins": 23,
+     "guesses": 185,
+     "last_played": "2026-10-25"
+    },
+    "firestore": {
+     "plays": 30,
+     "wins": 15,
+     "guesses": 128,
+     "last_played": "2026-10-02"
+    }
+   }
+  },
+  {
+   "id": 188,
+   "name": "Falls Creek",
+   "country_code": "AU",
+   "tier": "Medium",
+   "score": 5.01,
+   "observed": null,
+   "prior": 5.01,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 3,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 144,
+   "name": "Verbier",
+   "country_code": "CH",
+   "tier": "Medium",
+   "score": 5.08,
+   "observed": 4.79,
+   "prior": 5.72,
+   "plays": 34,
+   "win_rate": 0.41,
+   "last_played": "2026-10-21",
+   "guessable_within_100km": 32,
+   "stats": {
+    "ga": {
+     "plays": 3,
+     "wins": 1,
+     "guesses": 17,
+     "last_played": "2026-10-21"
+    },
+    "firestore": {
+     "plays": 31,
+     "wins": 13,
+     "guesses": 126,
+     "last_played": "2026-10-19"
+    }
+   }
+  },
+  {
+   "id": 146,
+   "name": "Val Gardena",
+   "country_code": "IT",
+   "tier": "Medium",
+   "score": 5.26,
+   "observed": null,
+   "prior": 5.26,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 6,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 218,
+   "name": "Formigal",
+   "country_code": "ES",
+   "tier": "Medium",
+   "score": 5.28,
+   "observed": 5.56,
+   "prior": 4.37,
+   "plays": 50,
+   "win_rate": 0.56,
+   "last_played": "2026-10-29",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 50,
+     "wins": 28,
+     "guesses": 256,
+     "last_played": "2026-10-29"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 197,
+   "name": "Shizukuishi",
+   "country_code": "JP",
+   "tier": "Medium",
+   "score": 5.3,
+   "observed": 5.33,
+   "prior": 5.25,
+   "plays": 21,
+   "win_rate": 0.43,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 0,
+   "stats": {
+    "ga": {
+     "plays": 21,
+     "wins": 9,
+     "guesses": 100,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 194,
+   "name": "Tomamu",
+   "country_code": "JP",
+   "tier": "Medium",
+   "score": 5.36,
+   "observed": 5.45,
+   "prior": 5.18,
+   "plays": 29,
+   "win_rate": 0.48,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 29,
+     "wins": 14,
+     "guesses": 143,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 219,
+   "name": "Pal Arinsal",
+   "country_code": "AD",
+   "tier": "Medium",
+   "score": 5.37,
+   "observed": 5.52,
+   "prior": 5.14,
+   "plays": 21,
+   "win_rate": 0.57,
+   "last_played": "2026-11-06",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 21,
+     "wins": 12,
+     "guesses": 107,
+     "last_played": "2026-11-06"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 184,
+   "name": "Happo-One",
+   "country_code": "JP",
+   "tier": "Medium",
+   "score": 5.45,
+   "observed": 5.09,
+   "prior": 6,
+   "plays": 23,
+   "win_rate": 0.52,
+   "last_played": "2026-11-15",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 23,
+     "wins": 12,
+     "guesses": 106,
+     "last_played": "2026-11-15"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 176,
+   "name": "Trysil",
+   "country_code": "NO",
+   "tier": "Medium",
+   "score": 5.49,
+   "observed": 5.73,
+   "prior": 4.87,
+   "plays": 40,
+   "win_rate": 0.57,
+   "last_played": "2026-11-13",
+   "guessable_within_100km": 1,
+   "stats": {
+    "ga": {
+     "plays": 40,
+     "wins": 23,
+     "guesses": 212,
+     "last_played": "2026-11-13"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 206,
+   "name": "Arosa Lenzerheide",
+   "country_code": "CH",
+   "tier": "Medium",
+   "score": 5.53,
+   "observed": null,
+   "prior": 5.53,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 18,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 230,
+   "name": "Krvavec",
+   "country_code": "SI",
+   "tier": "Medium",
+   "score": 5.56,
+   "observed": null,
+   "prior": 5.56,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 5,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 192,
+   "name": "Shiga Kogen",
+   "country_code": "JP",
+   "tier": "Hard",
+   "score": 5.58,
+   "observed": 5.64,
+   "prior": 5.37,
+   "plays": 53,
+   "win_rate": 0.45,
+   "last_played": "2026-10-29",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 53,
+     "wins": 24,
+     "guesses": 270,
+     "last_played": "2026-10-29"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 205,
+   "name": "SkiWelt",
+   "country_code": "AT",
+   "tier": "Hard",
+   "score": 5.6,
+   "observed": 5.76,
+   "prior": 5.21,
+   "plays": 34,
+   "win_rate": 0.35,
+   "last_played": "2026-10-30",
+   "guessable_within_100km": 6,
+   "stats": {
+    "ga": {
+     "plays": 34,
+     "wins": 12,
+     "guesses": 174,
+     "last_played": "2026-10-30"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 196,
+   "name": "Kagura",
+   "country_code": "JP",
+   "tier": "Hard",
+   "score": 5.64,
+   "observed": 5.55,
+   "prior": 5.83,
+   "plays": 33,
+   "win_rate": 0.48,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 33,
+     "wins": 16,
+     "guesses": 166,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 145,
+   "name": "Courchevel",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 5.67,
+   "observed": null,
+   "prior": 5.67,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 28,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 174,
+   "name": "Flaine",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 5.68,
+   "observed": 5.74,
+   "prior": 5.55,
+   "plays": 38,
+   "win_rate": 0.39,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 29,
+   "stats": {
+    "ga": {
+     "plays": 38,
+     "wins": 15,
+     "guesses": 195,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 169,
+   "name": "Val Thorens",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 5.71,
+   "observed": null,
+   "prior": 5.71,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 24,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 211,
+   "name": "Silvretta Montafon",
+   "country_code": "AT",
+   "tier": "Hard",
+   "score": 5.71,
+   "observed": null,
+   "prior": 5.71,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 18,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 193,
+   "name": "Kiroro",
+   "country_code": "JP",
+   "tier": "Hard",
+   "score": 5.72,
+   "observed": 5.89,
+   "prior": 5.41,
+   "plays": 27,
+   "win_rate": 0.3,
+   "last_played": "2026-11-06",
+   "guessable_within_100km": 2,
+   "stats": {
+    "ga": {
+     "plays": 27,
+     "wins": 8,
+     "guesses": 140,
+     "last_played": "2026-11-06"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 223,
+   "name": "Davos",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 5.72,
+   "observed": 5.81,
+   "prior": 5.55,
+   "plays": 27,
+   "win_rate": 0.33,
+   "last_played": "2026-11-15",
+   "guessable_within_100km": 19,
+   "stats": {
+    "ga": {
+     "plays": 27,
+     "wins": 9,
+     "guesses": 139,
+     "last_played": "2026-11-15"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 210,
+   "name": "Obertauern",
+   "country_code": "AT",
+   "tier": "Hard",
+   "score": 5.74,
+   "observed": 5.85,
+   "prior": 5.44,
+   "plays": 40,
+   "win_rate": 0.3,
+   "last_played": "2026-10-26",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 40,
+     "wins": 12,
+     "guesses": 206,
+     "last_played": "2026-10-26"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 222,
+   "name": "Adelboden-Lenk",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 5.77,
+   "observed": null,
+   "prior": 5.77,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 26,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 212,
+   "name": "Nassfeld",
+   "country_code": "AT",
+   "tier": "Hard",
+   "score": 5.77,
+   "observed": null,
+   "prior": 5.77,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 10,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 175,
+   "name": "Les 7 Laux",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 5.78,
+   "observed": null,
+   "prior": 5.78,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 20,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 232,
+   "name": "Cerkno",
+   "country_code": "SI",
+   "tier": "Hard",
+   "score": 5.79,
+   "observed": null,
+   "prior": 5.79,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 6,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 213,
+   "name": "Bad Kleinkirchheim",
+   "country_code": "AT",
+   "tier": "Hard",
+   "score": 5.8,
+   "observed": null,
+   "prior": 5.8,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 224,
+   "name": "Saas-Fee",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 5.8,
+   "observed": null,
+   "prior": 5.8,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 26,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 168,
+   "name": "Les Menuires",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 5.81,
+   "observed": 5.8,
+   "prior": 5.83,
+   "plays": 35,
+   "win_rate": 0.37,
+   "last_played": "2026-11-13",
+   "guessable_within_100km": 25,
+   "stats": {
+    "ga": {
+     "plays": 35,
+     "wins": 13,
+     "guesses": 181,
+     "last_played": "2026-11-13"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 209,
+   "name": "Serfaus-Fiss-Ladis",
+   "country_code": "AT",
+   "tier": "Hard",
+   "score": 5.82,
+   "observed": 5.88,
+   "prior": 5.63,
+   "plays": 43,
+   "win_rate": 0.26,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 16,
+   "stats": {
+    "ga": {
+     "plays": 43,
+     "wins": 11,
+     "guesses": 221,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 173,
+   "name": "Valmorel",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 5.84,
+   "observed": 6.13,
+   "prior": 5.69,
+   "plays": 8,
+   "win_rate": 0.5,
+   "last_played": "2026-11-15",
+   "guessable_within_100km": 26,
+   "stats": {
+    "ga": {
+     "plays": 8,
+     "wins": 4,
+     "guesses": 45,
+     "last_played": "2026-11-15"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 170,
+   "name": "Les Deux Alpes",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 5.85,
+   "observed": 5.98,
+   "prior": 5.5,
+   "plays": 40,
+   "win_rate": 0.33,
+   "last_played": "2026-10-31",
+   "guessable_within_100km": 16,
+   "stats": {
+    "ga": {
+     "plays": 40,
+     "wins": 13,
+     "guesses": 212,
+     "last_played": "2026-10-31"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 248,
+   "name": "Golte",
+   "country_code": "SI",
+   "tier": "Hard",
+   "score": 5.85,
+   "observed": 5.88,
+   "prior": 5.82,
+   "plays": 17,
+   "win_rate": 0.35,
+   "last_played": "2026-11-15",
+   "guessable_within_100km": 4,
+   "stats": {
+    "ga": {
+     "plays": 17,
+     "wins": 6,
+     "guesses": 89,
+     "last_played": "2026-11-15"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 207,
+   "name": "Crans-Montana",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 5.88,
+   "observed": null,
+   "prior": 5.88,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 29,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 180,
+   "name": "La Clusaz",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 5.89,
+   "observed": 5.96,
+   "prior": 5.75,
+   "plays": 26,
+   "win_rate": 0.35,
+   "last_played": "2026-11-06",
+   "guessable_within_100km": 29,
+   "stats": {
+    "ga": {
+     "plays": 26,
+     "wins": 9,
+     "guesses": 138,
+     "last_played": "2026-11-06"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 215,
+   "name": "Alpbachtal",
+   "country_code": "AT",
+   "tier": "Hard",
+   "score": 5.89,
+   "observed": 6.03,
+   "prior": 5.61,
+   "plays": 30,
+   "win_rate": 0.37,
+   "last_played": "2026-11-04",
+   "guessable_within_100km": 10,
+   "stats": {
+    "ga": {
+     "plays": 30,
+     "wins": 11,
+     "guesses": 162,
+     "last_played": "2026-11-04"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 167,
+   "name": "Meribel",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 5.92,
+   "observed": 6,
+   "prior": 5.73,
+   "plays": 35,
+   "win_rate": 0.29,
+   "last_played": "2026-11-06",
+   "guessable_within_100km": 26,
+   "stats": {
+    "ga": {
+     "plays": 35,
+     "wins": 10,
+     "guesses": 185,
+     "last_played": "2026-11-06"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 198,
+   "name": "Myoko Suginohara",
+   "country_code": "JP",
+   "tier": "Hard",
+   "score": 5.96,
+   "observed": null,
+   "prior": 5.96,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 233,
+   "name": "La Thuile",
+   "country_code": "IT",
+   "tier": "Hard",
+   "score": 5.97,
+   "observed": 6.03,
+   "prior": 5.84,
+   "plays": 29,
+   "win_rate": 0.28,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 36,
+   "stats": {
+    "ga": {
+     "plays": 29,
+     "wins": 8,
+     "guesses": 154,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 228,
+   "name": "Garmisch-Classic",
+   "country_code": "DE",
+   "tier": "Hard",
+   "score": 5.98,
+   "observed": null,
+   "prior": 5.98,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 12,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 202,
+   "name": "Hakkaisan",
+   "country_code": "JP",
+   "tier": "Hard",
+   "score": 5.98,
+   "observed": null,
+   "prior": 5.98,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 7,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 238,
+   "name": "Anzere",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.02,
+   "observed": 5.93,
+   "prior": 6.19,
+   "plays": 30,
+   "win_rate": 0.27,
+   "last_played": "2026-10-31",
+   "guessable_within_100km": 29,
+   "stats": {
+    "ga": {
+     "plays": 30,
+     "wins": 8,
+     "guesses": 156,
+     "last_played": "2026-10-31"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 214,
+   "name": "Katschberg",
+   "country_code": "AT",
+   "tier": "Hard",
+   "score": 6.05,
+   "observed": 6.13,
+   "prior": 5.92,
+   "plays": 23,
+   "win_rate": 0.26,
+   "last_played": "2026-11-06",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 23,
+     "wins": 6,
+     "guesses": 124,
+     "last_played": "2026-11-06"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 225,
+   "name": "Flumserberg",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.07,
+   "observed": 6.19,
+   "prior": 5.9,
+   "plays": 21,
+   "win_rate": 0.24,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 16,
+   "stats": {
+    "ga": {
+     "plays": 21,
+     "wins": 5,
+     "guesses": 114,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 247,
+   "name": "Nesselwang",
+   "country_code": "DE",
+   "tier": "Hard",
+   "score": 6.08,
+   "observed": null,
+   "prior": 6.08,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 195,
+   "name": "Naeba",
+   "country_code": "JP",
+   "tier": "Hard",
+   "score": 6.13,
+   "observed": 6.25,
+   "prior": 5.85,
+   "plays": 36,
+   "win_rate": 0.33,
+   "last_played": "2026-11-04",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 36,
+     "wins": 12,
+     "guesses": 201,
+     "last_played": "2026-11-04"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 246,
+   "name": "Balderschwang",
+   "country_code": "DE",
+   "tier": "Hard",
+   "score": 6.16,
+   "observed": 6.5,
+   "prior": 5.98,
+   "plays": 8,
+   "win_rate": 0.25,
+   "last_played": "2026-11-15",
+   "guessable_within_100km": 12,
+   "stats": {
+    "ga": {
+     "plays": 8,
+     "wins": 2,
+     "guesses": 46,
+     "last_played": "2026-11-15"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 227,
+   "name": "Stoos",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.17,
+   "observed": 6.18,
+   "prior": 6.15,
+   "plays": 22,
+   "win_rate": 0.23,
+   "last_played": "2026-11-09",
+   "guessable_within_100km": 15,
+   "stats": {
+    "ga": {
+     "plays": 22,
+     "wins": 5,
+     "guesses": 119,
+     "last_played": "2026-11-09"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 245,
+   "name": "Grachen",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.18,
+   "observed": 6.09,
+   "prior": 6.33,
+   "plays": 23,
+   "win_rate": 0.26,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 26,
+   "stats": {
+    "ga": {
+     "plays": 23,
+     "wins": 6,
+     "guesses": 123,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 171,
+   "name": "Serre Chevalier",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 6.19,
+   "observed": 6.52,
+   "prior": 5.61,
+   "plays": 27,
+   "win_rate": 0.22,
+   "last_played": "2026-10-26",
+   "guessable_within_100km": 18,
+   "stats": {
+    "ga": {
+     "plays": 27,
+     "wins": 6,
+     "guesses": 155,
+     "last_played": "2026-10-26"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 231,
+   "name": "Vogel",
+   "country_code": "SI",
+   "tier": "Hard",
+   "score": 6.21,
+   "observed": 6.43,
+   "prior": 5.77,
+   "plays": 30,
+   "win_rate": 0.27,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 7,
+   "stats": {
+    "ga": {
+     "plays": 30,
+     "wins": 8,
+     "guesses": 171,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 237,
+   "name": "Airolo",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.22,
+   "observed": 6.17,
+   "prior": 6.37,
+   "plays": 46,
+   "win_rate": 0.28,
+   "last_played": "2026-10-28",
+   "guessable_within_100km": 23,
+   "stats": {
+    "ga": {
+     "plays": 46,
+     "wins": 13,
+     "guesses": 251,
+     "last_played": "2026-10-28"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 229,
+   "name": "Kranjska Gora",
+   "country_code": "SI",
+   "tier": "Hard",
+   "score": 6.24,
+   "observed": 6.39,
+   "prior": 5.85,
+   "plays": 41,
+   "win_rate": 0.22,
+   "last_played": "2026-11-06",
+   "guessable_within_100km": 8,
+   "stats": {
+    "ga": {
+     "plays": 41,
+     "wins": 9,
+     "guesses": 230,
+     "last_played": "2026-11-06"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 226,
+   "name": "Grimentz-Zinal",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.25,
+   "observed": 6.34,
+   "prior": 6.05,
+   "plays": 35,
+   "win_rate": 0.2,
+   "last_played": "2026-11-14",
+   "guessable_within_100km": 31,
+   "stats": {
+    "ga": {
+     "plays": 35,
+     "wins": 7,
+     "guesses": 194,
+     "last_played": "2026-11-14"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 240,
+   "name": "Belalp",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.31,
+   "observed": 6.37,
+   "prior": 6.21,
+   "plays": 27,
+   "win_rate": 0.22,
+   "last_played": "2026-10-26",
+   "guessable_within_100km": 24,
+   "stats": {
+    "ga": {
+     "plays": 27,
+     "wins": 6,
+     "guesses": 151,
+     "last_played": "2026-10-26"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 235,
+   "name": "Bardonecchia",
+   "country_code": "IT",
+   "tier": "Hard",
+   "score": 6.31,
+   "observed": 6.51,
+   "prior": 5.85,
+   "plays": 35,
+   "win_rate": 0.17,
+   "last_played": "2026-10-30",
+   "guessable_within_100km": 22,
+   "stats": {
+    "ga": {
+     "plays": 35,
+     "wins": 6,
+     "guesses": 199,
+     "last_played": "2026-10-30"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 242,
+   "name": "Bivio",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.33,
+   "observed": null,
+   "prior": 6.33,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 17,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 203,
+   "name": "Karuizawa",
+   "country_code": "JP",
+   "tier": "Hard",
+   "score": 6.33,
+   "observed": 6.42,
+   "prior": 6.12,
+   "plays": 33,
+   "win_rate": 0.24,
+   "last_played": "2026-11-12",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 33,
+     "wins": 8,
+     "guesses": 187,
+     "last_played": "2026-11-12"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 239,
+   "name": "Arolla",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.34,
+   "observed": 6.28,
+   "prior": 6.47,
+   "plays": 32,
+   "win_rate": 0.28,
+   "last_played": "2026-11-12",
+   "guessable_within_100km": 31,
+   "stats": {
+    "ga": {
+     "plays": 32,
+     "wins": 9,
+     "guesses": 178,
+     "last_played": "2026-11-12"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 241,
+   "name": "Bellwald",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.35,
+   "observed": null,
+   "prior": 6.35,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 22,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 172,
+   "name": "Montgenevre",
+   "country_code": "FR",
+   "tier": "Hard",
+   "score": 6.36,
+   "observed": 6.79,
+   "prior": 5.68,
+   "plays": 24,
+   "win_rate": 0.13,
+   "last_played": "2026-11-08",
+   "guessable_within_100km": 19,
+   "stats": {
+    "ga": {
+     "plays": 24,
+     "wins": 3,
+     "guesses": 142,
+     "last_played": "2026-11-08"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 243,
+   "name": "Brigels",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.39,
+   "observed": 6.54,
+   "prior": 6.13,
+   "plays": 26,
+   "win_rate": 0.15,
+   "last_played": "2026-11-02",
+   "guessable_within_100km": 19,
+   "stats": {
+    "ga": {
+     "plays": 26,
+     "wins": 4,
+     "guesses": 148,
+     "last_played": "2026-11-02"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 204,
+   "name": "Manza Onsen",
+   "country_code": "JP",
+   "tier": "Hard",
+   "score": 6.39,
+   "observed": 6.54,
+   "prior": 6.16,
+   "plays": 24,
+   "win_rate": 0.17,
+   "last_played": "2026-10-26",
+   "guessable_within_100km": 9,
+   "stats": {
+    "ga": {
+     "plays": 24,
+     "wins": 4,
+     "guesses": 137,
+     "last_played": "2026-10-26"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 234,
+   "name": "Pila",
+   "country_code": "IT",
+   "tier": "Hard",
+   "score": 6.45,
+   "observed": 6.65,
+   "prior": 6.18,
+   "plays": 20,
+   "win_rate": 0.15,
+   "last_played": "2026-10-26",
+   "guessable_within_100km": 33,
+   "stats": {
+    "ga": {
+     "plays": 20,
+     "wins": 3,
+     "guesses": 116,
+     "last_played": "2026-10-26"
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  },
+  {
+   "id": 244,
+   "name": "Glacier 3000",
+   "country_code": "CH",
+   "tier": "Hard",
+   "score": 6.47,
+   "observed": null,
+   "prior": 6.47,
+   "plays": 0,
+   "win_rate": null,
+   "last_played": null,
+   "guessable_within_100km": 26,
+   "stats": {
+    "ga": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    },
+    "firestore": {
+     "plays": 0,
+     "wins": 0,
+     "guesses": 0,
+     "last_played": null
+    }
+   }
+  }
+ ]
+}
