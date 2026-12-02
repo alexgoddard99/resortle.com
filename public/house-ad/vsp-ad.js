@@ -1,4 +1,4 @@
-// House ad for vintageskiposters.com, rendered into the right side rail (#sidebar).
+// House ad (300x250) for vintageskiposters.com, rendered into the right side rail (#sidebar).
 // Crossfades through 10 posters; a click opens the poster currently shown.
 // Skipped if the rail is hidden (<1280px) or already holds something (e.g. Mediavine ads resumed).
 (function () {
@@ -6,7 +6,7 @@
   if (!rail || rail.children.length || getComputedStyle(rail).display === 'none') return;
 
   var SHOP = 'https://vintageskiposters.com';
-  var UTM = '?utm_source=resortle&utm_medium=house_ad&utm_content=300x600';
+  var UTM = '?utm_source=resortle&utm_medium=house_ad&utm_content=300x250';
   var POSTERS = [ // [image, caption, product handle]
     ['poster-vsw-alta', 'Ski Alta, Utah (1941)', 'ski-alta-utah-1941-poster'],
     ['poster-vsw-sunvalley', 'Sun Valley, Idaho', 'sun-valley-gretchen-fraser-poster'],
@@ -26,9 +26,10 @@
 
   var ad = document.createElement('a');
   ad.className = 'vsp-ad'; ad.target = '_blank'; ad.rel = 'noopener sponsored';
-  ad.innerHTML = '<div class="vsp-top"><span class="vsp-brand">Vintage Ski Posters</span><span class="vsp-tag">Ad</span></div>' +
-    '<div class="vsp-stage"></div><div class="vsp-title"></div>' +
-    '<div class="vsp-foot"><span class="vsp-price">Prints from $24.99</span><span class="vsp-btn">Shop posters</span></div>';
+  ad.innerHTML = '<div class="vsp-stage"></div><div class="vsp-side">' +
+    '<span class="vsp-tag">Ad</span><span class="vsp-brand">Vintage Ski Posters</span>' +
+    '<span class="vsp-blurb">Restored resort and railway posters from 1900–1960, printed to order.</span>' +
+    '<div class="vsp-title"></div><div class="vsp-foot"><span class="vsp-btn">Shop posters</span></div></div>';
   var stage = ad.querySelector('.vsp-stage'), title = ad.querySelector('.vsp-title');
   var imgs = POSTERS.map(function (p, k) {
     var im = new Image();
