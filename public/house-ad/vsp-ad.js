@@ -54,9 +54,23 @@
   show();
   setInterval(function () { if (!document.hidden) { i = (i + 1) % POSTERS.length; show(); } }, 3500);
 
+  // GA4: house_ad_view once the ad is at least half on screen, house_ad_click on click (beacon, so it survives the new tab).
+  var placement = inRail ? 'sidebar' : 'inline';
+  function track(name, extra) {
+    if (typeof gtag !== 'function') return;
+    var p = { ad_name: 'vintageskiposters', ad_placement: placement, transport_type: 'beacon' };
+    for (var k in extra) p[k] = extra[k];
+    gtag('event', name, p);
+  }
   ad.addEventListener('click', function () {
-    if (typeof gtag === 'function') gtag('event', 'house_ad_click', { ad_name: 'vintageskiposters', placement: inRail ? 'sidebar' : 'inline', poster: POSTERS[i][0] });
+    track('house_ad_click', { ad_poster: POSTERS[i][0], link_url: ad.href });
   });
   if (inRail) rail.removeAttribute('aria-hidden');
   host.appendChild(ad);
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      if (es.some(function (e) { return e.isIntersecting; })) { track('house_ad_view', {}); io.disconnect(); }
+    }, { threshold: 0.5 });
+    io.observe(ad);
+  }
 })();
