@@ -36,7 +36,7 @@
   ad.className = 'vsp-ad'; ad.target = '_blank'; ad.rel = 'noopener sponsored';
   ad.innerHTML = '<div class="vsp-stage"></div><div class="vsp-side">' +
     '<span class="vsp-tag">Ad</span><span class="vsp-brand">Vintage Ski Posters</span>' +
-    '<span class="vsp-blurb">Restored resort and railway posters from 1900–1960, printed to order.</span>' +
+    '<span class="vsp-blurb">Restored resort and railway posters from 1900–1960.</span>' +
     '<div class="vsp-title"></div><div class="vsp-foot"><span class="vsp-btn">Shop posters</span></div></div>';
   var stage = ad.querySelector('.vsp-stage'), title = ad.querySelector('.vsp-title');
   var imgs = POSTERS.map(function (p, k) {
