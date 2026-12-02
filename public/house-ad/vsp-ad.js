@@ -1,12 +1,20 @@
 // House ad (300x250) for vintageskiposters.com, rendered into the right side rail (#sidebar).
 // Crossfades through 10 posters; a click opens the poster currently shown.
-// Skipped if the rail is hidden (<1280px) or already holds something (e.g. Mediavine ads resumed).
+// Below 1280px the rail is hidden, so the ad goes under the game instead (above the Buy Me a Coffee button).
+// Skipped if the rail already holds something (e.g. Mediavine ads resumed).
 (function () {
   var rail = document.getElementById('sidebar');
-  if (!rail || rail.children.length || getComputedStyle(rail).display === 'none') return;
+  if (!rail || rail.children.length) return;
+  var inRail = getComputedStyle(rail).display !== 'none', host = rail;
+  if (!inRail) {
+    var after = document.getElementById('page-layout');
+    if (!after) return;
+    host = document.createElement('div'); host.id = 'vsp-ad-inline';
+    after.parentNode.insertBefore(host, after.nextSibling);
+  }
 
   var SHOP = 'https://vintageskiposters.com';
-  var UTM = '?utm_source=resortle&utm_medium=house_ad&utm_content=300x250';
+  var UTM = '?utm_source=resortle&utm_medium=house_ad&utm_content=' + (inRail ? 'sidebar' : 'inline');
   var POSTERS = [ // [image, caption, product handle]
     ['poster-vsw-alta', 'Ski Alta, Utah (1941)', 'ski-alta-utah-1941-poster'],
     ['poster-vsw-sunvalley', 'Sun Valley, Idaho', 'sun-valley-gretchen-fraser-poster'],
@@ -47,8 +55,8 @@
   setInterval(function () { if (!document.hidden) { i = (i + 1) % POSTERS.length; show(); } }, 3500);
 
   ad.addEventListener('click', function () {
-    if (typeof gtag === 'function') gtag('event', 'house_ad_click', { ad_name: 'vintageskiposters', poster: POSTERS[i][0] });
+    if (typeof gtag === 'function') gtag('event', 'house_ad_click', { ad_name: 'vintageskiposters', placement: inRail ? 'sidebar' : 'inline', poster: POSTERS[i][0] });
   });
-  rail.removeAttribute('aria-hidden');
-  rail.appendChild(ad);
+  if (inRail) rail.removeAttribute('aria-hidden');
+  host.appendChild(ad);
 })();

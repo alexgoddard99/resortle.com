@@ -1,5 +1,5 @@
 /* House ad (300x250) for vintageskiposters.com in the right side rail (#sidebar).
-   The rail only shows at >=1280px (style.css), so this never appears on mobile. */
+   The rail only shows at >=1280px (style.css); narrower screens get it inline under the game (#vsp-ad-inline). */
 .vsp-ad { position: sticky; top: 20px; display: grid; grid-template-columns: 140px 1fr; width: 300px; height: 250px; margin: 0 auto;
           background: #fff; border: 1px solid #e2e2e2; border-radius: 6px; overflow: hidden;
           color: #111; text-decoration: none; box-sizing: border-box; font-family: Arial, sans-serif; }
@@ -15,3 +15,7 @@
 .vsp-ad .vsp-foot { margin-top: 10px; }
 .vsp-ad .vsp-btn { display: inline-block; font-size: 13px; font-weight: bold; background: #111; color: #fff; padding: 8px 12px; border-radius: 4px; }
 .vsp-ad:hover .vsp-btn { background: #333; }
+
+/* inline placement (phones, tablets, laptops under 1280px) */
+#vsp-ad-inline { padding: 20px 16px 0; }
+#vsp-ad-inline .vsp-ad { position: static; max-width: 100%; }
