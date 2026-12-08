@@ -369,18 +369,26 @@ function hydrateGames(dailyGames) {
       targetCountryCode: ''
     };
 
+    let result = null;
     const savedResult = localStorage.getItem(resultKey(g.game));
     if (savedResult) {
       try {
-        const result = JSON.parse(savedResult);
-        state.over = true;
-        state.won = Boolean(result.won);
-        state.attempts = result.guesses || [];
-        state.targetName = result.targetResortName || null;
-        state.targetCountryCode = result.targetCountryCode || '';
+        result = JSON.parse(savedResult);
       } catch (e) {
         console.error('Bad saved result for game', g.game, e);
       }
+      // If a puzzle was swapped mid-day, a result for a different resort
+      // doesn't count: let the player play the new one (it overwrites this)
+      if (result && result.targetResortId && result.targetResortId !== g.id) {
+        result = null;
+      }
+    }
+    if (result) {
+      state.over = true;
+      state.won = Boolean(result.won);
+      state.attempts = result.guesses || [];
+      state.targetName = result.targetResortName || null;
+      state.targetCountryCode = result.targetCountryCode || '';
     } else {
       const savedProgress = localStorage.getItem(progressKey(g.game));
       if (savedProgress) {
